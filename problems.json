@@ -3244,6 +3244,272 @@
       "options": [
         "run"
       ]
+    },
+    {
+      "name": "ahn",
+      "type": "AVI",
+      "file": "AVI/ahn.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "badfree",
+      "type": "AVI",
+      "file": "AVI/badfree.gms",
+      "options": []
+    },
+    {
+      "name": "eckstein",
+      "type": "AVI",
+      "file": "AVI/eckstein.gms",
+      "options": []
+    },
+    {
+      "name": "ferris1",
+      "type": "AVI",
+      "file": "AVI/ferris1.gms",
+      "options": []
+    },
+    {
+      "name": "finance3",
+      "type": "AVI",
+      "file": "AVI/finance3.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "fixed",
+      "type": "AVI",
+      "file": "AVI/fixed.gms",
+      "options": []
+    },
+    {
+      "name": "bertsekas",
+      "type": "NCP",
+      "file": "NCP/bertsekas.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "billups",
+      "type": "NCP",
+      "file": "NCP/billups.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "bishop",
+      "type": "NCP",
+      "file": "NCP/bishop.gms",
+      "options": []
+    },
+    {
+      "name": "colvdual",
+      "type": "NCP",
+      "file": "NCP/colvdual.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "colvnlp",
+      "type": "NCP",
+      "file": "NCP/colvnlp.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "cycle_mcplib",
+      "type": "NCP",
+      "file": "NCP/cycle_mcplib.gms",
+      "options": []
+    },
+    {
+      "name": "duopoly",
+      "type": "NCP",
+      "file": "NCP/duopoly.gms",
+      "options": []
+    },
+    {
+      "name": "ferralph2",
+      "type": "NCP",
+      "file": "NCP/ferralph2.gms",
+      "options": []
+    },
+    {
+      "name": "degen",
+      "type": "LCP",
+      "file": "LCP/degen.gms",
+      "options": []
+    },
+    {
+      "name": "explcp",
+      "type": "LCP",
+      "file": "LCP/explcp.gms",
+      "options": [
+        "dimension",
+        "run"
+      ]
+    },
+    {
+      "name": "ferralph1",
+      "type": "LCP",
+      "file": "LCP/ferralph1.gms",
+      "options": []
+    },
+    {
+      "name": "cammcp_mcplib",
+      "type": "MCP",
+      "file": "MCP/cammcp_mcplib.gms",
+      "options": []
+    },
+    {
+      "name": "cgereg",
+      "type": "MCP",
+      "file": "MCP/cgereg.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "choi",
+      "type": "MCP",
+      "file": "MCP/choi.gms",
+      "options": []
+    },
+    {
+      "name": "dirkse1",
+      "type": "MCP",
+      "file": "MCP/dirkse1.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "dsl",
+      "type": "MCP",
+      "file": "MCP/dsl.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "duopoly-allsol",
+      "type": "MCP",
+      "file": "MCP/duopoly-allsol.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "duopoly-mcf",
+      "type": "MCP",
+      "file": "MCP/duopoly-mcf.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "duopoly-same",
+      "type": "MCP",
+      "file": "MCP/duopoly-same.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "duopoly-tsm1",
+      "type": "MCP",
+      "file": "MCP/duopoly-tsm1.gms",
+      "options": []
+    },
+    {
+      "name": "duopoly-tsm2",
+      "type": "MCP",
+      "file": "MCP/duopoly-tsm2.gms",
+      "options": []
+    },
+    {
+      "name": "duopoly-tsm3",
+      "type": "MCP",
+      "file": "MCP/duopoly-tsm3.gms",
+      "options": []
+    },
+    {
+      "name": "duopoly-tsm4",
+      "type": "MCP",
+      "file": "MCP/duopoly-tsm4.gms",
+      "options": []
+    },
+    {
+      "name": "duopoly-tsm5",
+      "type": "MCP",
+      "file": "MCP/duopoly-tsm5.gms",
+      "options": []
+    },
+    {
+      "name": "duopoly-tsm6",
+      "type": "MCP",
+      "file": "MCP/duopoly-tsm6.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "ehl_kost",
+      "type": "MCP",
+      "file": "MCP/ehl_kost.gms",
+      "options": [
+        "dimension",
+        "run"
+      ]
+    },
+    {
+      "name": "exros",
+      "type": "MCP",
+      "file": "MCP/exros.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "finance1",
+      "type": "MCP",
+      "file": "MCP/finance1.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "finance2",
+      "type": "MCP",
+      "file": "MCP/finance2.gms",
+      "options": []
+    },
+    {
+      "name": "fixedpt",
+      "type": "MCP",
+      "file": "MCP/fixedpt.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "forcebsm-new",
+      "type": "MCP",
+      "file": "MCP/forcebsm-new.gms",
+      "options": []
+    },
+    {
+      "name": "forcedsa-new",
+      "type": "MCP",
+      "file": "MCP/forcedsa-new.gms",
+      "options": []
     }
   ]
 }
