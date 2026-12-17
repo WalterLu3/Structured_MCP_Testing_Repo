@@ -3244,6 +3244,148 @@
       "options": [
         "run"
       ]
+    },
+    {
+      "name": "brick",
+      "type": "NCP",
+      "file": "NCP/brick.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "cammcp",
+      "type": "NCP",
+      "file": "NCP/cammcp.gms",
+      "options": []
+    },
+    {
+      "name": "cesam",
+      "type": "MCP",
+      "file": "MCP/cesam.gms",
+      "options": []
+    },
+    {
+      "name": "ers82mcp",
+      "type": "MCP",
+      "file": "MCP/ers82mcp.gms",
+      "options": []
+    },
+    {
+      "name": "gemmcp",
+      "type": "MCP",
+      "file": "MCP/gemmcp.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "hansmcp",
+      "type": "NCP",
+      "file": "NCP/hansmcp.gms",
+      "options": []
+    },
+    {
+      "name": "harkmcp",
+      "type": "NCP",
+      "file": "NCP/harkmcp.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "jacobi",
+      "type": "AVI",
+      "file": "AVI/jacobi.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "kormcp",
+      "type": "MCP",
+      "file": "MCP/kormcp.gms",
+      "options": []
+    },
+    {
+      "name": "mr5mcp",
+      "type": "NCP",
+      "file": "NCP/mr5mcp.gms",
+      "options": []
+    },
+    {
+      "name": "obstacle",
+      "type": "AVI",
+      "file": "AVI/obstacle.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "oligomcp",
+      "type": "NCP",
+      "file": "NCP/oligomcp.gms",
+      "options": []
+    },
+    {
+      "name": "qp6",
+      "type": "AVI",
+      "file": "AVI/qp6.gms",
+      "options": []
+    },
+    {
+      "name": "scarfmcp",
+      "type": "NCP",
+      "file": "NCP/scarfmcp.gms",
+      "options": []
+    },
+    {
+      "name": "spatequ",
+      "type": "AVI",
+      "file": "AVI/spatequ.gms",
+      "options": []
+    },
+    {
+      "name": "traffic",
+      "type": "MCP",
+      "file": "MCP/traffic.gms",
+      "options": []
+    },
+    {
+      "name": "transmcp",
+      "type": "NCP",
+      "file": "NCP/transmcp.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "two3mac",
+      "type": "NCP",
+      "file": "NCP/two3mac.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "two3mcp",
+      "type": "NCP",
+      "file": "NCP/two3mcp.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "vonthmcp",
+      "type": "NCP",
+      "file": "NCP/vonthmcp.gms",
+      "options": []
+    },
+    {
+      "name": "wallmcp",
+      "type": "MCP",
+      "file": "MCP/wallmcp.gms",
+      "options": []
     }
   ]
 }
