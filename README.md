@@ -326,7 +326,7 @@ The main files are:
 
 ### Problem types
 
-The type folders are collections of models written in GAMS. They document the models themselves, not the performance of solvers or the validity of solutions, which are assessed outside this repository. A model file should therefore not select a solver, set solver options, option files or limits, or record solver results. Solutions reported in the model's source may be quoted in its documentation.
+The type folders are collections of models written in GAMS. They document the models themselves, not the performance of solvers or the validity of solutions, which are assessed outside this repository. A model file should therefore not select a solver, set solver options, option files or limits, or record solver results. The one exception is `option emp=reshop;` in a model written in ReSHOP's syntax (`embeddedCode reshop`), which the default EMP solver, JAMS, cannot read; we prefer that syntax to the older EMP information file for new EMP models. Solutions reported in the model's source may be quoted in its documentation.
 
 Each model is stored in the folder of the most specific type that describes the problem it poses:
 
