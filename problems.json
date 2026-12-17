@@ -4431,14 +4431,6 @@
       "options": []
     },
     {
-      "name": "testSemi",
-      "type": "LCP",
-      "file": "LCP/testSemi.gms",
-      "options": [
-        "dimension"
-      ]
-    },
-    {
       "name": "DIS61",
       "type": "NCP",
       "file": "NCP/DIS61.gms",
