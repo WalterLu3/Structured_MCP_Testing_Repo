@@ -3244,6 +3244,200 @@
       "options": [
         "run"
       ]
+    },
+    {
+      "name": "DIS64",
+      "type": "LCP",
+      "file": "LCP/DIS64.gms",
+      "options": []
+    },
+    {
+      "name": "aff1",
+      "type": "LCP",
+      "file": "LCP/aff1.gms",
+      "options": []
+    },
+    {
+      "name": "affknot1",
+      "type": "LCP",
+      "file": "LCP/affknot1.gms",
+      "options": []
+    },
+    {
+      "name": "affknot2",
+      "type": "LCP",
+      "file": "LCP/affknot2.gms",
+      "options": []
+    },
+    {
+      "name": "fahti",
+      "type": "LCP",
+      "file": "LCP/fahti.gms",
+      "options": []
+    },
+    {
+      "name": "lcp",
+      "type": "LCP",
+      "file": "LCP/lcp.gms",
+      "options": []
+    },
+    {
+      "name": "panglin",
+      "type": "LCP",
+      "file": "LCP/panglin.gms",
+      "options": []
+    },
+    {
+      "name": "posdef",
+      "type": "LCP",
+      "file": "LCP/posdef.gms",
+      "options": []
+    },
+    {
+      "name": "qp_mcplib2",
+      "type": "LCP",
+      "file": "LCP/qp_mcplib2.gms",
+      "options": []
+    },
+    {
+      "name": "rankdef",
+      "type": "LCP",
+      "file": "LCP/rankdef.gms",
+      "options": []
+    },
+    {
+      "name": "testSemi",
+      "type": "LCP",
+      "file": "LCP/testSemi.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "DIS61",
+      "type": "NCP",
+      "file": "NCP/DIS61.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "btracer",
+      "type": "NCP",
+      "file": "NCP/btracer.gms",
+      "options": []
+    },
+    {
+      "name": "quad1",
+      "type": "NCP",
+      "file": "NCP/quad1.gms",
+      "options": []
+    },
+    {
+      "name": "quadknot",
+      "type": "NCP",
+      "file": "NCP/quadknot.gms",
+      "options": []
+    },
+    {
+      "name": "quarn",
+      "type": "NCP",
+      "file": "NCP/quarn.gms",
+      "options": []
+    },
+    {
+      "name": "quarp",
+      "type": "NCP",
+      "file": "NCP/quarp.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "quarquad",
+      "type": "NCP",
+      "file": "NCP/quarquad.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "rayterm",
+      "type": "NCP",
+      "file": "NCP/rayterm.gms",
+      "options": []
+    },
+    {
+      "name": "sellami0b",
+      "type": "NCP",
+      "file": "NCP/sellami0b.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "lp",
+      "type": "AVI",
+      "file": "AVI/lp.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "sellami0",
+      "type": "MCP",
+      "file": "MCP/sellami0.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "sellami1",
+      "type": "MCP",
+      "file": "MCP/sellami1.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "sellami2",
+      "type": "MCP",
+      "file": "MCP/sellami2.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "sellami3",
+      "type": "MCP",
+      "file": "MCP/sellami3.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "sellami4",
+      "type": "MCP",
+      "file": "MCP/sellami4.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "sellami5",
+      "type": "MCP",
+      "file": "MCP/sellami5.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "sellami6",
+      "type": "MCP",
+      "file": "MCP/sellami6.gms",
+      "options": [
+        "run"
+      ]
     }
   ]
 }
