@@ -3244,6 +3244,148 @@
       "options": [
         "run"
       ]
+    },
+    {
+      "name": "cafemge",
+      "type": "MPSGE",
+      "file": "MPSGE/cafemge.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "cammge",
+      "type": "MPSGE",
+      "file": "MPSGE/cammge.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "cirimge",
+      "type": "MPSGE",
+      "file": "MPSGE/cirimge.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "co2mge",
+      "type": "MPSGE",
+      "file": "MPSGE/co2mge.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "decomphh",
+      "type": "MPSGE",
+      "file": "MPSGE/decomphh.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "dmcmge",
+      "type": "MPSGE",
+      "file": "MPSGE/dmcmge.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "etamge",
+      "type": "MPSGE",
+      "file": "MPSGE/etamge.gms",
+      "options": []
+    },
+    {
+      "name": "finmge",
+      "type": "MPSGE",
+      "file": "MPSGE/finmge.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "gemmge",
+      "type": "MPSGE",
+      "file": "MPSGE/gemmge.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "hansmge",
+      "type": "MPSGE",
+      "file": "MPSGE/hansmge.gms",
+      "options": []
+    },
+    {
+      "name": "harmge",
+      "type": "MPSGE",
+      "file": "MPSGE/harmge.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "kehomge",
+      "type": "MPSGE",
+      "file": "MPSGE/kehomge.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "nsmge",
+      "type": "MPSGE",
+      "file": "MPSGE/nsmge.gms",
+      "options": []
+    },
+    {
+      "name": "sammge",
+      "type": "MPSGE",
+      "file": "MPSGE/sammge.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "scarfmge",
+      "type": "MPSGE",
+      "file": "MPSGE/scarfmge.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "shovmge",
+      "type": "MPSGE",
+      "file": "MPSGE/shovmge.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "threemge",
+      "type": "MPSGE",
+      "file": "MPSGE/threemge.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "unstmge",
+      "type": "MPSGE",
+      "file": "MPSGE/unstmge.gms",
+      "options": []
+    },
+    {
+      "name": "vonthmge",
+      "type": "MPSGE",
+      "file": "MPSGE/vonthmge.gms",
+      "options": []
     }
   ]
 }
