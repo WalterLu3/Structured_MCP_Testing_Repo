@@ -3244,6 +3244,292 @@
       "options": [
         "run"
       ]
+    },
+    {
+      "name": "multsol",
+      "type": "AVI",
+      "file": "AVI/multsol.gms",
+      "options": []
+    },
+    {
+      "name": "poz1",
+      "type": "AVI",
+      "file": "AVI/poz1.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "qp",
+      "type": "AVI",
+      "file": "AVI/qp.gms",
+      "options": []
+    },
+    {
+      "name": "tinloilp",
+      "type": "AVI",
+      "file": "AVI/tinloilp.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "powell_mcp",
+      "type": "MCP",
+      "file": "MCP/powell_mcp.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "poz2",
+      "type": "MCP",
+      "file": "MCP/poz2.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "scarfbmcf",
+      "type": "MCP",
+      "file": "MCP/scarfbmcf.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "sdp_mcp",
+      "type": "MCP",
+      "file": "MCP/sdp_mcp.gms",
+      "options": []
+    },
+    {
+      "name": "simple-ex",
+      "type": "MCP",
+      "file": "MCP/simple-ex.gms",
+      "options": []
+    },
+    {
+      "name": "sun",
+      "type": "MCP",
+      "file": "MCP/sun.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "trafelas",
+      "type": "MCP",
+      "file": "MCP/trafelas.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "trig",
+      "type": "MCP",
+      "file": "MCP/trig.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "xiaohar",
+      "type": "MCP",
+      "file": "MCP/xiaohar.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "xu1mcf",
+      "type": "MCP",
+      "file": "MCP/xu1mcf.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "xu2mcf",
+      "type": "MCP",
+      "file": "MCP/xu2mcf.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "xu3mcf",
+      "type": "MCP",
+      "file": "MCP/xu3mcf.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "xu4mcf",
+      "type": "MCP",
+      "file": "MCP/xu4mcf.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "xu5mcf",
+      "type": "MCP",
+      "file": "MCP/xu5mcf.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "runge",
+      "type": "NCP",
+      "file": "NCP/runge.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "scarfanum",
+      "type": "NCP",
+      "file": "NCP/scarfanum.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "scarfasum",
+      "type": "NCP",
+      "file": "NCP/scarfasum.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "scarfbnum",
+      "type": "NCP",
+      "file": "NCP/scarfbnum.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "scarfbsum",
+      "type": "NCP",
+      "file": "NCP/scarfbsum.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "shubik",
+      "type": "NCP",
+      "file": "NCP/shubik.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "simple-red",
+      "type": "NCP",
+      "file": "NCP/simple-red.gms",
+      "options": []
+    },
+    {
+      "name": "spillmcp",
+      "type": "NCP",
+      "file": "NCP/spillmcp.gms",
+      "options": []
+    },
+    {
+      "name": "sppe",
+      "type": "NCP",
+      "file": "NCP/sppe.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "taji",
+      "type": "NCP",
+      "file": "NCP/taji.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "tiebout1",
+      "type": "NCP",
+      "file": "NCP/tiebout1.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "tiebout2",
+      "type": "NCP",
+      "file": "NCP/tiebout2.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "tiebout3",
+      "type": "NCP",
+      "file": "NCP/tiebout3.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "tobin",
+      "type": "NCP",
+      "file": "NCP/tobin.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "tqbilat",
+      "type": "NCP",
+      "file": "NCP/tqbilat.gms",
+      "options": []
+    },
+    {
+      "name": "vonthmcp_mcplib",
+      "type": "NCP",
+      "file": "NCP/vonthmcp_mcplib.gms",
+      "options": []
+    },
+    {
+      "name": "shansim",
+      "type": "LCP",
+      "file": "LCP/shansim.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "tinloi",
+      "type": "LCP",
+      "file": "LCP/tinloi.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "tinsmall",
+      "type": "LCP",
+      "file": "LCP/tinsmall.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "zhao",
+      "type": "LCP",
+      "file": "LCP/zhao.gms",
+      "options": []
     }
   ]
 }
