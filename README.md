@@ -33,7 +33,7 @@ The [`solver/`](solver/) directory contains an experimental PATHVICRASH build fo
 | [`VI/`](VI/) | Standalone models with VI structure and supporting experiments. |
 | `NCP/`, `LCP/`, `AVI/` | Complementarity and VI models of the more specific types described in [Problem types](#problem-types). |
 | `MPCC/`, `QPCC/`, `LPCC/`, `MPEC/`, `QPEC/`, `LPEC/` | Optimization problems with complementarity or equilibrium constraints; see [Problem types](#problem-types). |
-| `EMP/`, `MPSGE/` | Models that need EMP information or MPSGE to specify them; see [Problem types](#problem-types). |
+| `EMP/`, `MPSGE/` | Models that need EMP information or MPSGE to specify them, including the MPSGE models of the GAMS Model Library; see [Problem types](#problem-types). |
 | [`VI/LINLib/`](VI/LINLib/) | LINLib instances and scripts for reformulating continuous LPs as VIs/MCPs. |
 | [`VI/vimod/`](VI/vimod/) | Additional VI datasets and experiment scripts. |
 | [`VI/small_test/`](VI/small_test/) | Small VI examples and solver option files. |
