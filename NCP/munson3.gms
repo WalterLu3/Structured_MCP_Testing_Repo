@@ -1,5 +1,5 @@
 * Testing repository version of munson3.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
-* Source: not recorded in the MCPLIB file.
+* Source: Todd Munson.
 * Unchanged apart from this header.
 positive variables x1, x2;
 equations f, g;
