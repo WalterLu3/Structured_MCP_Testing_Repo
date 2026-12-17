@@ -2,8 +2,8 @@ $title The 1983 GEMTAB Model as MCP (GEMMCP,SEQ=137)
 * Testing repository version of GEMMCP from the GAMS Model Library (SEQ=137, GAMS 54.3).
 * The library file solves the benchmark and then each scenario in a loop, each
 * from the previous solution; here each scenario is an instance, solved from the
-* benchmark point. The benchmark solve before the loop is dropped, since scenario
-* bench repeats it, and so is the report of solver statistics.
+* benchmark point. Commented out: the benchmark solve before the loop, which
+* scenario bench repeats, and the report of solver statistics.
 * Instances, selected with --run (default 1):
 *   run=1  bench, benchmark replication
 *   run=2  itcut, uniform (flat rate) income tax
@@ -1194,6 +1194,9 @@ p_g.fx(h)$(vpg(h) = 0) = 0;
 i_e.fx(h)$(not redist) = 1;
 i_gov.fx$redist        = 1;
 
+* [testing repository: commented out, scenario bench repeats this solve]
+* solve gemtap using mcp;
+
 Set sc 'scenarios' / bench 'benchmark replication'
                      itcut 'uniform (flat rate) income tax'
                      ktcut 'uniform capital tax'
@@ -1231,6 +1234,12 @@ loop(sc$(ord(sc) = %run%),
    );
 
    solve gemtap using mcp;
+
+*  report solution statistics:
+* [testing repository: commented out, solver statistics]
+*    summary("status","_", sc) = gemtap.modelstat;
+*    summary("iters", "_", sc) = gemtap.iterusd;
+*    summary("cpu",   "_", sc) = gemtap.resusd;
 
 *  public goods provision:
    summary("g","_",sc)   = 100*(a_gc.l - 1);

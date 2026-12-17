@@ -1,8 +1,8 @@
 $title Traffic Equilibrium Problem (TRAFFIC,SEQ=169)
 * Testing repository version of TRAFFIC from the GAMS Model Library (SEQ=169, GAMS 54.3).
-* The test problem is the MCP formulation mcp. Removed: the solves of the primal
-* and dual NLP formulations pnlp and dnlp after it (their models are kept), and the
-* limits domLim = 100000 and pnlp.workFactor = 3.
+* The test problem is the MCP formulation mcp. Commented out: the solves of the
+* primal and dual NLP formulations pnlp and dnlp after it, and the limits
+* domLim = 100000 and pnlp.workFactor = 3.
 
 $onText
 Three different models are used to compute traffic equilibria. These are
@@ -164,9 +164,15 @@ t.fx(i,i)      = 0;
 v.lo(a)        = ca(a);
 y.fx(a(i,j),i) = 0;
 
+* [testing repository: commented out, a solver limit]
+* option domLim   = 100000;
+* pnlp.workFactor = 3;
 
 Parameter rep(i,k,*) 'summary report';
 
 solve mcp  using mcp;                    rep(i,j,'mcp   ') =  t.l(i,j);
+* [testing repository: commented out, another formulation solved for comparison]
+* solve pnlp using nlp minimizing objpnlp; rep(i,j,'primal') =  balance.m(i,j);
+* solve dnlp using nlp maximizing objdnlp; rep(i,j,'dual  ') =  t.l(i,j);
 
 display rep;

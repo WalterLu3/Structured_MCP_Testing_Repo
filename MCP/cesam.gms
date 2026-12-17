@@ -2,8 +2,8 @@ $title Cross Entropy SAM Estimation (CESAM,SEQ=228)
 * Testing repository version of CESAM from the GAMS Model Library (SEQ=228, GAMS 54.3).
 * The test problem is the MCP m_SAMENTROP, the first-order conditions of the
 * cross entropy NLP SAMENTROP. The NLP solve is part of the model: the MCP starts
-* from its solution, scaled by 0.9 in A. Removed: the solver limit iterLim = 5000
-* and the comparison of the NLP and MCP objective values after the MCP solve.
+* from its solution, scaled by 0.9 in A. Commented out: the solver limit
+* iterLim = 5000 and the comparison of the NLP and MCP objective values.
 
 $onText
 CESAM illustrates a cross entropy technique for estimating the cells
@@ -441,6 +441,8 @@ GDPFC.fx = GDPFC0;
 
 Model SAMENTROP / all /;
 
+* [testing repository: commented out, a solver limit]
+* option iterLim = 5000;
 option limRow = 0, limCol = 0, solPrint = on;
 
 * SAMENTROP.optFile   = 1;
@@ -599,6 +601,23 @@ A.l(ii,jj) = 0.9*A.l(ii,jj);
 
 solve m_SAMENTROP using mcp;
 
+* [testing repository: commented out, a check of the benchmark or a solution]
+*Compare NLP and MCP results.
+* Scalar savedent;
+* savedent = dentropy.l;
+
+* DENTROPY.l =  sum((ii,jj)$nonzero(ii,jj), A.l(ii,jj)*(log(A.l(ii,jj)   + epsilon)
+*                                                     - log(Abar1(ii,jj) + epsilon)))
+*            +  sum((ii,jwt), W1.l(ii,jwt)
+*            * (log(W1.l(ii,jwt) + epsilon)
+*            -  log(wbar1(ii,jwt) + epsilon)))
+*            +  sum((macro,jwt), W2.l(macro,jwt)
+*            * (log(W2.l(macro,jwt) + epsilon)
+*            -  log(wbar2(macro,jwt) + epsilon)));
+
+* option decimals = 8;
+* display dentropy.l, savedent;
+* option decimals = 3;
 * END MCP INCLUDE FILE
 
 

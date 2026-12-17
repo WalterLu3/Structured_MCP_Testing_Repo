@@ -1,8 +1,8 @@
 $title Spatial Equilibrium (SPATEQU,SEQ=354)
 * Testing repository version of SPATEQU from the GAMS Model Library (SEQ=354, GAMS 54.3).
-* The test problem is the MCP P2R3_MCP. The library file first solves the
-* alternative LP and NLP formulations, so its MCP starts from their solution; those
-* solves are removed here and their models kept for reference.
+* The test problem is the MCP P2R3_MCP. The solves of the alternative LP and NLP
+* formulations before it are commented out, so the MCP starts from the initial
+* point rather than from their solution.
 
 $onText
 This program is written for the spatial equilibrium model with linear supply
@@ -157,6 +157,11 @@ Model
    P2R3_LinearLog  / DEMLOG, SUPLOG, SDBAL, PDIF, TRANSCOST, SX, DX /
    P2R3_NonLinear  / P2R3_Linear, DEMINT, SUPINT, OBJECT /
    P2R3_MCP        / DEM, SUP, IN_OUT.P, DOM_TRAD.X /;
+
+* [testing repository: commented out, another formulation solved for comparison]
+* solve P2R3_Linear    using  lp minimizing TC;
+* solve P2R3_LinearLog using nlp minimizing TC;
+* solve P2R3_NonLinear using nlp maximizing OBJ;
 
 X.fx(r,r,c) = 0;
 

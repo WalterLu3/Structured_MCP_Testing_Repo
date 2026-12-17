@@ -1,6 +1,6 @@
 $title USDA/ERS CGE Model of the US (ERS82MCP,SEQ=138)
 * Testing repository version of ERS82MCP from the GAMS Model Library (SEQ=138, GAMS 54.3).
-* Removed the solver limit iterLim = 1000.
+* The solver limit iterLim = 1000 is commented out.
 
 $onText
 U.S. CGE MODEL WITH 1982 DATA BASE, Billions of Dollars.
@@ -907,6 +907,8 @@ fs.fx(f)         = fs.l(f);
 * in this case, the gnp deflator.
 pindex.fx = pindex.l;
 
+* [testing repository: commented out, a solver limit]
+* option iterLim = 1000;
 option limRow = 0, limCol = 0, solPrint = off;
 
 * randomize the import prices to make the solution more challenging:
