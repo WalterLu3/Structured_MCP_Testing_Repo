@@ -3244,6 +3244,281 @@
       "options": [
         "run"
       ]
+    },
+    {
+      "name": "freebert",
+      "type": "MCP",
+      "file": "MCP/freebert.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "fried7",
+      "type": "MCP",
+      "file": "MCP/fried7.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "fried8",
+      "type": "MCP",
+      "file": "MCP/fried8.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "gafni",
+      "type": "MCP",
+      "file": "MCP/gafni.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "games",
+      "type": "MCP",
+      "file": "MCP/games.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "golanmcp",
+      "type": "MCP",
+      "file": "MCP/golanmcp.gms",
+      "options": []
+    },
+    {
+      "name": "hydroc06",
+      "type": "MCP",
+      "file": "MCP/hydroc06.gms",
+      "options": []
+    },
+    {
+      "name": "hydroc20",
+      "type": "MCP",
+      "file": "MCP/hydroc20.gms",
+      "options": []
+    },
+    {
+      "name": "kanzow",
+      "type": "MCP",
+      "file": "MCP/kanzow.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "kyh",
+      "type": "MCP",
+      "file": "MCP/kyh.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "kyh-scale",
+      "type": "MCP",
+      "file": "MCP/kyh-scale.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "kyh-scale-mcf",
+      "type": "MCP",
+      "file": "MCP/kyh-scale-mcf.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "methan08",
+      "type": "MCP",
+      "file": "MCP/methan08.gms",
+      "options": []
+    },
+    {
+      "name": "munson4",
+      "type": "MCP",
+      "file": "MCP/munson4.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "ne-hard",
+      "type": "MCP",
+      "file": "MCP/ne-hard.gms",
+      "options": []
+    },
+    {
+      "name": "pizer",
+      "type": "MCP",
+      "file": "MCP/pizer.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "hanskoop",
+      "type": "NCP",
+      "file": "NCP/hanskoop.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "hansmcp_mcplib",
+      "type": "NCP",
+      "file": "NCP/hansmcp_mcplib.gms",
+      "options": []
+    },
+    {
+      "name": "henning",
+      "type": "NCP",
+      "file": "NCP/henning.gms",
+      "options": []
+    },
+    {
+      "name": "jel",
+      "type": "NCP",
+      "file": "NCP/jel.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "jiangqi",
+      "type": "NCP",
+      "file": "NCP/jiangqi.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "josephy",
+      "type": "NCP",
+      "file": "NCP/josephy.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "mathinum",
+      "type": "NCP",
+      "file": "NCP/mathinum.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "mathisum",
+      "type": "NCP",
+      "file": "NCP/mathisum.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "mr5mcp_mcplib",
+      "type": "NCP",
+      "file": "NCP/mr5mcp_mcplib.gms",
+      "options": []
+    },
+    {
+      "name": "munson2",
+      "type": "NCP",
+      "file": "NCP/munson2.gms",
+      "options": []
+    },
+    {
+      "name": "munson3",
+      "type": "NCP",
+      "file": "NCP/munson3.gms",
+      "options": []
+    },
+    {
+      "name": "nash_mcplib",
+      "type": "NCP",
+      "file": "NCP/nash_mcplib.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "pgvon105",
+      "type": "NCP",
+      "file": "NCP/pgvon105.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "pgvon106",
+      "type": "NCP",
+      "file": "NCP/pgvon106.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "powell",
+      "type": "NCP",
+      "file": "NCP/powell.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "friedms",
+      "type": "AVI",
+      "file": "AVI/friedms.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "lincont-new",
+      "type": "AVI",
+      "file": "AVI/lincont-new.gms",
+      "options": []
+    },
+    {
+      "name": "lstest",
+      "type": "AVI",
+      "file": "AVI/lstest.gms",
+      "options": []
+    },
+    {
+      "name": "munson5",
+      "type": "AVI",
+      "file": "AVI/munson5.gms",
+      "options": []
+    },
+    {
+      "name": "munson6",
+      "type": "AVI",
+      "file": "AVI/munson6.gms",
+      "options": []
+    },
+    {
+      "name": "obstacle_mcplib",
+      "type": "AVI",
+      "file": "AVI/obstacle_mcplib.gms",
+      "options": [
+        "dimension",
+        "run"
+      ]
+    },
+    {
+      "name": "munson1",
+      "type": "LCP",
+      "file": "LCP/munson1.gms",
+      "options": []
     }
   ]
 }
