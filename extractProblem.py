@@ -442,6 +442,21 @@ def add_problem(category, source_file, base_dir):
     return record
 
 
+def moved_problem(category, name, base_dir):
+    """Find a model registered under exactly one other type, so that commands written
+    before it moved to a more specific type folder keep working."""
+    try:
+        records = load_problem_records(base_dir)
+    except (OSError, ValueError):
+        return None
+    if any(record["type"] == category and record["name"] == name for record in records):
+        return None
+    others = [record for record in records if record["name"] == name]
+    if len(others) == 1 and (base_dir / others[0]["file"]).is_file():
+        return others[0]
+    return None
+
+
 def extract_problem(args, base_dir):
     """Copy a GAMS source unchanged to tempMCPs/<selected name>.gms."""
     validate_type_name(args.type)
@@ -453,10 +468,15 @@ def extract_problem(args, base_dir):
     # Models must already exist as .gms files; LINLib generation is a separate step.
     model = base_dir / args.type / f"{args.select}.gms"
     if not model.is_file():
-        raise FileNotFoundError(
-            f"Model not found: {model}. "
-            f"Use 'list --type {args.type}' to see available models."
-        )
+        moved = moved_problem(args.type, args.select, base_dir)
+        if moved is None:
+            raise FileNotFoundError(
+                f"Model not found: {model}. "
+                f"Use 'list --type {args.type}' to see available models."
+            )
+        print(f"Note: {args.select} is now registered as {moved['type']}/{args.select}; "
+              f"use --type {moved['type']}.", file=sys.stderr)
+        model = base_dir / moved["file"]
 
     output_dir = base_dir / "tempMCPs"
     if output_dir.is_symlink():
