@@ -360,7 +360,7 @@ Each file poses one test problem, which may come in several instances that diffe
 
 The classes are nested: for example, an LCP is also an NCP, an AVI, and an MCP, and an LPCC is also a QPCC and an MPCC. Choose the most specific one. The complementarity types are solved with GAMS model type `MCP` and the optimization types with `MPEC`. Models that need EMP information or MPSGE go in `EMP/` or `MPSGE/`, whatever their mathematical type.
 
-Models registered before these types were added remain in `MCP/` and `VI/`.
+Models registered before these types were added remain in `MCP/` and `VI/` until they are moved. When a model moves, `extract` with its old `--type` still finds it through `problems.json`, with a note giving the new type, provided the name is registered under exactly one other type. The EMP models `genlingnep1`-`genlingnep5` have moved from `VI/` to `EMP/`.
 
 ### Adding a type
 
@@ -510,7 +510,7 @@ put 'e6'/;
 putclose polystructure;
 ```
 
-For indexed equations, write the names of the individual equation instances, as illustrated in [`VI/bert_oc.gms`](VI/bert_oc.gms). If EMP reformulates the model, the row names must correspond to the generated MCP. Add a dimension parameter only if the model supports varying its size.
+For indexed equations, write the names of the individual equation instances, as illustrated in [`VI/bert_oc.gms`](VI/bert_oc.gms). If EMP reformulates the model, the row names must correspond to the generated MCP. Prefer names to row numbers such as `e12`, which depend on the order the EMP solver chooses. ReSHOP names a row `cons(1,2)` as `cons_1_2`; see [`EMP/genlingnep1.gms`](EMP/genlingnep1.gms). To use `poly.txt` with PATHVICRASH on such a model, put `subsolveropt 1` in `reshop.opt` beside `pathvicrash.opt` and run `gams genlingnep1.gms mcp=pathvicrash optfile=1`. Add a dimension parameter only if the model supports varying its size.
 
 Register and extract a newly added `VI/myVI.gms` model with:
 

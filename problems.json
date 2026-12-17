@@ -947,32 +947,32 @@
     },
     {
       "name": "genlingnep1",
-      "type": "VI",
-      "file": "VI/genlingnep1.gms",
+      "type": "EMP",
+      "file": "EMP/genlingnep1.gms",
       "options": []
     },
     {
       "name": "genlingnep2",
-      "type": "VI",
-      "file": "VI/genlingnep2.gms",
+      "type": "EMP",
+      "file": "EMP/genlingnep2.gms",
       "options": []
     },
     {
       "name": "genlingnep3",
-      "type": "VI",
-      "file": "VI/genlingnep3.gms",
+      "type": "EMP",
+      "file": "EMP/genlingnep3.gms",
       "options": []
     },
     {
       "name": "genlingnep4",
-      "type": "VI",
-      "file": "VI/genlingnep4.gms",
+      "type": "EMP",
+      "file": "EMP/genlingnep4.gms",
       "options": []
     },
     {
       "name": "genlingnep5",
-      "type": "VI",
-      "file": "VI/genlingnep5.gms",
+      "type": "EMP",
+      "file": "EMP/genlingnep5.gms",
       "options": []
     },
     {
