@@ -4941,6 +4941,154 @@
       "options": [
         "dimension"
       ]
+    },
+    {
+      "name": "box",
+      "type": "MPSGE",
+      "file": "MPSGE/box.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "carbon",
+      "type": "MPSGE",
+      "file": "MPSGE/carbon.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "congest",
+      "type": "MPSGE",
+      "file": "MPSGE/congest.gms",
+      "options": []
+    },
+    {
+      "name": "endog",
+      "type": "MPSGE",
+      "file": "MPSGE/endog.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "eta2100",
+      "type": "MPSGE",
+      "file": "MPSGE/eta2100.gms",
+      "options": []
+    },
+    {
+      "name": "gei",
+      "type": "MPSGE",
+      "file": "MPSGE/gei.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "ho",
+      "type": "MPSGE",
+      "file": "MPSGE/ho.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "kuznets",
+      "type": "MPSGE",
+      "file": "MPSGE/kuznets.gms",
+      "options": []
+    },
+    {
+      "name": "multi_mcplib",
+      "type": "MPSGE",
+      "file": "MPSGE/multi_mcplib.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "nepal1",
+      "type": "MPSGE",
+      "file": "MPSGE/nepal1.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "nepal2",
+      "type": "MPSGE",
+      "file": "MPSGE/nepal2.gms",
+      "options": []
+    },
+    {
+      "name": "olg",
+      "type": "MPSGE",
+      "file": "MPSGE/olg.gms",
+      "options": []
+    },
+    {
+      "name": "opening",
+      "type": "MPSGE",
+      "file": "MPSGE/opening.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "romer",
+      "type": "MPSGE",
+      "file": "MPSGE/romer.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "romer2",
+      "type": "MPSGE",
+      "file": "MPSGE/romer2.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "romer3",
+      "type": "MPSGE",
+      "file": "MPSGE/romer3.gms",
+      "options": []
+    },
+    {
+      "name": "spill",
+      "type": "MPSGE",
+      "file": "MPSGE/spill.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "trade12",
+      "type": "MPSGE",
+      "file": "MPSGE/trade12.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "venables",
+      "type": "MPSGE",
+      "file": "MPSGE/venables.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "water",
+      "type": "MPSGE",
+      "file": "MPSGE/water.gms",
+      "options": [
+        "run"
+      ]
     }
   ]
 }
