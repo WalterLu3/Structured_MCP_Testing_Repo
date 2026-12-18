@@ -3244,6 +3244,255 @@
       "options": [
         "run"
       ]
+    },
+    {
+      "name": "acaryA",
+      "type": "AVI",
+      "file": "AVI/acaryA.gms",
+      "options": []
+    },
+    {
+      "name": "acaryA-PS",
+      "type": "AVI",
+      "file": "AVI/acaryA-PS.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "acaryB",
+      "type": "AVI",
+      "file": "AVI/acaryB.gms",
+      "options": []
+    },
+    {
+      "name": "acaryB-PS",
+      "type": "AVI",
+      "file": "AVI/acaryB-PS.gms",
+      "options": []
+    },
+    {
+      "name": "acaryC",
+      "type": "AVI",
+      "file": "AVI/acaryC.gms",
+      "options": []
+    },
+    {
+      "name": "acaryD",
+      "type": "AVI",
+      "file": "AVI/acaryD.gms",
+      "options": []
+    },
+    {
+      "name": "dontchev33",
+      "type": "AVI",
+      "file": "AVI/dontchev33.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "dontchev33-orig",
+      "type": "AVI",
+      "file": "AVI/dontchev33-orig.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "duop",
+      "type": "AVI",
+      "file": "AVI/duop.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "liwu1",
+      "type": "AVI",
+      "file": "AVI/liwu1.gms",
+      "options": [
+        "m",
+        "mu",
+        "nu"
+      ]
+    },
+    {
+      "name": "liwu2",
+      "type": "AVI",
+      "file": "AVI/liwu2.gms",
+      "options": [
+        "m"
+      ]
+    },
+    {
+      "name": "smallcycle",
+      "type": "AVI",
+      "file": "AVI/smallcycle.gms",
+      "options": []
+    },
+    {
+      "name": "spedicato3a",
+      "type": "AVI",
+      "file": "AVI/spedicato3a.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "test9",
+      "type": "AVI",
+      "file": "AVI/test9.gms",
+      "options": []
+    },
+    {
+      "name": "aktfr1",
+      "type": "MCP",
+      "file": "MCP/aktfr1.gms",
+      "options": []
+    },
+    {
+      "name": "aktfr3",
+      "type": "MCP",
+      "file": "MCP/aktfr3.gms",
+      "options": []
+    },
+    {
+      "name": "aktfr5",
+      "type": "MCP",
+      "file": "MCP/aktfr5.gms",
+      "options": []
+    },
+    {
+      "name": "chemeq",
+      "type": "MCP",
+      "file": "MCP/chemeq.gms",
+      "options": []
+    },
+    {
+      "name": "td-bu",
+      "type": "MCP",
+      "file": "MCP/td-bu.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "aktfr2",
+      "type": "NCP",
+      "file": "NCP/aktfr2.gms",
+      "options": []
+    },
+    {
+      "name": "alefeld2",
+      "type": "NCP",
+      "file": "NCP/alefeld2.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "alefeld3a",
+      "type": "NCP",
+      "file": "NCP/alefeld3a.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "alefeld3b",
+      "type": "NCP",
+      "file": "NCP/alefeld3b.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "ejor",
+      "type": "NCP",
+      "file": "NCP/ejor.gms",
+      "options": []
+    },
+    {
+      "name": "kanzow_mcplib2",
+      "type": "NCP",
+      "file": "NCP/kanzow_mcplib2.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "mansol32",
+      "type": "NCP",
+      "file": "NCP/mansol32.gms",
+      "options": []
+    },
+    {
+      "name": "markov-pe",
+      "type": "NCP",
+      "file": "NCP/markov-pe.gms",
+      "options": [
+        "d",
+        "dimension"
+      ]
+    },
+    {
+      "name": "modmathisen",
+      "type": "NCP",
+      "file": "NCP/modmathisen.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "modmathisena",
+      "type": "NCP",
+      "file": "NCP/modmathisena.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "blackscholes",
+      "type": "LCP",
+      "file": "LCP/blackscholes.gms",
+      "options": [
+        "m",
+        "vmax"
+      ]
+    },
+    {
+      "name": "daili1",
+      "type": "LCP",
+      "file": "LCP/daili1.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "daili2",
+      "type": "LCP",
+      "file": "LCP/daili2.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "dongbai",
+      "type": "LCP",
+      "file": "LCP/dongbai.gms",
+      "options": [
+        "dimension",
+        "run"
+      ]
+    },
+    {
+      "name": "spedicato3",
+      "type": "LCP",
+      "file": "LCP/spedicato3.gms",
+      "options": [
+        "dimension"
+      ]
     }
   ]
 }
