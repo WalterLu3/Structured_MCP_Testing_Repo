@@ -3244,6 +3244,24 @@
       "options": [
         "run"
       ]
+    },
+    {
+      "name": "moretoraldo",
+      "type": "AVI",
+      "file": "AVI/moretoraldo.gms",
+      "options": [
+        "active",
+        "cond",
+        "degvar",
+        "dimension",
+        "lifted",
+        "linear",
+        "ndeg",
+        "negeig",
+        "seed",
+        "start",
+        "zeroeig"
+      ]
     }
   ]
 }
