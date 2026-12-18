@@ -3244,6 +3244,248 @@
       "options": [
         "run"
       ]
+    },
+    {
+      "name": "aampec",
+      "type": "MPCC",
+      "file": "MPCC/aampec.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "bard1",
+      "type": "QPCC",
+      "file": "QPCC/bard1.gms",
+      "options": []
+    },
+    {
+      "name": "bard2",
+      "type": "QPEC",
+      "file": "QPEC/bard2.gms",
+      "options": []
+    },
+    {
+      "name": "bard3",
+      "type": "MPCC",
+      "file": "MPCC/bard3.gms",
+      "options": []
+    },
+    {
+      "name": "bartruss3_0",
+      "type": "MPEC",
+      "file": "MPEC/bartruss3_0.gms",
+      "options": []
+    },
+    {
+      "name": "bartruss3_1",
+      "type": "MPEC",
+      "file": "MPEC/bartruss3_1.gms",
+      "options": []
+    },
+    {
+      "name": "bartruss3_2",
+      "type": "MPCC",
+      "file": "MPCC/bartruss3_2.gms",
+      "options": []
+    },
+    {
+      "name": "bartruss3_3",
+      "type": "MPEC",
+      "file": "MPEC/bartruss3_3.gms",
+      "options": []
+    },
+    {
+      "name": "bartruss3_4",
+      "type": "MPEC",
+      "file": "MPEC/bartruss3_4.gms",
+      "options": []
+    },
+    {
+      "name": "bartruss3_5",
+      "type": "MPCC",
+      "file": "MPCC/bartruss3_5.gms",
+      "options": []
+    },
+    {
+      "name": "dempe",
+      "type": "MPCC",
+      "file": "MPCC/dempe.gms",
+      "options": []
+    },
+    {
+      "name": "dempe2",
+      "type": "MPCC",
+      "file": "MPCC/dempe2.gms",
+      "options": []
+    },
+    {
+      "name": "desilva",
+      "type": "MPCC",
+      "file": "MPCC/desilva.gms",
+      "options": []
+    },
+    {
+      "name": "ex9_1_1m",
+      "type": "LPCC",
+      "file": "LPCC/ex9_1_1m.gms",
+      "options": []
+    },
+    {
+      "name": "ex9_1_2m",
+      "type": "LPCC",
+      "file": "LPCC/ex9_1_2m.gms",
+      "options": []
+    },
+    {
+      "name": "ex9_1_3m",
+      "type": "LPCC",
+      "file": "LPCC/ex9_1_3m.gms",
+      "options": []
+    },
+    {
+      "name": "ex9_1_4m",
+      "type": "LPCC",
+      "file": "LPCC/ex9_1_4m.gms",
+      "options": []
+    },
+    {
+      "name": "find",
+      "type": "MPCC",
+      "file": "MPCC/find.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "fjq1",
+      "type": "MPCC",
+      "file": "MPCC/fjq1.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "frictionalblock",
+      "type": "LPCC",
+      "file": "LPCC/frictionalblock.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "gauvin",
+      "type": "QPCC",
+      "file": "QPCC/gauvin.gms",
+      "options": []
+    },
+    {
+      "name": "hq1",
+      "type": "QPCC",
+      "file": "QPCC/hq1.gms",
+      "options": []
+    },
+    {
+      "name": "kehoe1",
+      "type": "MPCC",
+      "file": "MPCC/kehoe1.gms",
+      "options": []
+    },
+    {
+      "name": "kehoe2",
+      "type": "MPCC",
+      "file": "MPCC/kehoe2.gms",
+      "options": []
+    },
+    {
+      "name": "kehoe3",
+      "type": "MPCC",
+      "file": "MPCC/kehoe3.gms",
+      "options": []
+    },
+    {
+      "name": "kojshin3",
+      "type": "MPCC",
+      "file": "MPCC/kojshin3.gms",
+      "options": []
+    },
+    {
+      "name": "kojshin4",
+      "type": "MPCC",
+      "file": "MPCC/kojshin4.gms",
+      "options": []
+    },
+    {
+      "name": "mss",
+      "type": "MPEC",
+      "file": "MPEC/mss.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "nappi",
+      "type": "MPCC",
+      "file": "MPCC/nappi.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "outrata31",
+      "type": "MPCC",
+      "file": "MPCC/outrata31.gms",
+      "options": []
+    },
+    {
+      "name": "outrata32",
+      "type": "MPCC",
+      "file": "MPCC/outrata32.gms",
+      "options": []
+    },
+    {
+      "name": "outrata33",
+      "type": "MPCC",
+      "file": "MPCC/outrata33.gms",
+      "options": []
+    },
+    {
+      "name": "outrata34",
+      "type": "MPCC",
+      "file": "MPCC/outrata34.gms",
+      "options": []
+    },
+    {
+      "name": "oz3",
+      "type": "LPEC",
+      "file": "LPEC/oz3.gms",
+      "options": []
+    },
+    {
+      "name": "tinloi_mpeclib",
+      "type": "QPCC",
+      "file": "QPCC/tinloi_mpeclib.gms",
+      "options": []
+    },
+    {
+      "name": "tinque2",
+      "type": "MPCC",
+      "file": "MPCC/tinque2.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "tinque3",
+      "type": "MPCC",
+      "file": "MPCC/tinque3.gms",
+      "options": []
+    },
+    {
+      "name": "tollmpec",
+      "type": "MPCC",
+      "file": "MPCC/tollmpec.gms",
+      "options": []
     }
   ]
 }
