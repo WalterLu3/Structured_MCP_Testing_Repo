@@ -4,6 +4,7 @@ $title Cross Entropy SAM Estimation (CESAM,SEQ=228)
 * cross entropy NLP SAMENTROP. The NLP solve is part of the model: the MCP starts
 * from its solution, scaled by 0.9 in A. Commented out: the solver limit
 * iterLim = 5000 and the comparison of the NLP and MCP objective values.
+* [testing repository: email addresses in the comments are removed.]
 
 $onText
 CESAM illustrates a cross entropy technique for estimating the cells
@@ -28,8 +29,8 @@ Trade and Macroeconomics Division
 International Food Policy Research Institute (IFPRI)
 2033 K Street, N.W.
 Washington, DC 20006 USA
-Email: S.Robinson@CGIAR.ORG
-       M.El-Said@CGIAR.ORG
+Email: [address removed]
+       [address removed]
 
 Data set is based on a SAM developed by C. Arndt, A. S. Cruz, H. T.
 Jensen, S. Robinson, and F. Tarp, "Social Accounting Matrices
