@@ -9,7 +9,8 @@ import unittest
 
 from argparse import Namespace
 
-from generate_instances import embed_poly_writer, exported_poly_text, qp_header, qp_options, qp_suffix
+from generate_instances import (embed_poly_writer, exported_poly_text, nonlinear_rows, qp_header,
+                                 qp_options, qp_suffix)
 
 RUN_GAMS_TESTS = "--gams-tests" in sys.argv
 if RUN_GAMS_TESTS:
@@ -104,6 +105,27 @@ class QuadraticTermTests(unittest.TestCase):
         self.assertIn("--select agg --qtype householder --qcond 6", header)
 
 
+QCP_SOURCE = """Variables x1, x2, u3, u4;
+Equations e1, e2, e3, e4;
+e1.. eps*x1 - u3 - 2*x1*u4 =N= -1;
+e2.. eps*x2 - u3 - 2*x2*u4 =N= -1;
+e3.. x1 + x2 =E= 1;
+e4.. x1*x1 + x2*x2 + eps*x1 =L= 1;
+Model m /e1.x1, e2.x2, e3.u3, e4.u4/;
+Solve m using MCP;
+"""
+
+
+class QcpRowTests(unittest.TestCase):
+    def test_quadratic_rows_are_not_polyhedral(self):
+        self.assertEqual(nonlinear_rows(QCP_SOURCE, ["e3", "e4"]), {"e4"})
+        self.assertEqual(exported_poly_text(QCP_SOURCE, linear_only=True), "e3\n")
+        self.assertEqual(exported_poly_text(QCP_SOURCE), "e3\ne4\n")
+
+    def test_lp_rows_are_unchanged_by_linear_only(self):
+        self.assertEqual(exported_poly_text(SOURCE, linear_only=True), exported_poly_text(SOURCE))
+
+
 @unittest.skipUnless(RUN_GAMS_TESTS, "Enable GAMS integration checks with --gams-tests")
 class GamsExportTests(unittest.TestCase):
     def test_direct_export_preserves_all_constraint_types_and_bounds(self):
@@ -180,6 +202,32 @@ abort$(abs(x1.l-1.5)>1e-6 or abs(x2.l-0.5)>1e-6) 'Incorrect LP solution';
                 self.assertEqual(result.returncode, 0, result.stdout[-3000:])
         self.assertEqual(rows["diag"], rows["none"])
         self.assertEqual(rows["householder"], rows["none"])
+
+    def test_qcp_export_lists_only_linear_rows_and_solves(self):
+        here = Path(__file__).resolve().parent
+        gams = shutil.which("gams")
+        self.assertIsNotNone(gams)
+        with tempfile.TemporaryDirectory(prefix="linlib-qcp-") as directory:
+            work = Path(directory)
+            for flag, expected in (([], "SKIP_QUADRATIC_CONSTRAINTS"), (["--qcp=1"], "QCP")):
+                result = subprocess.run(
+                    [gams, str(here / "generate_mcp_for_lp.gms"), f"--iname={here / 'instances' / 'cl3a13l1.gdx'}",
+                     "--quad=0", "--batchStatus=status.txt", *flag, "lo=2"],
+                    cwd=work, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
+                )
+                self.assertEqual(result.returncode, 0, result.stdout[-3000:])
+                self.assertEqual((work / "status.txt").read_text().strip(), expected)
+            original = (work / "mcp_formulation.gms").read_text()
+            poly = exported_poly_text(original, linear_only=True)
+            # cl3a13l1 has 44 linear equality rows and 9 quadratic rows
+            self.assertEqual(len(poly.splitlines()), 44)
+            self.assertEqual(len(exported_poly_text(original).splitlines()), 53)
+            source, _ = embed_poly_writer(original, poly)
+            source += "abort$(m.solvestat <> 1 or m.modelstat > 2) 'QCP model did not solve';\n"
+            (work / "standalone.gms").write_text(source)
+            result = subprocess.run([gams, "standalone.gms", "mcp=path", "lo=2"], cwd=work,
+                                    stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+            self.assertEqual(result.returncode, 0, result.stdout[-3000:])
 
 
 if __name__ == "__main__":
