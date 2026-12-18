@@ -25,6 +25,7 @@
 *   run=18  carbon emissions cut by 15%, revenue recycled by a consumption tax
 *   run=19  carbon emissions cut by 20%, revenue recycled lump sum
 *   run=20  carbon emissions cut by 20%, revenue recycled by a consumption tax
+* [testing repository: email addresses in the comments are removed.]
 $if not set run $set run 1
 $ifE (%run%<1)or(%run%>20) $abort --run must be between 1 and 20
 scalar instance_ 'solves done (testing repository: --run selects the instance)' /0/;
@@ -43,7 +44,7 @@ $offtext
 * Integrating Bottom-Up into Top-Down:
 * A Mixed Complementarity Approach
 *
-* Contact the authors at: boehringer@zew.de; tom@mpsge.org
+* Contact the authors at: [address removed]; [address removed]
 *============================================================================
 
 * For plotting the results you must have installed the gnuplot-shareware
