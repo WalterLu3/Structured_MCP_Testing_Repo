@@ -3244,6 +3244,228 @@
       "options": [
         "run"
       ]
+    },
+    {
+      "name": "hs079",
+      "type": "EMP",
+      "file": "EMP/hs079.gms",
+      "options": []
+    },
+    {
+      "name": "hs080",
+      "type": "EMP",
+      "file": "EMP/hs080.gms",
+      "options": []
+    },
+    {
+      "name": "hs081",
+      "type": "EMP",
+      "file": "EMP/hs081.gms",
+      "options": []
+    },
+    {
+      "name": "hs083",
+      "type": "EMP",
+      "file": "EMP/hs083.gms",
+      "options": []
+    },
+    {
+      "name": "hs084",
+      "type": "EMP",
+      "file": "EMP/hs084.gms",
+      "options": []
+    },
+    {
+      "name": "hs085",
+      "type": "EMP",
+      "file": "EMP/hs085.gms",
+      "options": []
+    },
+    {
+      "name": "hs086",
+      "type": "EMP",
+      "file": "EMP/hs086.gms",
+      "options": []
+    },
+    {
+      "name": "hs088",
+      "type": "EMP",
+      "file": "EMP/hs088.gms",
+      "options": []
+    },
+    {
+      "name": "hs089",
+      "type": "EMP",
+      "file": "EMP/hs089.gms",
+      "options": []
+    },
+    {
+      "name": "hs090",
+      "type": "EMP",
+      "file": "EMP/hs090.gms",
+      "options": []
+    },
+    {
+      "name": "hs091",
+      "type": "EMP",
+      "file": "EMP/hs091.gms",
+      "options": []
+    },
+    {
+      "name": "hs092",
+      "type": "EMP",
+      "file": "EMP/hs092.gms",
+      "options": []
+    },
+    {
+      "name": "hs093",
+      "type": "EMP",
+      "file": "EMP/hs093.gms",
+      "options": []
+    },
+    {
+      "name": "hs095",
+      "type": "EMP",
+      "file": "EMP/hs095.gms",
+      "options": []
+    },
+    {
+      "name": "hs096",
+      "type": "EMP",
+      "file": "EMP/hs096.gms",
+      "options": []
+    },
+    {
+      "name": "hs097",
+      "type": "EMP",
+      "file": "EMP/hs097.gms",
+      "options": []
+    },
+    {
+      "name": "hs098",
+      "type": "EMP",
+      "file": "EMP/hs098.gms",
+      "options": []
+    },
+    {
+      "name": "hs099",
+      "type": "EMP",
+      "file": "EMP/hs099.gms",
+      "options": []
+    },
+    {
+      "name": "hs100",
+      "type": "EMP",
+      "file": "EMP/hs100.gms",
+      "options": []
+    },
+    {
+      "name": "hs101",
+      "type": "EMP",
+      "file": "EMP/hs101.gms",
+      "options": []
+    },
+    {
+      "name": "hs102",
+      "type": "EMP",
+      "file": "EMP/hs102.gms",
+      "options": []
+    },
+    {
+      "name": "hs103",
+      "type": "EMP",
+      "file": "EMP/hs103.gms",
+      "options": []
+    },
+    {
+      "name": "hs104",
+      "type": "EMP",
+      "file": "EMP/hs104.gms",
+      "options": []
+    },
+    {
+      "name": "hs105",
+      "type": "EMP",
+      "file": "EMP/hs105.gms",
+      "options": []
+    },
+    {
+      "name": "hs106",
+      "type": "EMP",
+      "file": "EMP/hs106.gms",
+      "options": []
+    },
+    {
+      "name": "hs107",
+      "type": "EMP",
+      "file": "EMP/hs107.gms",
+      "options": []
+    },
+    {
+      "name": "hs108",
+      "type": "EMP",
+      "file": "EMP/hs108.gms",
+      "options": []
+    },
+    {
+      "name": "hs109",
+      "type": "EMP",
+      "file": "EMP/hs109.gms",
+      "options": []
+    },
+    {
+      "name": "hs110",
+      "type": "EMP",
+      "file": "EMP/hs110.gms",
+      "options": []
+    },
+    {
+      "name": "hs111",
+      "type": "EMP",
+      "file": "EMP/hs111.gms",
+      "options": []
+    },
+    {
+      "name": "hs112",
+      "type": "EMP",
+      "file": "EMP/hs112.gms",
+      "options": []
+    },
+    {
+      "name": "hs113",
+      "type": "EMP",
+      "file": "EMP/hs113.gms",
+      "options": []
+    },
+    {
+      "name": "hs114",
+      "type": "EMP",
+      "file": "EMP/hs114.gms",
+      "options": []
+    },
+    {
+      "name": "hs116",
+      "type": "EMP",
+      "file": "EMP/hs116.gms",
+      "options": []
+    },
+    {
+      "name": "hs117",
+      "type": "EMP",
+      "file": "EMP/hs117.gms",
+      "options": []
+    },
+    {
+      "name": "hs118",
+      "type": "EMP",
+      "file": "EMP/hs118.gms",
+      "options": []
+    },
+    {
+      "name": "hs119",
+      "type": "EMP",
+      "file": "EMP/hs119.gms",
+      "options": []
     }
   ]
 }
