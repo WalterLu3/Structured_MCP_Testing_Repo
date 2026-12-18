@@ -3482,6 +3482,12 @@
       "options": [
         "run"
       ]
+    },
+    {
+      "name": "hs048",
+      "type": "EMP",
+      "file": "EMP/hs048.gms",
+      "options": []
     }
   ]
 }
