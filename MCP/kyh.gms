@@ -4,6 +4,7 @@
 * Instances, selected with --run (default 1):
 *   run=1  from the default levels
 *   run=2  from the starting point set before the second solve
+* [testing repository: email addresses in the comments are removed.]
 $if not set run $set run 1
 $ifE (%run%<1)or(%run%>2) $abort --run must be between 1 and 2
 $ontext
@@ -41,7 +42,7 @@ Thank you
 
 sincerely,
 
-Yun Hyeok Kim (kyh@khp.kaist.ac.kr)
+Yun Hyeok Kim ([address removed])
 $offtext
 
  SETS
