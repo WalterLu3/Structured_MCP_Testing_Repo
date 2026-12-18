@@ -5089,6 +5089,267 @@
       "options": [
         "run"
       ]
+    },
+    {
+      "name": "danny1",
+      "type": "NCP",
+      "file": "NCP/danny1.gms",
+      "options": []
+    },
+    {
+      "name": "danny2",
+      "type": "NCP",
+      "file": "NCP/danny2.gms",
+      "options": []
+    },
+    {
+      "name": "danny6",
+      "type": "NCP",
+      "file": "NCP/danny6.gms",
+      "options": []
+    },
+    {
+      "name": "danny10",
+      "type": "NCP",
+      "file": "NCP/danny10.gms",
+      "options": []
+    },
+    {
+      "name": "danny3",
+      "type": "LCP",
+      "file": "LCP/danny3.gms",
+      "options": []
+    },
+    {
+      "name": "danny4",
+      "type": "LCP",
+      "file": "LCP/danny4.gms",
+      "options": []
+    },
+    {
+      "name": "danny5",
+      "type": "LCP",
+      "file": "LCP/danny5.gms",
+      "options": []
+    },
+    {
+      "name": "danny7",
+      "type": "LCP",
+      "file": "LCP/danny7.gms",
+      "options": []
+    },
+    {
+      "name": "danny8",
+      "type": "LCP",
+      "file": "LCP/danny8.gms",
+      "options": []
+    },
+    {
+      "name": "danny9",
+      "type": "LCP",
+      "file": "LCP/danny9.gms",
+      "options": []
+    },
+    {
+      "name": "leyffer",
+      "type": "LCP",
+      "file": "LCP/leyffer.gms",
+      "options": []
+    },
+    {
+      "name": "afsgcp",
+      "type": "AVI",
+      "file": "AVI/afsgcp.gms",
+      "options": [
+        "user1",
+        "user2",
+        "user3",
+        "user4",
+        "user5"
+      ]
+    },
+    {
+      "name": "yihsu",
+      "type": "AVI",
+      "file": "AVI/yihsu.gms",
+      "options": []
+    },
+    {
+      "name": "asean9a",
+      "type": "MCP",
+      "file": "MCP/asean9a.gms",
+      "options": []
+    },
+    {
+      "name": "blagref",
+      "type": "MCP",
+      "file": "MCP/blagref.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "us87",
+      "type": "MCP",
+      "file": "MCP/us87.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "jmu",
+      "type": "MCP",
+      "file": "MCP/jmu.gms",
+      "options": []
+    },
+    {
+      "name": "titan",
+      "type": "MCP",
+      "file": "MCP/titan.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "mge3",
+      "type": "MPSGE",
+      "file": "MPSGE/mge3.gms",
+      "options": []
+    },
+    {
+      "name": "mge4a",
+      "type": "MPSGE",
+      "file": "MPSGE/mge4a.gms",
+      "options": []
+    },
+    {
+      "name": "mge4b",
+      "type": "MPSGE",
+      "file": "MPSGE/mge4b.gms",
+      "options": []
+    },
+    {
+      "name": "mge5",
+      "type": "MPSGE",
+      "file": "MPSGE/mge5.gms",
+      "options": []
+    },
+    {
+      "name": "mge9",
+      "type": "MPSGE",
+      "file": "MPSGE/mge9.gms",
+      "options": []
+    },
+    {
+      "name": "mge10a",
+      "type": "MPSGE",
+      "file": "MPSGE/mge10a.gms",
+      "options": []
+    },
+    {
+      "name": "m1_1s",
+      "type": "MPSGE",
+      "file": "MPSGE/m1_1s.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "m1_1v",
+      "type": "MPSGE",
+      "file": "MPSGE/m1_1v.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "m1_2s",
+      "type": "MPSGE",
+      "file": "MPSGE/m1_2s.gms",
+      "options": []
+    },
+    {
+      "name": "m1_3s",
+      "type": "MPSGE",
+      "file": "MPSGE/m1_3s.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "m1_4as",
+      "type": "MPSGE",
+      "file": "MPSGE/m1_4as.gms",
+      "options": []
+    },
+    {
+      "name": "m1_4s",
+      "type": "MPSGE",
+      "file": "MPSGE/m1_4s.gms",
+      "options": []
+    },
+    {
+      "name": "m1_5s",
+      "type": "MPSGE",
+      "file": "MPSGE/m1_5s.gms",
+      "options": []
+    },
+    {
+      "name": "m1_6s",
+      "type": "MPSGE",
+      "file": "MPSGE/m1_6s.gms",
+      "options": []
+    },
+    {
+      "name": "m1_7s",
+      "type": "MPSGE",
+      "file": "MPSGE/m1_7s.gms",
+      "options": []
+    },
+    {
+      "name": "m1_8s",
+      "type": "MPSGE",
+      "file": "MPSGE/m1_8s.gms",
+      "options": []
+    },
+    {
+      "name": "mrtmge",
+      "type": "MPSGE",
+      "file": "MPSGE/mrtmge.gms",
+      "options": []
+    },
+    {
+      "name": "fiody",
+      "type": "MPSGE",
+      "file": "MPSGE/fiody.gms",
+      "options": []
+    },
+    {
+      "name": "eppa",
+      "type": "MPSGE",
+      "file": "MPSGE/eppa.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "denmark",
+      "type": "MPSGE",
+      "file": "MPSGE/denmark.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "mcp2f",
+      "type": "MPSGE",
+      "file": "MPSGE/mcp2f.gms",
+      "options": [
+        "CAtargetcar",
+        "CAtargettruck",
+        "ntargetcar",
+        "ntargettruck"
+      ]
     }
   ]
 }
