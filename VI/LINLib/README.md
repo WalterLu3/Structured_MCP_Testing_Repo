@@ -28,7 +28,7 @@ python3 VI/LINLib/generate_instances.py --overwrite --verify
 
 The generator uses `instances/` as its input directory and `VI/` as its output directory by default. Existing output files are skipped unless `--overwrite` is supplied. Other directories can be selected with `--instances-dir` and `--output-dir`.
 
-Only continuous LPs are exported, with `--quad=0`. Instances with discrete variables, quadratic terms, or cones are skipped. The summary and per-instance results are recorded in `generation_report.json`; failed conversions have diagnostic logs in `generation_logs/`.
+Only continuous LPs are exported by default, with `--quad=0` (continuous QCPs too with `--qcp`; see below). Instances with discrete variables, quadratic terms, or cones are skipped. The summary and per-instance results are recorded in `generation_report.json`; failed conversions have diagnostic logs in `generation_logs/`.
 
 Most exports preserve the JAMS-generated MCP source and insert the polyhedral row writer. The row names come from the exported complementarity pairs because JAMS can remove rows during preprocessing. Consecutive row names are written with compact GAMS loops, and models with no polyhedral rows create an empty file. If JAMS rejects a continuous LP before writing a model, `export_lp_mcp.gms` exports its affine VI's KKT system directly, retaining fixed bounds, constant constraints, and ranged rows. The report identifies these fallback exports.
 
@@ -59,6 +59,16 @@ written as the VI `F(x) = c + qscale*Q*x` over the LP's feasible set. `Q` has ei
 The export is named `<instance>_q<type><qcond>`, with any other option that differs from its default appended (`agg_qh4`, `agg_qd8`, `agg_qh4s2` for seed 2). Its header documents the construction and the command that regenerates it. QPs are exported through JAMS only; an LP that needs the direct fallback exporter is reported as failed.
 
 References: J. J. Moré and G. Toraldo, Algorithms for bound constrained quadratic programming problems, Numerische Mathematik 55 (1989) 377–400; Y.-H. Dai and R. Fletcher, Projected Barzilai–Borwein methods for large-scale box-constrained quadratic programming, Numerische Mathematik 100 (2005) 21–47.
+
+## Quadratically constrained programs (QCPs)
+
+LINLib also has 26 continuous QCPs (families `cl`, `q`, `qt`, `qssp` and `nql`): a linear objective with convex quadratic constraints. With `--qcp` they are exported too, as the KKT system of the VI `F(x) = c` over the QCP's feasible set:
+
+```bash
+python3 VI/LINLib/generate_instances.py --select cl3a13l1 --qcp --verify
+```
+
+`poly.txt` then lists only the linear rows: rows whose exported definitions contain a product of variables are left out, since they are not polyhedral. The export keeps the instance name and gets a header saying so. Without `--qcp`, QCPs are skipped as before, and `--qcp` cannot be combined with `--qtype`.
 
 ## What does the experiment do?
 
