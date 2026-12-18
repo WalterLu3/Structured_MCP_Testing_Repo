@@ -7,7 +7,9 @@ import sys
 import tempfile
 import unittest
 
-from generate_instances import embed_poly_writer, exported_poly_text
+from argparse import Namespace
+
+from generate_instances import embed_poly_writer, exported_poly_text, qp_header, qp_options, qp_suffix
 
 RUN_GAMS_TESTS = "--gams-tests" in sys.argv
 if RUN_GAMS_TESTS:
@@ -79,6 +81,29 @@ class PolyWriterTests(unittest.TestCase):
         self.assertIn("Scalar linlibPolyRow1;", output)
 
 
+def qp_args(**changes):
+    values = dict(qtype="householder", qcond=4.0, qscale=1.0, qseed=1, qneg=0.0, qzero=0.0)
+    values.update(changes)
+    return Namespace(**values)
+
+
+class QuadraticTermTests(unittest.TestCase):
+    def test_suffix_names_type_condition_and_changed_options(self):
+        self.assertEqual(qp_suffix(qp_args()), "qh4")
+        self.assertEqual(qp_suffix(qp_args(qtype="diag", qcond=8.0)), "qd8")
+        self.assertEqual(qp_suffix(qp_args(qcond=2.5, qseed=3, qneg=0.1)), "qh2p5s3n0p1")
+
+    def test_lp_export_passes_no_quadratic_options(self):
+        self.assertEqual(qp_options(qp_args(qtype="none")), [])
+        self.assertIn("--qtype=householder", qp_options(qp_args()))
+
+    def test_header_is_comments_naming_the_options(self):
+        header = qp_header("agg", qp_args(qcond=6.0))
+        self.assertTrue(all(line.startswith("* ") for line in header.splitlines() if line))
+        self.assertIn("qtype=householder qcond=6", header)
+        self.assertIn("--select agg --qtype householder --qcond 6", header)
+
+
 @unittest.skipUnless(RUN_GAMS_TESTS, "Enable GAMS integration checks with --gams-tests")
 class GamsExportTests(unittest.TestCase):
     def test_direct_export_preserves_all_constraint_types_and_bounds(self):
@@ -130,6 +155,31 @@ abort$(abs(x1.l-1.5)>1e-6 or abs(x2.l-0.5)>1e-6) 'Incorrect LP solution';
             (work / "standalone.gms").write_text(source)
             run(work / "standalone.gms", "mcp=path")
             self.assertEqual((work / "poly.txt").read_text(), poly)
+
+    def test_quadratic_term_keeps_the_lp_rows_and_solves(self):
+        here = Path(__file__).resolve().parent
+        gams = shutil.which("gams")
+        self.assertIsNotNone(gams)
+        rows = {}
+        for qtype in ("none", "diag", "householder"):
+            with tempfile.TemporaryDirectory(prefix=f"linlib-qp-{qtype}-") as directory:
+                work = Path(directory)
+                result = subprocess.run(
+                    [gams, str(here / "generate_mcp_for_lp.gms"), f"--iname={here / 'instances' / 'afiro.gdx'}",
+                     "--quad=0", "--batchStatus=status.txt", *qp_options(qp_args(qtype=qtype)), "lo=2"],
+                    cwd=work, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
+                )
+                self.assertEqual(result.returncode, 0, result.stdout[-3000:])
+                original = (work / "mcp_formulation.gms").read_text()
+                rows[qtype] = exported_poly_text(original)
+                source, _ = embed_poly_writer(original, rows[qtype])
+                source += "abort$(m.solvestat <> 1 or m.modelstat > 2) 'QP model did not solve';\n"
+                (work / "standalone.gms").write_text(source)
+                result = subprocess.run([gams, "standalone.gms", "mcp=path", "lo=2"], cwd=work,
+                                        stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+                self.assertEqual(result.returncode, 0, result.stdout[-3000:])
+        self.assertEqual(rows["diag"], rows["none"])
+        self.assertEqual(rows["householder"], rows["none"])
 
 
 if __name__ == "__main__":
