@@ -120,6 +120,40 @@ $include "%directExport%"
 $exit
 $endif.direct
 
+* Quadratic term options (see F below); the default adds none.
+$if not set quad   $set quad 0
+$if not set qtype  $set qtype none
+$if not set qcond  $set qcond 4
+$if not set qscale $set qscale 1
+$if not set qseed  $set qseed 1
+$if not set qneg   $set qneg 0
+$if not set qzero  $set qzero 0
+$ifThen.qp not %qtype%==none
+$ifThen.ok not %qtype%==diag
+$  if not %qtype%==householder $abort 'qtype must be none, diag or householder'
+$endIf.ok
+$ifE %isLP%=0 $abort 'a quadratic term is only added to continuous LPs'
+option seed = %qseed%;
+set qk 'Householder reflections' / 1*3 /;
+alias (qk,qkk);
+parameter qd(j) 'eigenvalues of Q', qtmp(j), qp(qk,j) 'unit vectors of the reflections',
+          qpp(qk,qkk) 'inner products of p_k and p_kk', qpdp(qk,qkk) 'inner products of p_k and D p_kk';
+qd(j) = 10**((ord(j) - 1)/max(1, card(j) - 1)*%qcond%);
+qtmp(j) = uniform(0,1);
+qd(j)$(qtmp(j) <= %qneg%) = -qd(j);
+qtmp(j) = uniform(0,1);
+qtmp(j)$(ord(j) = 1 or ord(j) = card(j)) = 1;
+qd(j)$(qtmp(j) <= %qzero%) = 0;
+qp(qk,j) = uniform(-1,1);
+qp(qk,j) = qp(qk,j)/sqrt(sum(jj, sqr(qp(qk,jj))));
+qpp(qk,qkk)  = sum(j, qp(qk,j)*qp(qkk,j));
+qpdp(qk,qkk) = sum(j, qp(qk,j)*qd(j)*qp(qkk,j));
+$ifThen.hh %qtype%==householder
+free variables qs(qk) 'reflection scalars of G transpose', qt(qk) 'reflection scalars of G';
+equations qdefs(qk) 'reflections of G transpose', qdeft(qk) 'reflections of G';
+$endIf.hh
+$endIf.qp
+
 $set qpart "%gams.scrdir%qpart.%gams.scrext%"
 $onechoV > "%qpart%"
 $setargs q e
@@ -191,10 +225,36 @@ $offtext
 *c(j)$(c(j)=0) = 0.0000000000000000000000001;
 *b(i)$(b(i)=0) = 0.0000000000000000000000001;
 
+* Optional quadratic term (--qtype=diag or householder): F gains qscale*Q*x with
+* Q = G D G', D = diag(d), d_j = 10^((j-1)/(n-1)*qcond) (a fraction qneg made negative,
+* a fraction qzero set to 0, never the first or last), and for householder
+* G = (I - 2 p3 p3')(I - 2 p2 p2')(I - 2 p1 p1') with random unit vectors p_k
+* (More and Toraldo 1989; Dai and Fletcher 2005). Q is not formed: G'x and G(DG'x)
+* go through 6 free variables qs(k), qt(k) (the scalars p_k'y of the reflections),
+* defined by 6 equations that are paired with them in the VI map, so the VI's
+* constraint set, and poly.txt, are those of the LP. Without qneg/qzero, Q is
+* positive definite with condition number 10^qcond.
+$ifThen.qp not %qtype%==none
+F(j)..
+       c(j) + (eps * xc(j)) + (%quad% * 0.5 * xc(j))
+$ifThen.hh %qtype%==householder
+     + %qscale% * (qd(j)*(xc(j) - 2*sum(qk, qp(qk,j)*qs(qk))) - 2*sum(qk, qp(qk,j)*qt(qk)))
+$else.hh
+     + %qscale% * qd(j)*xc(j)
+$endIf.hh
+       =N= 0;
+$ifThen.hh %qtype%==householder
+* G'x applies p3 first, then p2, then p1; G applies p1 first
+qdefs(qk).. qs(qk) =e= sum(j, qp(qk,j)*xc(j)) - 2*sum(qkk$(ord(qkk) > ord(qk)), qpp(qk,qkk)*qs(qkk));
+qdeft(qk).. qt(qk) =e= sum(j, qp(qk,j)*qd(j)*xc(j)) - 2*sum(qkk, qpdp(qk,qkk)*qs(qkk))
+                     - 2*sum(qkk$(ord(qkk) < ord(qk)), qpp(qk,qkk)*qt(qkk));
+$endIf.hh
+$else.qp
 F(j)..
 *       0 =N= 0;
        c(j) + (eps * xc(j)) + (%quad% * 0.5 * xc(j))  =N= 0;
 *        c(j) =N= 0;
+$endIf.qp
 
 eg(ig)..       sum(jc,  ac (ig,jc )*xc (jc ))
              + sum(jb,  ab (ig,jb )*xb (jb ))
@@ -268,7 +328,11 @@ endEmbeddedCode
 * specify EMP
 
 file fx /"%emp.info%"/;
+$ifThen.qp %qtype%==householder
+putclose fx 'vi f xc qdefs qs qdeft qt';
+$else.qp
 putclose fx 'vi f xc';
+$endIf.qp
 
 * output MCP reformulation of the emp
 

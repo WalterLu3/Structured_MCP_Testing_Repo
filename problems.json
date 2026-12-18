@@ -3233,6 +3233,126 @@
       "options": [
         "run"
       ]
+    },
+    {
+      "name": "25fv47_qh4",
+      "type": "VI",
+      "file": "VI/25fv47_qh4.gms",
+      "options": []
+    },
+    {
+      "name": "25fv47_qh8",
+      "type": "VI",
+      "file": "VI/25fv47_qh8.gms",
+      "options": []
+    },
+    {
+      "name": "adlittle_qh4",
+      "type": "VI",
+      "file": "VI/adlittle_qh4.gms",
+      "options": []
+    },
+    {
+      "name": "adlittle_qh8",
+      "type": "VI",
+      "file": "VI/adlittle_qh8.gms",
+      "options": []
+    },
+    {
+      "name": "afiro_qh4",
+      "type": "VI",
+      "file": "VI/afiro_qh4.gms",
+      "options": []
+    },
+    {
+      "name": "afiro_qh8",
+      "type": "VI",
+      "file": "VI/afiro_qh8.gms",
+      "options": []
+    },
+    {
+      "name": "agg_qh4",
+      "type": "VI",
+      "file": "VI/agg_qh4.gms",
+      "options": []
+    },
+    {
+      "name": "agg_qh8",
+      "type": "VI",
+      "file": "VI/agg_qh8.gms",
+      "options": []
+    },
+    {
+      "name": "bandm_qh4",
+      "type": "VI",
+      "file": "VI/bandm_qh4.gms",
+      "options": []
+    },
+    {
+      "name": "bandm_qh8",
+      "type": "VI",
+      "file": "VI/bandm_qh8.gms",
+      "options": []
+    },
+    {
+      "name": "blend_qh4",
+      "type": "VI",
+      "file": "VI/blend_qh4.gms",
+      "options": []
+    },
+    {
+      "name": "blend_qh8",
+      "type": "VI",
+      "file": "VI/blend_qh8.gms",
+      "options": []
+    },
+    {
+      "name": "israel_qh4",
+      "type": "VI",
+      "file": "VI/israel_qh4.gms",
+      "options": []
+    },
+    {
+      "name": "israel_qh8",
+      "type": "VI",
+      "file": "VI/israel_qh8.gms",
+      "options": []
+    },
+    {
+      "name": "sc50a_qh4",
+      "type": "VI",
+      "file": "VI/sc50a_qh4.gms",
+      "options": []
+    },
+    {
+      "name": "sc50a_qh8",
+      "type": "VI",
+      "file": "VI/sc50a_qh8.gms",
+      "options": []
+    },
+    {
+      "name": "scfxm1_qh4",
+      "type": "VI",
+      "file": "VI/scfxm1_qh4.gms",
+      "options": []
+    },
+    {
+      "name": "scfxm1_qh8",
+      "type": "VI",
+      "file": "VI/scfxm1_qh8.gms",
+      "options": []
+    },
+    {
+      "name": "share2b_qh4",
+      "type": "VI",
+      "file": "VI/share2b_qh4.gms",
+      "options": []
+    },
+    {
+      "name": "share2b_qh8",
+      "type": "VI",
+      "file": "VI/share2b_qh8.gms",
+      "options": []
     }
   ]
 }
