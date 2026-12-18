@@ -1,5 +1,5 @@
 * Testing repository version of renger/fiody.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
-* Source: the MCPLIB folder renger/: model FIO of project ET3, March 1998 (comments below).
+* Source: Renger van Nieuwkoop (the MCPLIB folder renger/): model FIO of project ET3, March 1998 (comments below).
 * MCPLIB runs three files in sequence, each restarting from the one before (set6.gms,
 * aggrss.gms, fiody.gms); here they are one file, in that order, with their data folded in
 * (FIOAGE.dat, scen.ptr, test.gms).

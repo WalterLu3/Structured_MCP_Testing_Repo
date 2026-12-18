@@ -1,5 +1,5 @@
 * Testing repository version of leyffer/leyffer.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
-* Source: the MCPLIB folder leyffer/.
+* Source: Sven Leyffer (the MCPLIB folder leyffer/).
 * An obstacle problem as an MCP with lower bounds.
 * Its include files are folded in: xmat.dat, bmat.dat, Amat.dat.
 set i /35*1055/;
