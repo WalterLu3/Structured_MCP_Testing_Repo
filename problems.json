@@ -3244,6 +3244,143 @@
       "options": [
         "run"
       ]
+    },
+    {
+      "name": "hotelling",
+      "type": "LCP",
+      "file": "LCP/hotelling.gms",
+      "options": [
+        "horizon"
+      ]
+    },
+    {
+      "name": "dtoc1_mcp",
+      "type": "AVI",
+      "file": "AVI/dtoc1_mcp.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "dtoc2_mcp",
+      "type": "AVI",
+      "file": "AVI/dtoc2_mcp.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "dtoc4_mcp",
+      "type": "AVI",
+      "file": "AVI/dtoc4_mcp.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "dtoc5_mcp",
+      "type": "AVI",
+      "file": "AVI/dtoc5_mcp.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "dtoc3_mcp",
+      "type": "MCP",
+      "file": "MCP/dtoc3_mcp.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "dtoc6_mcp",
+      "type": "MCP",
+      "file": "MCP/dtoc6_mcp.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "dtoc7_mcp",
+      "type": "MCP",
+      "file": "MCP/dtoc7_mcp.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "hotelling_emp",
+      "type": "EMP",
+      "file": "EMP/hotelling_emp.gms",
+      "options": [
+        "horizon",
+        "run"
+      ]
+    },
+    {
+      "name": "hotelling_reduced_emp",
+      "type": "EMP",
+      "file": "EMP/hotelling_reduced_emp.gms",
+      "options": [
+        "horizon"
+      ]
+    },
+    {
+      "name": "dtoc1_emp",
+      "type": "EMP",
+      "file": "EMP/dtoc1_emp.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "dtoc2_emp",
+      "type": "EMP",
+      "file": "EMP/dtoc2_emp.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "dtoc3_emp",
+      "type": "EMP",
+      "file": "EMP/dtoc3_emp.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "dtoc4_emp",
+      "type": "EMP",
+      "file": "EMP/dtoc4_emp.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "dtoc5_emp",
+      "type": "EMP",
+      "file": "EMP/dtoc5_emp.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "dtoc6_emp",
+      "type": "EMP",
+      "file": "EMP/dtoc6_emp.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "dtoc7_emp",
+      "type": "EMP",
+      "file": "EMP/dtoc7_emp.gms",
+      "options": [
+        "dimension"
+      ]
     }
   ]
 }
