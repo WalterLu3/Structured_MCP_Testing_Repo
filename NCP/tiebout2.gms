@@ -5,14 +5,15 @@
 * Instances, selected with --run (default 1):
 *   run=1  benchmark equilibrium
 *   run=2  public provision scaled by uniform(0.5, 1.5)
+* [testing repository: email addresses and telephone numbers in the comments are removed.]
 $if not set run $set run 1
 $ifE (%run%<1)or(%run%>2) $abort --run must be between 1 and 2
 $ontext
 Subject: revised model
 Date: Thu, 14 Mar 2002 15:25:04 -0700
-From: "Thomas F. Rutherford" <rutherford@colorado.edu>
-To: Randall Walsh <walshr@colorado.edu>
-CC: Michael Ferris <ferris@cs.wisc.edu>
+From: "Thomas F. Rutherford" [address removed]
+To: Randall Walsh [address removed]
+CC: Michael Ferris [address removed]
 
 I found that if we omit the U() variables from the model it solves the
 large-scale model without any trouble.  Not sure why, but it now works
@@ -22,9 +23,9 @@ fine with 40 households and 20 regions -- solves in a second or less.
 
 --
 Thomas F. Rutherford                    Department of Economics
-Phone (303) 492-5169                    University of Colorado
-Fax (303) 492-8960                      Boulder, CO 80309-0256
-rutherford@colorado.edu                 http://debreu.colorado.edu
+Phone [number removed]                    University of Colorado
+Fax [number removed]                      Boulder, CO 80309-0256
+[address removed]                 http://debreu.colorado.edu
 $offtext
 
 $title  Simple Tiebout Model of Household Location with Public Provision
