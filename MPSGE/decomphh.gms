@@ -5,6 +5,7 @@ $title A Successive Recalibration Algorithm for GE Models with Many Households (
 * on a small top-down model; that algorithm is removed. The workspace setting
 * and the timing are commented out. Option --dimension (default 1000; --nhh in
 * the library file) sets the number of households.
+* [testing repository: email addresses in the comments are removed.]
 
 $onText
 This program constitutes explicit documentation of the solution
@@ -22,7 +23,7 @@ Oleksandr Shepotylo, University of Maryland
 
 September, 2004
 
-Contact: dtarr@worldbank.org
+Contact: [address removed]
 
 This is a small GAMS program which formulates a simple exchange model
 with multiple households and shows how the model can be solved either
