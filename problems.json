@@ -5592,6 +5592,244 @@
       "type": "MPCC",
       "file": "MPCC/tollmpec.gms",
       "options": []
+    },
+    {
+      "name": "hs001",
+      "type": "EMP",
+      "file": "EMP/hs001.gms",
+      "options": []
+    },
+    {
+      "name": "hs002",
+      "type": "EMP",
+      "file": "EMP/hs002.gms",
+      "options": []
+    },
+    {
+      "name": "hs003",
+      "type": "EMP",
+      "file": "EMP/hs003.gms",
+      "options": []
+    },
+    {
+      "name": "hs004",
+      "type": "EMP",
+      "file": "EMP/hs004.gms",
+      "options": []
+    },
+    {
+      "name": "hs005",
+      "type": "EMP",
+      "file": "EMP/hs005.gms",
+      "options": []
+    },
+    {
+      "name": "hs006",
+      "type": "EMP",
+      "file": "EMP/hs006.gms",
+      "options": []
+    },
+    {
+      "name": "hs007",
+      "type": "EMP",
+      "file": "EMP/hs007.gms",
+      "options": []
+    },
+    {
+      "name": "hs008",
+      "type": "EMP",
+      "file": "EMP/hs008.gms",
+      "options": []
+    },
+    {
+      "name": "hs009",
+      "type": "EMP",
+      "file": "EMP/hs009.gms",
+      "options": []
+    },
+    {
+      "name": "hs010",
+      "type": "EMP",
+      "file": "EMP/hs010.gms",
+      "options": []
+    },
+    {
+      "name": "hs011",
+      "type": "EMP",
+      "file": "EMP/hs011.gms",
+      "options": []
+    },
+    {
+      "name": "hs012",
+      "type": "EMP",
+      "file": "EMP/hs012.gms",
+      "options": []
+    },
+    {
+      "name": "hs013",
+      "type": "EMP",
+      "file": "EMP/hs013.gms",
+      "options": []
+    },
+    {
+      "name": "hs014",
+      "type": "EMP",
+      "file": "EMP/hs014.gms",
+      "options": []
+    },
+    {
+      "name": "hs015",
+      "type": "EMP",
+      "file": "EMP/hs015.gms",
+      "options": []
+    },
+    {
+      "name": "hs016",
+      "type": "EMP",
+      "file": "EMP/hs016.gms",
+      "options": []
+    },
+    {
+      "name": "hs017",
+      "type": "EMP",
+      "file": "EMP/hs017.gms",
+      "options": []
+    },
+    {
+      "name": "hs018",
+      "type": "EMP",
+      "file": "EMP/hs018.gms",
+      "options": []
+    },
+    {
+      "name": "hs019",
+      "type": "EMP",
+      "file": "EMP/hs019.gms",
+      "options": []
+    },
+    {
+      "name": "hs020",
+      "type": "EMP",
+      "file": "EMP/hs020.gms",
+      "options": []
+    },
+    {
+      "name": "hs021",
+      "type": "EMP",
+      "file": "EMP/hs021.gms",
+      "options": []
+    },
+    {
+      "name": "hs022",
+      "type": "EMP",
+      "file": "EMP/hs022.gms",
+      "options": []
+    },
+    {
+      "name": "hs023",
+      "type": "EMP",
+      "file": "EMP/hs023.gms",
+      "options": []
+    },
+    {
+      "name": "hs024",
+      "type": "EMP",
+      "file": "EMP/hs024.gms",
+      "options": []
+    },
+    {
+      "name": "hs025",
+      "type": "EMP",
+      "file": "EMP/hs025.gms",
+      "options": []
+    },
+    {
+      "name": "hs026",
+      "type": "EMP",
+      "file": "EMP/hs026.gms",
+      "options": []
+    },
+    {
+      "name": "hs027",
+      "type": "EMP",
+      "file": "EMP/hs027.gms",
+      "options": []
+    },
+    {
+      "name": "hs028",
+      "type": "EMP",
+      "file": "EMP/hs028.gms",
+      "options": []
+    },
+    {
+      "name": "hs029",
+      "type": "EMP",
+      "file": "EMP/hs029.gms",
+      "options": []
+    },
+    {
+      "name": "hs030",
+      "type": "EMP",
+      "file": "EMP/hs030.gms",
+      "options": []
+    },
+    {
+      "name": "hs031",
+      "type": "EMP",
+      "file": "EMP/hs031.gms",
+      "options": []
+    },
+    {
+      "name": "hs032",
+      "type": "EMP",
+      "file": "EMP/hs032.gms",
+      "options": []
+    },
+    {
+      "name": "hs033",
+      "type": "EMP",
+      "file": "EMP/hs033.gms",
+      "options": []
+    },
+    {
+      "name": "hs034",
+      "type": "EMP",
+      "file": "EMP/hs034.gms",
+      "options": []
+    },
+    {
+      "name": "hs035",
+      "type": "EMP",
+      "file": "EMP/hs035.gms",
+      "options": []
+    },
+    {
+      "name": "hs036",
+      "type": "EMP",
+      "file": "EMP/hs036.gms",
+      "options": []
+    },
+    {
+      "name": "hs037",
+      "type": "EMP",
+      "file": "EMP/hs037.gms",
+      "options": []
+    },
+    {
+      "name": "hs034_mcp",
+      "type": "MCP",
+      "file": "MCP/hs034_mcp.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "hs035_mcp",
+      "type": "LCP",
+      "file": "LCP/hs035_mcp.gms",
+      "options": [
+        "run"
+      ]
     }
   ]
 }
