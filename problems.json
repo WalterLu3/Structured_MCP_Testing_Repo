@@ -6296,6 +6296,24 @@
       "type": "EMP",
       "file": "EMP/hs119.gms",
       "options": []
+    },
+    {
+      "name": "moretoraldo",
+      "type": "AVI",
+      "file": "AVI/moretoraldo.gms",
+      "options": [
+        "active",
+        "cond",
+        "degvar",
+        "dimension",
+        "lifted",
+        "linear",
+        "ndeg",
+        "negeig",
+        "seed",
+        "start",
+        "zeroeig"
+      ]
     }
   ]
 }
