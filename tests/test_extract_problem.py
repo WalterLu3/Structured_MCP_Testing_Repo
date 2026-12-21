@@ -310,6 +310,30 @@ class ExtractionTests(ExtractionFixture):
         self.assertEqual(error.getvalue(), "")
         run.assert_not_called()
 
+    def write_moved_model(self, *categories):
+        for category in categories:
+            (self.root / category).mkdir(exist_ok=True)
+            (self.root / category / "moved.gms").write_text(f"* moved to {category}\n")
+        (self.root / "problems.json").write_text(json.dumps({
+            "types": ["MCP", "VI", "EMP", "AVI"],
+            "problems": [{"name": "moved", "type": c, "file": f"{c}/moved.gms"} for c in categories],
+        }))
+
+    def test_extracts_a_model_moved_to_another_type_with_a_note(self):
+        self.write_moved_model("EMP")
+        error = StringIO()
+        with patch.object(extraction, "BASE_DIR", self.root), redirect_stdout(StringIO()), redirect_stderr(error):
+            code = extraction.main(["extract", "--type", "VI", "--select", "moved"])
+        self.assertEqual(code, 0)
+        self.assertEqual((self.root / "tempMCPs" / "moved.gms").read_text(), "* moved to EMP\n")
+        self.assertIn("now registered as EMP/moved", error.getvalue())
+
+    def test_does_not_guess_between_several_other_types(self):
+        self.write_moved_model("EMP", "AVI")
+        with self.assertRaisesRegex(FileNotFoundError, "Model not found"):
+            extraction.extract_problem(extraction.parse_arguments(
+                ["extract", "--type", "VI", "--select", "moved"]), self.root)
+
 
 class TypeRegistrationTests(ExtractionFixture):
     def test_add_type_creates_folder_and_preserves_existing_records(self):
