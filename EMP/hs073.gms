@@ -1,0 +1,55 @@
+* Testing repository version of hs073.gms from the Hock and Schittkowski Suite in PrincetonLib
+*   (GAMS World, https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence), a GAMS
+*   translation of Vanderbei's AMPL models (https://vanderbei.princeton.edu/ampl/nlmodels/hs/).
+* Problem 73 of Hock and Schittkowski: an NLP minimizing obj, with its KKT conditions formed by
+*   EMP.
+* Reference: Hock, W, and Schittkowski, K, Test Examples for Nonlinear Programming Codes. Lecture
+*   Notes in Economics and Mathematical Systems 187, Springer, 1981.
+* The NLP solve is commented out. In its place, EMP annotations in ReSHOP syntax put the single
+*   minimizing agent in Nash(), so ReSHOP forms its KKT conditions and solves them as an MCP;
+*   option emp = reshop is needed for that syntax.
+$Set N 4
+Set I /i1*i%N%/;
+
+Positive Variable X(i) ;
+Variable Obj ;
+
+Equation constr1 , constr2 , constr3 , Def_obj ;
+
+constr1.. 2.3*x['i1'] + 5.6*x['i2'] + 11.1*x['i3'] + 1.3*x['i4'] =e=5;
+
+constr2..     12*x['i1'] + 11.9*x['i2'] + 41.8*x['i3'] + 52.1*x['i4'] =e=
+              21 + 1.645*sqrt(0.28*sqr(x['i1']) + 0.19*sqr(x['i2']) +
+              20.5*sqr(x['i3']) + 0.62*sqr(x['i4']));
+
+constr3.. sum{i,x[i]}=e=1;
+
+Def_obj.. obj=e=24.55*x['i1'] + 26.75*x['i2'] + 39*x['i3'] + 40.50*x['i4'] ;
+
+x.l['i1'] = 1;
+x.l['i2'] = 1;
+x.l['i3'] = 1;
+x.l['i4'] = 1;
+
+*"optimal solution as starting point \n";
+
+*x.l['i1'] = 0.6355216 ;
+*x.l['i2'] = -0.12e-11 ;
+*x.l['i3'] = 0.3127019 ;
+*x.l['i4'] = 0.5177655 ;
+
+Model hs073 /all/;
+
+* [testing repository: commented out, the NLP solve; the model is solved using EMP below]
+* Solve hs073 using nlp minimazing obj ;
+embeddedCode reshop:
+opt: min obj X constr1 constr2 constr3 Def_obj
+equ: Nash(opt)
+endEmbeddedCode
+* ReSHOP syntax needs the ReSHOP EMP solver (JAMS, the default, cannot read it):
+option emp = reshop;
+solve hs073 using emp;
+
+obj.l = obj.l - 29.894378;
+display x.l;
+display obj.l;
