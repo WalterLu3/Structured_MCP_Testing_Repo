@@ -77,6 +77,9 @@ $if gdxSymExist e $loadM e v ei qobj q ik
 $eval haveQOBJ card(qobj)<>0
 $eval haveQEQU card(q)<>0
 $eval isLP     card(j) eq card(jc)
+* --qcp=1 also accepts quadratic constraints (a continuous QCP): the export is then the
+* KKT system of the VI over the QCP's convex set, and only its linear rows are polyhedral.
+$if not set qcp $set qcp 0
 $ifthen.batch set batchStatus
 $ifthenE.kind %isLP%=0
 $echo SKIP_DISCRETE > "%batchStatus%"
@@ -84,12 +87,14 @@ $exit
 $elseifE.kind %haveQOBJ%<>0
 $echo SKIP_QUADRATIC_OBJECTIVE > "%batchStatus%"
 $exit
-$elseifE.kind %haveQEQU%<>0
+$elseifE.kind '%haveQEQU%<>0 and %qcp%=0'
 $echo SKIP_QUADRATIC_CONSTRAINTS > "%batchStatus%"
 $exit
 $elseifE.kind card(ik)>0
 $echo SKIP_CONES > "%batchStatus%"
 $exit
+$elseifE.kind %haveQEQU%<>0
+$echo QCP > "%batchStatus%"
 $else.kind
 $echo LP > "%batchStatus%"
 $endif.kind
@@ -133,6 +138,7 @@ $ifThen.ok not %qtype%==diag
 $  if not %qtype%==householder $abort 'qtype must be none, diag or householder'
 $endIf.ok
 $ifE %isLP%=0 $abort 'a quadratic term is only added to continuous LPs'
+$ifE %haveQEQU%<>0 $abort 'a quadratic term is not added to a QCP'
 option seed = %qseed%;
 set qk 'Householder reflections' / 1*3 /;
 alias (qk,qkk);
@@ -353,6 +359,6 @@ $if %haveQOBJ%%haveQEQU%==00 $set MTYPE MIP
 $ifE card(j)=card(jc) $set MTYPE r%MTYPE%
 
 * solve problem using EMP
-if (%isLP%<>0 and %haveQOBJ%=0 and %haveQEQU%=0,
+if (%isLP%<>0 and %haveQOBJ%=0 and (%haveQEQU%=0 or %qcp%=1),
  solve m using emp;
 );

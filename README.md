@@ -186,6 +186,8 @@ python3 VI/LINLib/generate_instances.py --select agg --qtype householder --qcond
 
 The repository includes `<lp>_qh4` and `<lp>_qh8` for ten Netlib LPs (afiro, adlittle, sc50a, blend, share2b, israel, agg, bandm, scfxm1, 25fv47). See the [LINLib instructions](VI/LINLib/README.md#quadratic-programs-with-chosen-conditioning) for the other options.
 
+With `--qcp`, the generator also exports LINLib's 26 continuous QCPs (linear objective, convex quadratic constraints) as VIs over their feasible sets, with `poly.txt` listing only the linear rows; see the [LINLib instructions](VI/LINLib/README.md#quadratically-constrained-programs-qcps).
+
 ## PATHVI experiments
 
 The PATHVI experiments compare three crash configurations: PNewton, Lemke ray start, and PATHVI ray start. First extract a model with VI structure, such as `bert_oc`, as shown above.
