@@ -1,7 +1,18 @@
 {
   "types": [
     "MCP",
-    "VI"
+    "VI",
+    "NCP",
+    "LCP",
+    "AVI",
+    "MPCC",
+    "QPCC",
+    "LPCC",
+    "MPEC",
+    "QPEC",
+    "LPEC",
+    "EMP",
+    "MPSGE"
   ],
   "problems": [
     {

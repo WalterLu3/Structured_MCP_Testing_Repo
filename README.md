@@ -12,6 +12,8 @@ General MCP/VI extraction uses `extractProblem.py` from the repository root. Sto
 - **Python 3** for the extraction scripts. These scripts use only the Python standard library.
 - **GAMS** for running models and experiments, with the `gams` executable available on your `PATH` and a valid license for the selected model size and solvers. Listing, registration, and extraction only require Python.
 - **PATH** for solving MCPs.
+- **An MPEC solver**, such as NLPEC or KNITRO, for the MPCC, QPCC, LPCC, MPEC, QPEC and LPEC models.
+- **MPSGE**, as included with GAMS, for MPSGE models.
 - **EMP support**, including JAMS or ReSHOP as required by the selected model. The stochastic equilibrium algorithms and several stochastic optimization experiments use ReSHOP, including its embedded modeling syntax. Other experiments use PATHNLP or an LP/NLP solver.
 - **An experimental PATH build** for the PATHVI crash method and the experimental basis package options. Availability depends on the solver build; these options should not be assumed to exist in a standard installation.
 - **A compiled UMFPACK basis library** when testing the UMFPACK option.
@@ -29,6 +31,9 @@ The [`solver/`](solver/) directory contains an experimental PATHVICRASH build fo
 | [`problems.txt`](problems.txt) | Example names-only list for batch extraction. |
 | [`MCP/`](MCP/) | Standard MCP models, including selected MCPLIB problems. |
 | [`VI/`](VI/) | Standalone models with VI structure and supporting experiments. |
+| `NCP/`, `LCP/`, `AVI/` | Complementarity and VI models of the more specific types described in [Problem types](#problem-types). |
+| `MPCC/`, `QPCC/`, `LPCC/`, `MPEC/`, `QPEC/`, `LPEC/` | Optimization problems with complementarity or equilibrium constraints; see [Problem types](#problem-types). |
+| `EMP/`, `MPSGE/` | Models that need EMP information or MPSGE to specify them; see [Problem types](#problem-types). |
 | [`VI/LINLib/`](VI/LINLib/) | LINLib instances and scripts for reformulating continuous LPs as VIs/MCPs. |
 | [`VI/vimod/`](VI/vimod/) | Additional VI datasets and experiment scripts. |
 | [`VI/small_test/`](VI/small_test/) | Small VI examples and solver option files. |
@@ -98,7 +103,7 @@ python3 extractProblem.py extract --type PROBLEM_TYPE --select MODEL_NAME
 
 | Argument | Description |
 | --- | --- |
-| `--type` | Required. Selects the type folder, initially `MCP` or `VI`. |
+| `--type` | Required. Selects the type folder, such as `MCP` or `VI`; see [Problem types](#problem-types). |
 | `--select` | Required. Selects the model name without the `.gms` extension. |
 
 The root script copies `<type>/<model>.gms` to `<repository>/tempMCPs/<model>.gms`, regardless of the directory from which the script is invoked. It prints the completed output path. The source is copied byte for byte, including parameter defaults, `%...%` references, solve statements, and any code that writes `poly.txt`. A failed copy preserves the previous output.
@@ -148,7 +153,7 @@ python3 extractProblem.py --help
 python3 extractProblem.py extract --help
 ```
 
-Type folders start with `MCP` and `VI` and can be extended with `addType`. The numerical data in pre-generated LP models are fixed at generation time. Use the GAMS entry points below for stochastic experiments.
+The registered type folders are described in [Problem types](#problem-types); more can be added with `addType`. The numerical data in pre-generated LP models are fixed at generation time. Use the GAMS entry points below for stochastic experiments.
 
 ### Generating the LINLib LP collection
 
@@ -319,6 +324,44 @@ The main files are:
 
 ## Registering problem types and models
 
+### Problem types
+
+The type folders are collections of models written in GAMS. They document the models themselves, not the performance of solvers or the validity of solutions, which are assessed outside this repository. A model file should therefore not select a solver, set solver options, option files or limits, or record solver results. The one exception is `option emp=reshop;` in a model written in ReSHOP's syntax (`embeddedCode reshop`), which the default EMP solver, JAMS, cannot read; we prefer that syntax to the older EMP information file for new EMP models. Solutions reported in the model's source may be quoted in its documentation.
+
+Each model is stored in the folder of the most specific type that describes the problem it poses:
+
+| Type | Problem |
+| --- | --- |
+| `MCP` | Mixed complementarity problem: nonlinear F, general bounds on the variables. |
+| `NCP` | Nonlinear complementarity problem: nonlinear F; each variable has one finite bound or is fixed. |
+| `LCP` | Linear complementarity problem: as `NCP`, with affine F. |
+| `VI` | Variational inequality: nonlinear F over a general set. Convexity of the set is not tested. |
+| `AVI` | Affine VI: affine F over a polyhedral set, including an affine MCP with general bounds. |
+| `MPCC` | Nonlinear program with complementarity constraints. |
+| `QPCC` | Quadratic objective, linear constraints, and linear complementarity constraints. |
+| `LPCC` | As `QPCC`, with a linear objective. |
+| `MPEC` | Optimization problem with a VI or other equilibrium problem as a constraint. |
+| `QPEC` | Quadratic objective, linear constraints, and an AVI constraint. |
+| `LPEC` | As `QPEC`, with a linear objective. |
+| `EMP` | Model solved `using emp`, which needs its EMP information to be fully specified. |
+| `MPSGE` | Model written in MPSGE, which generates its MCP. |
+
+The type is judged on the problem the model poses, after these simplifications, none of which changes the problem:
+
+- A fixed variable, with equal lower and upper bounds, is removed together with its matched row, since the pair imposes no condition.
+- A row matched to a free variable is an equation. In the optimization types it is an ordinary constraint of the outer problem.
+- A one-sided bound, x >= l or x <= u, is equivalent to x >= 0 after shifting or reflecting the variable.
+
+For example, an LCP may contain fixed variables and variables with a single finite lower or upper bound. A complementarity model whose variables are all free is a square system of equations and stays in `MCP`. An optimization model with no complementarity pairs left after these simplifications is an ordinary NLP, QP or LP, not an MPEC test problem.
+
+Bounds are often set at run time, so the type is judged on the models that GAMS generates, not on the source text alone.
+
+Each file poses one test problem, which may come in several instances that differ in data or starting point. Select the instance with a runtime option that has a default, such as `run` in [`MCP/kojshin.gms`](MCP/kojshin.gms), so that each GAMS call solves one instance, and document the option's values in the file. The file goes in the folder of the most specific type that covers all of its instances: for example, a file whose instances are LCPs and NCPs goes in `NCP/`. A file whose instances include both complementarity and optimization problems should be split. Other solves are allowed only as part of the model and must be documented, such as an NLP that computes a starting point.
+
+The classes are nested: for example, an LCP is also an NCP, an AVI, and an MCP, and an LPCC is also a QPCC and an MPCC. Choose the most specific one. The complementarity types are solved with GAMS model type `MCP` and the optimization types with `MPEC`. Models that need EMP information or MPSGE go in `EMP/` or `MPSGE/`, whatever their mathematical type.
+
+Models registered before these types were added remain in `MCP/` and `VI/`.
+
 ### Adding a type
 
 Register a new type and create its folder with:
@@ -455,7 +498,7 @@ cd ..
 
 ### Models with VI structure
 
-Add a standalone `.gms` file directly to `VI/`. For a VI already expressed as an MCP, include code that writes the polyhedral row names to `poly.txt` before the solve statement. For example, if the polyhedral equations are named `e3`, `e4`, `e5`, and `e6`:
+Add a standalone `.gms` file directly to `VI/`, or to `AVI/` for an affine VI. For a VI already expressed as an MCP, include code that writes the polyhedral row names to `poly.txt` before the solve statement. For example, if the polyhedral equations are named `e3`, `e4`, `e5`, and `e6`:
 
 ```gams
 file polystructure / 'poly.txt' /;
@@ -484,7 +527,7 @@ Submit new problems through a pull request. If you do not have write access, for
 git switch -c add-new-problem
 ```
 
-Include the `.gms` source with parameter defaults, its entry in `problems.json` (updated automatically by `addProblem`), and any required supporting inputs. Document the model's source or reference, parameters, and how to run it. For VI models, include the code that writes the matching `poly.txt`. Generated copies in `tempMCPs/`, listings, and logs should be excluded; updating the example batch list `problems.txt` is optional.
+Include the `.gms` source with parameter defaults, its entry in `problems.json` (updated automatically by `addProblem`), and any required supporting inputs. Document the model's source or reference, parameters, and how to run it. Place the model in the most specific folder described in [Problem types](#problem-types). For VI and AVI models, include the code that writes the matching `poly.txt`. Generated copies in `tempMCPs/`, listings, and logs should be excluded; updating the example batch list `problems.txt` is optional.
 
 After registering and testing the model as described above, stage the source, registry, and any added documentation or supporting inputs, then commit and push the contribution. For example:
 
