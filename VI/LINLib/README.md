@@ -37,6 +37,29 @@ With `--verify`, the generator executes a temporary copy of each new model with 
 Packaging tests can be run with `python3 -B -m unittest discover -s VI/LINLib -p 'test_generate_instances.py'`. The optional GAMS regression test, `python3 -B VI/LINLib/test_generate_instances.py --gams-tests`, also checks the direct exporter on a small LP with equality, inequality, and ranged constraints.
 
 
+## Quadratic programs with chosen conditioning
+
+The generator can add a quadratic term to each continuous LP, so the export is the KKT system of the QP
+
+    min c'x + 1/2 qscale x'Qx   subject to the LP's constraints,
+
+written as the VI `F(x) = c + qscale*Q*x` over the LP's feasible set. `Q` has eigenvalues `d_j = 10^((j-1)/(n-1)*qcond)`, so with no negative or zero eigenvalues it is positive definite with condition number `10^qcond` and the QP has a unique solution.
+
+| Option | Default | Meaning |
+|---|---|---|
+| `--qtype` | `none` | `none` (the LP), `diag` (`Q = D`) or `householder` (`Q = G D G'`, `G = (I - 2 p3 p3')(I - 2 p2 p2')(I - 2 p1 p1')` with random unit vectors `p_k`) |
+| `--qcond` | 4 | log10 of the condition number |
+| `--qscale` | 1 | multiplier of `Q` |
+| `--qseed` | 1 | random seed |
+| `--qneg` | 0 | fraction of negative eigenvalues (a nonconvex QP; the KKT system is still an AVI) |
+| `--qzero` | 0 | fraction of zero eigenvalues (never the first or last) |
+
+`Q` is never formed. For `householder`, `G'x` and `G(DG'x)` go through six free variables (the scalars `p_k'y` of the reflections), defined by six linear equations that are part of the VI map, so the VI's constraint set and `poly.txt` are exactly the LP's. Each row of `F` has a handful of nonzeros, so large LPs stay sparse.
+
+The export is named `<instance>_q<type><qcond>`, with any other option that differs from its default appended (`agg_qh4`, `agg_qd8`, `agg_qh4s2` for seed 2). Its header documents the construction and the command that regenerates it. QPs are exported through JAMS only; an LP that needs the direct fallback exporter is reported as failed.
+
+References: J. J. Moré and G. Toraldo, Algorithms for bound constrained quadratic programming problems, Numerische Mathematik 55 (1989) 377–400; Y.-H. Dai and R. Fletcher, Projected Barzilai–Borwein methods for large-scale box-constrained quadratic programming, Numerische Mathematik 100 (2005) 21–47.
+
 ## What does the experiment do?
 
 We reformulate an LP problem as an AVI problem, and solve it using PATH and PATHVI as crash method.

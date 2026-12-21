@@ -176,6 +176,16 @@ python3 extractProblem.py extract --type VI --select agg
 
 The extractor requires the selected `.gms` file to exist; missing models produce an error with a suggestion to use the `list` command.
 
+### Generating QPs from the LINLib LPs
+
+With `--qtype`, the generator adds a quadratic term with a chosen condition number to each LP, turning it into a QP over the same feasible set: `F(x) = c + qscale*Q*x` with `Q = D` (`--qtype diag`) or `Q = G D G'` (`--qtype householder`, three random Householder reflections, as in Moré and Toraldo's and Dai and Fletcher's test problems). `D` has eigenvalues from 1 to `10^qcond`. The export is named after the instance and the options, for example `VI/agg_qh4.gms`, and its header records how to regenerate it:
+
+```bash
+python3 VI/LINLib/generate_instances.py --select agg --qtype householder --qcond 4 --verify
+```
+
+The repository includes `<lp>_qh4` and `<lp>_qh8` for ten Netlib LPs (afiro, adlittle, sc50a, blend, share2b, israel, agg, bandm, scfxm1, 25fv47). See the [LINLib instructions](VI/LINLib/README.md#quadratic-programs-with-chosen-conditioning) for the other options.
+
 ## PATHVI experiments
 
 The PATHVI experiments compare three crash configurations: PNewton, Lemke ray start, and PATHVI ray start. First extract a model with VI structure, such as `bert_oc`, as shown above.
