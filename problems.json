@@ -3528,6 +3528,20 @@
       "type": "MPSGE",
       "file": "MPSGE/vonthmge.gms",
       "options": []
+    },
+    {
+      "name": "prisoner",
+      "type": "EMP",
+      "file": "EMP/prisoner.gms",
+      "options": []
+    },
+    {
+      "name": "nash",
+      "type": "MPEC",
+      "file": "MPEC/nash.gms",
+      "options": [
+        "run"
+      ]
     }
   ]
 }
