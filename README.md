@@ -29,9 +29,9 @@ The [`solver/`](solver/) directory contains an experimental PATHVICRASH build fo
 | [`extractProblem.py`](extractProblem.py) | Register, list, or extract models individually or from a text list. |
 | [`problems.json`](problems.json) | Central registry of types, problem names, source files, and detected runtime options. |
 | [`problems.txt`](problems.txt) | Example names-only list for batch extraction. |
-| [`MCP/`](MCP/) | Standard MCP models, including selected MCPLIB problems. |
+| [`MCP/`](MCP/) | Standard MCP models, including selected MCPLIB problems and MCP models of the GAMS Model Library. |
 | [`VI/`](VI/) | Standalone models with VI structure and supporting experiments. |
-| `NCP/`, `LCP/`, `AVI/` | Complementarity and VI models of the more specific types described in [Problem types](#problem-types). |
+| `NCP/`, `LCP/`, `AVI/` | Complementarity and VI models of the more specific types described in [Problem types](#problem-types), including the MCP models of the GAMS Model Library. |
 | `MPCC/`, `QPCC/`, `LPCC/`, `MPEC/`, `QPEC/`, `LPEC/` | Optimization problems with complementarity or equilibrium constraints; see [Problem types](#problem-types). |
 | `EMP/`, `MPSGE/` | Models that need EMP information or MPSGE to specify them; see [Problem types](#problem-types). |
 | [`VI/LINLib/`](VI/LINLib/) | LINLib instances and scripts for reformulating continuous LPs as VIs/MCPs. |
