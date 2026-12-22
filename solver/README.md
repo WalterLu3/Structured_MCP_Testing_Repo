@@ -56,10 +56,10 @@ Then enable the option file:
 gams your_model.gms mcp=pathvicrash optfile=1
 ```
 
-The matching `poly.txt` must be available when the solver runs. The repository's standalone `VI/bert_oc.gms` model writes this file before solving. For example, from the repository root:
+The matching `poly.txt` must be available when the solver runs. The repository's standalone `AVI/bert_oc.gms` model writes this file before solving. For example, from the repository root:
 
 ```bash
-python3 extractProblem.py extract --type VI --select bert_oc
+python3 extractProblem.py extract --type AVI --select bert_oc
 ```
 
 Save the option file above as `tempMCPs/pathvicrash.opt`, then run:

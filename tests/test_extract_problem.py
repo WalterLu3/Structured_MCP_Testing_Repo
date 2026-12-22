@@ -859,10 +859,10 @@ abort$(m.solvestat <> 1) 'Solver did not finish normally';
                 self.assertEqual(output.read_bytes(), before)
 
     def test_repository_models_compile_with_defaults_and_dimension_overrides(self):
-        for name, set_name, first, default in (
-            ("bai_huang", "t", 1, 200), ("bratu", "I", 0, 76), ("dirkse2", "I", 1, 25),
+        for folder, name, set_name, first, default in (
+            ("LCP", "bai_huang", "t", 1, 200), ("MCP", "bratu", "I", 0, 76), ("AVI", "dirkse2", "I", 1, 25),
         ):
-            shutil.copy2(ROOT / "MCP" / f"{name}.gms", self.root / "MCP" / f"{name}.gms")
+            shutil.copy2(ROOT / folder / f"{name}.gms", self.root / "MCP" / f"{name}.gms")
             output = self.extract("MCP", name)
             for options, expected in (([], default), (["--dimension=3"], 3)):
                 with self.subTest(model=name, options=options):
