@@ -139,7 +139,7 @@ The record file also includes large generated models that are excluded from Git.
 To find the configurable options of a registered problem, run:
 
 \begin{minted}[frame=lines, linenos]{text}
-python extractProblem.py listOpt --type MCP --select bai_haung
+python extractProblem.py listOpt --type MCP --select bai_huang
 \end{minted}
 
 The command reads the current GAMS source, prints the detected option names and an example GAMS call, and compares the names with the record's \texttt{options} array. Replace \texttt{VALUE} in the printed example with the desired value. Models without detected options display \texttt{(none)}. Listing does not modify any files. If the metadata is missing or stale, it prints a warning with the appropriate refresh command and returns a nonzero exit status.
@@ -147,7 +147,7 @@ The command reads the current GAMS source, prints the detected option names and 
 After editing a model's configurable inputs, refresh its metadata using:
 
 \begin{minted}[frame=lines, linenos]{text}
-python extractProblem.py updateProblem --type MCP --select bai_haung
+python extractProblem.py updateProblem --type MCP --select bai_huang
 \end{minted}
 
 This command rescans the registered source and replaces only that record's \texttt{options} array. The source file and other records are preserved. If scanning, validation, or saving fails, the existing registry is preserved. New problems receive this metadata automatically through \texttt{addProblem}; problems with no configurable inputs have an empty \texttt{options} array.
@@ -169,10 +169,10 @@ To generate a standard MCP instance, users specify the problem name using \textt
 
 \begin{minted}[frame=lines, linenos]{text}
 python extractProblem.py extract 
-       --type MCP --select bai_haung
+       --type MCP --select bai_huang
 \end{minted}
 
-This command copies the MCP source to \texttt{tempMCPs/bai\_haung.gms}, retaining the default dimension of 200 defined in the source.
+This command copies the MCP source to \texttt{tempMCPs/bai\_huang.gms}, retaining the default dimension of 200 defined in the source.
 
 
 \subsubsection{Generating a VI Instance}
@@ -193,7 +193,7 @@ Users can extract several problems by providing a text file containing one probl
 \begin{minted}[frame=lines, linenos]{text}
 # problems.txt
 agg
-bai_haung
+bai_huang
 dirkse2
 \end{minted}
 
@@ -203,7 +203,7 @@ To extract these problems, run:
 python extractProblem.py extractList --file problems.txt
 \end{minted}
 
-The script looks up each name across all problem types that were previously registered in \texttt{problems.json}, so users do not need to supply \texttt{--type}. This example copies the sources to the \texttt{agg.gms}, \texttt{bai\_haung.gms}, and \texttt{dirkse2.gms}, in \texttt{tempMCPs/}. No parameter values are supplied through the text file. Instead, the defaults defined in each model are preserved for use when running GAMS; both \texttt{bai\_haung} and \texttt{dirkse2} define default dimensions.
+The script looks up each name across all problem types that were previously registered in \texttt{problems.json}, so users do not need to supply \texttt{--type}. This example copies the sources to the \texttt{agg.gms}, \texttt{bai\_huang.gms}, and \texttt{dirkse2.gms}, in \texttt{tempMCPs/}. No parameter values are supplied through the text file. Instead, the defaults defined in each model are preserved for use when running GAMS; both \texttt{bai\_huang} and \texttt{dirkse2} define default dimensions.
 
 Each configurable example should define defaults in its GAMS source so it can be run independently. Users can override these defaults when running GAMS; batch extraction copies the sources without interpreting their parameters.
 
@@ -215,7 +215,7 @@ After extraction, users can run a generated MCP model from the \texttt{tempMCPs/
 
 \begin{minted}[frame=lines, linenos]{text}
 cd tempMCPs
-gams bai_haung.gms mcp=path
+gams bai_huang.gms mcp=path
 cd ..
 \end{minted}
 
@@ -223,7 +223,7 @@ The model uses its default dimension of 200. To run it with a different dimensio
 
 \begin{minted}[frame=lines, linenos]{text}
 cd tempMCPs
-gams bai_haung.gms mcp=path --dimension=543
+gams bai_huang.gms mcp=path --dimension=543
 cd ..
 \end{minted}
 
@@ -583,10 +583,10 @@ To test different basis packages on an MCP, first extract a model using the foll
 
 \begin{minted}[frame=lines, linenos]{text}
 python extractProblem.py extract 
-       --type MCP --select bai_haung
+       --type MCP --select bai_huang
 \end{minted}
 
-The copied MCP model is saved as \texttt{tempMCPs/bai\_haung.gms}, retaining its default dimension of 200. To test a particular basis package, run the model from \texttt{tempMCPs/} using a PATH option file (ex. path.opt or path.op1) in the same directory that specifies the desired factorization method. For example:
+The copied MCP model is saved as \texttt{tempMCPs/bai\_huang.gms}, retaining its default dimension of 200. To test a particular basis package, run the model from \texttt{tempMCPs/} using a PATH option file (ex. path.opt or path.op1) in the same directory that specifies the desired factorization method. For example:
 
 \begin{minted}[frame=lines, linenos]{text}
 factorization_method lusol

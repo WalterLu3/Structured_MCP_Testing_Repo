@@ -65,21 +65,21 @@ Extract an MCP model and run a small instance with PATH:
 ```bash
 python3 extractProblem.py extract \
     --type MCP \
-    --select bai_haung
+    --select bai_huang
 
 cd tempMCPs
-gams bai_haung.gms mcp=path --dimension=10
+gams bai_huang.gms mcp=path --dimension=10
 cd ..
 ```
 
-The source is copied unchanged to `tempMCPs/bai_haung.gms`, retaining its default dimension of 200. The GAMS call above overrides that value for this run. The `tempMCPs/` folder is created automatically and ignored by Git. Extracted models with different names can coexist; extracting the same name again replaces that file after a successful copy. Names are shared across types, so models with the same `--select` value use the same output path. An existing root-level `tempMCP.gms` is left untouched.
+The source is copied unchanged to `tempMCPs/bai_huang.gms`, retaining its default dimension of 200. The GAMS call above overrides that value for this run. The `tempMCPs/` folder is created automatically and ignored by Git. Extracted models with different names can coexist; extracting the same name again replaces that file after a successful copy. Names are shared across types, so models with the same `--select` value use the same output path. An existing root-level `tempMCP.gms` is left untouched.
 
 To extract several registered models, put one name per line in a text file, such as the included [`problems.txt`](problems.txt):
 
 ```text
 # problems.txt
 agg
-bai_haung
+bai_huang
 dirkse2
 ```
 
@@ -87,7 +87,7 @@ dirkse2
 python3 extractProblem.py extractList --file problems.txt
 ```
 
-The command looks up each name across all types in `problems.json`; no `--type` is needed. This example copies the sources to `tempMCPs/agg.gms`, `tempMCPs/bai_haung.gms`, and `tempMCPs/dirkse2.gms`. Their defaults and parameter references are preserved. Extraction does not compile or execute the models.
+The command looks up each name across all types in `problems.json`; no `--type` is needed. This example copies the sources to `tempMCPs/agg.gms`, `tempMCPs/bai_huang.gms`, and `tempMCPs/dirkse2.gms`. Their defaults and parameter references are preserved. Extraction does not compile or execute the models.
 
 Blank lines and comments starting with `#` are ignored. Repeated names are extracted once. Each configurable model should define its own defaults so it can be run independently after extraction.
 
@@ -119,14 +119,14 @@ For example, extract the thesis MCP example and run it with its default dimensio
 ```bash
 python3 extractProblem.py extract \
     --type MCP \
-    --select bai_haung
+    --select bai_huang
 
 cd tempMCPs
-gams bai_haung.gms mcp=path
+gams bai_huang.gms mcp=path
 cd ..
 ```
 
-To use another dimension, run `gams bai_haung.gms mcp=path --dimension=543` from `tempMCPs/`. This overrides the default for that run without editing the copied file.
+To use another dimension, run `gams bai_huang.gms mcp=path --dimension=543` from `tempMCPs/`. This overrides the default for that run without editing the copied file.
 
 To extract an existing VI-structured MCP, use the Bertsekas optimal control model:
 
@@ -231,7 +231,7 @@ Run each configuration separately and compare the solution status, timings, and 
 
 ## Linear algebra basis package experiments
 
-These experiments compare the solution times obtained with different basis factorization and update packages. Generate an MCP instance such as `bai_haung`, then select one method in `tempMCPs/path.opt`:
+These experiments compare the solution times obtained with different basis factorization and update packages. Generate an MCP instance such as `bai_huang`, then select one method in `tempMCPs/path.opt`:
 
 ```text
 factorization_method lusol
@@ -250,7 +250,7 @@ Run the generated model with the option file enabled:
 
 ```bash
 cd tempMCPs
-gams bai_haung.gms mcp=path optfile=1
+gams bai_huang.gms mcp=path optfile=1
 cd ..
 ```
 
@@ -453,7 +453,7 @@ The registry controls `list` and `extractList`. Single-model extraction continue
 List the configurable options of a registered model with:
 
 ```bash
-python3 extractProblem.py listOpt --type MCP --select bai_haung
+python3 extractProblem.py listOpt --type MCP --select bai_huang
 ```
 
 The command reads the current GAMS source, prints its options and an example GAMS call, and checks them against `problems.json`. Replace `VALUE` in the printed example with the desired value. Models with no detected options display `(none)`. Listing is read-only; stale or missing metadata produces a warning with the refresh command and a nonzero exit status.
@@ -461,7 +461,7 @@ The command reads the current GAMS source, prints its options and an example GAM
 After editing a model's configurable inputs, refresh its metadata with:
 
 ```bash
-python3 extractProblem.py updateProblem --type MCP --select bai_haung
+python3 extractProblem.py updateProblem --type MCP --select bai_huang
 ```
 
 `updateProblem` rescans the registered source and replaces only that record's `options` array. It preserves the source and other records; a scanning, validation, or saving failure leaves the registry unchanged. `addProblem` performs the same detection automatically for new models. Models without configurable inputs have `"options": []`.

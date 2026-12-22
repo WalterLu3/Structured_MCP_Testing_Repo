@@ -860,7 +860,7 @@ abort$(m.solvestat <> 1) 'Solver did not finish normally';
 
     def test_repository_models_compile_with_defaults_and_dimension_overrides(self):
         for name, set_name, first, default in (
-            ("bai_haung", "t", 1, 200), ("bratu", "I", 0, 76), ("dirkse2", "I", 1, 25),
+            ("bai_huang", "t", 1, 200), ("bratu", "I", 0, 76), ("dirkse2", "I", 1, 25),
         ):
             shutil.copy2(ROOT / "MCP" / f"{name}.gms", self.root / "MCP" / f"{name}.gms")
             output = self.extract("MCP", name)
