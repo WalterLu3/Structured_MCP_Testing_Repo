@@ -566,13 +566,18 @@ class ProblemRegistrationTests(ExtractionFixture):
         self.assertEqual(record["file"], "MCP/newProblem.gms")
         self.assertEqual((self.root / record["file"]).read_bytes(), source.read_bytes())
 
-    def test_same_name_can_be_added_to_different_types(self):
+    def test_names_are_unique_across_types(self):
+        # Extracted models share tempMCPs/, so a second type may not reuse a name.
         source = self.source_file()
-        first = extraction.add_problem("MCP", source, self.root)
-        second = extraction.add_problem("VI", source, self.root)
-        self.assertEqual(first["name"], second["name"])
-        self.assertNotEqual(first["file"], second["file"])
-        self.assertEqual((self.root / first["file"]).read_bytes(), (self.root / second["file"]).read_bytes())
+        extraction.add_problem("MCP", source, self.root)
+        previous = (self.root / "problems.json").read_bytes()
+        for category, filename in (("VI", "newProblem.gms"), ("VI", "NEWPROBLEM.gms")):
+            with self.subTest(filename=filename), self.assertRaisesRegex(
+                ValueError, "already registered as 'MCP/newProblem'; model names must be unique"
+            ):
+                extraction.add_problem(category, self.source_file(filename), self.root)
+            self.assertFalse((self.root / category / filename).exists())
+        self.assertEqual((self.root / "problems.json").read_bytes(), previous)
 
     def test_failed_registry_save_removes_only_the_new_copy(self):
         source = self.source_file()

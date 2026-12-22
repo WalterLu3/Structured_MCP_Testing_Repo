@@ -18,6 +18,17 @@ from pathlib import Path
 # Resolve paths from the script location, even when invoked from another folder.
 BASE_DIR = Path(__file__).resolve().parent
 
+# Metadata block: lines "*! field: value" at the top of a model file. GAMS reads
+# them as comments. The README ("Model metadata") documents fields and tags.
+METADATA_FIELDS = ("title", "source", "reference", "math-type", "tags")
+METADATA_TAGS = (
+    "fixed-vars", "linear-equations", "nonlinear-equations", "poly.txt", "emp-vi",
+    "multiple-solutions", "scale-indeterminate", "nonconvex", "scalable",
+)
+# Folders named for how a model is written, not for the problem it poses. Their
+# models state their math-type; elsewhere the folder is the math-type.
+FORM_TYPES = ("EMP", "MPSGE")
+
 
 def validate_type_name(value):
     """Keep type names to one visible folder component on supported platforms."""
@@ -54,13 +65,20 @@ def parse_arguments(argv=None):
         help="Text file containing one registered problem name per line.",
     )
     list_parser = subparsers.add_parser(
-        "list", help="List registered problem instances available locally."
+        "list", help="List registered problems available locally, by type, math-type or tag."
     )
     list_parser.add_argument(
         "--type",
-        required=True,
         type=parse_type_name,
-        help="Registered category of problems to list.",
+        help="Registered category (folder) of problems to list.",
+    )
+    list_parser.add_argument(
+        "--math-type", dest="math_type", type=parse_type_name,
+        help="Type of problem posed, in any folder: an EMP or MPSGE model's math-type, else its folder.",
+    )
+    list_parser.add_argument(
+        "--tag", action="append", default=[],
+        help="Metadata tag the model must have (repeat to require several).",
     )
 
     add_type_parser = subparsers.add_parser(
@@ -84,7 +102,7 @@ def parse_arguments(argv=None):
     )
 
     for command, help_text in (
-        ("updateProblem", "Refresh a registered model's runtime option metadata."),
+        ("updateProblem", "Refresh a registered model's options and metadata block in problems.json."),
         ("listOpt", "List runtime options and check their registered metadata."),
     ):
         option_parser = subparsers.add_parser(command, help=help_text)
@@ -163,6 +181,10 @@ def load_registry(base_dir):
             raise ValueError(f"Problem record {index}: options must be an array of option names without '--'")
         if len({option.casefold() for option in options}) != len(options):
             raise ValueError(f"Problem record {index}: duplicate option names")
+        try:
+            validate_metadata(record, categories)
+        except ValueError as error:
+            raise ValueError(f"Problem record {index}: {error}") from error
         key = (category, name)
         if key in seen:
             raise ValueError(f"Duplicate problem registration: {category}/{name}")
@@ -292,6 +314,104 @@ def detect_options(source):
     return sorted(declared.values(), key=str.casefold)
 
 
+def split_tags(value):
+    """Split a tags value at commas outside parentheses: 'a, b (run 1, 3)' -> [a, b (run 1, 3)]."""
+    tags, depth, current = [], 0, []
+    for char in value:
+        if char == "(":
+            depth += 1
+        elif char == ")":
+            depth -= 1
+            if depth < 0:
+                raise ValueError(f"unbalanced parentheses in tags: {value}")
+        if char == "," and depth == 0:
+            tags.append("".join(current).strip())
+            current = []
+        else:
+            current.append(char)
+    if depth:
+        raise ValueError(f"unbalanced parentheses in tags: {value}")
+    tags.append("".join(current).strip())
+    if any(not tag for tag in tags):
+        raise ValueError(f"empty tag in: {value}")
+    return tags
+
+
+def tag_name(tag):
+    """The tag word without its qualifier: 'multiple-solutions (run 4-8)' -> 'multiple-solutions'."""
+    return tag.split("(", 1)[0].strip()
+
+
+def validate_metadata(record, categories):
+    """Check a record's metadata fields; all are optional."""
+    for field in ("title", "source", "reference", "math-type"):
+        if field in record and (not isinstance(record[field], str) or not record[field].strip()):
+            raise ValueError(f"'{field}' must be a nonempty string")
+    math_type = record.get("math-type")
+    if math_type is not None and (math_type not in categories or math_type in FORM_TYPES):
+        raise ValueError(f"math-type '{math_type}' must be a registered type other than "
+                         + " or ".join(FORM_TYPES))
+    if "tags" in record:
+        tags = record["tags"]
+        if not isinstance(tags, list) or any(not isinstance(tag, str) for tag in tags):
+            raise ValueError("'tags' must be an array of strings")
+        names = [tag_name(tag) for tag in tags]
+        unknown = [name for name in names if name not in METADATA_TAGS]
+        if unknown:
+            raise ValueError(f"unknown tag(s): {', '.join(unknown)}; "
+                             f"known tags: {', '.join(METADATA_TAGS)}")
+        if len(set(names)) != len(names):
+            raise ValueError("duplicate tags")
+
+
+def read_metadata(source, categories):
+    """Read the '*!' block at the top of a model file into record fields.
+
+    The block is the run of lines starting with '*!' at the start of the file;
+    each line is '*! field: value'. A file without a block gives {}.
+    """
+    fields = {}
+    with Path(source).open(encoding="utf-8-sig", errors="surrogateescape") as stream:
+        for number, line in enumerate(stream, 1):
+            if not line.startswith("*!"):
+                break
+            field, colon, value = line[2:].strip().partition(":")
+            field, value = field.strip(), value.strip()
+            if not colon or field not in METADATA_FIELDS:
+                raise ValueError(f"{source}:{number}: expected '*! field: value' with field one of "
+                                 f"{', '.join(METADATA_FIELDS)}")
+            if field in fields:
+                raise ValueError(f"{source}:{number}: '{field}' given twice")
+            if not value:
+                raise ValueError(f"{source}:{number}: '{field}' needs a value")
+            fields[field] = split_tags(value) if field == "tags" else value
+    try:
+        validate_metadata(fields, categories)
+    except ValueError as error:
+        raise ValueError(f"{source}: {error}") from error
+    return fields
+
+
+def refresh_metadata(record, fields):
+    """Replace a record's metadata fields with those read from its file."""
+    for field in METADATA_FIELDS:
+        record.pop(field, None)
+    record.update(fields)
+    return record
+
+
+def record_metadata(record):
+    """The metadata fields a record holds, for comparison with its file."""
+    return {field: record[field] for field in METADATA_FIELDS if field in record}
+
+
+def math_type(record):
+    """The type of problem a model poses: its math-type, else its folder (not EMP or MPSGE)."""
+    if "math-type" in record:
+        return record["math-type"]
+    return None if record["type"] in FORM_TYPES else record["type"]
+
+
 def registered_problem(data, category, name):
     """Resolve an exact registry entry before using its validated source path."""
     for record in data["problems"]:
@@ -301,10 +421,14 @@ def registered_problem(data, category, name):
 
 
 def update_problem(category, name, base_dir):
-    """Refresh only one model's derived options, publishing the registry atomically."""
+    """Refresh one model's options and metadata from its file, publishing the registry atomically."""
     data = load_registry(base_dir)
     record = registered_problem(data, category, name)
-    record["options"] = detect_options(base_dir / record["file"])
+    source = base_dir / record["file"]
+    options = detect_options(source)
+    fields = read_metadata(source, data["types"])
+    record["options"] = options
+    refresh_metadata(record, fields)
     save_registry(base_dir, data)
     return record
 
@@ -397,9 +521,13 @@ def add_problem(category, source_file, base_dir):
     source = supplied.resolve(strict=True)
     if not source.is_file():
         raise ValueError(f"Source must be a regular .gms file: {supplied}")
+    # Extracted models share tempMCPs/, so names are unique across all types.
     for record in data["problems"]:
-        if record["type"] == category and record["name"].casefold() == name.casefold():
-            raise ValueError(f"Problem '{category}/{name}' is already registered as '{record['name']}'")
+        if record["name"].casefold() == name.casefold():
+            raise ValueError(
+                f"Problem '{category}/{name}' is already registered as '{record['type']}/{record['name']}'; "
+                "model names must be unique across types"
+            )
 
     folder = type_folder(category, base_dir)
     target = folder / f"{name}.gms"
@@ -415,6 +543,7 @@ def add_problem(category, source_file, base_dir):
 
     record = {"name": name, "type": category, "file": f"{category}/{name}.gms",
               "options": detect_options(source)}
+    refresh_metadata(record, read_metadata(source, data["types"]))
     folder_created = False
     copy_created = False
     try:
@@ -561,6 +690,10 @@ def main(argv=None):
             print(f"Cannot {args.command}: {error}", file=sys.stderr)
             return 1
         print(f"Updated options for {args.type}/{args.select}: {', '.join(record['options']) or '(none)'}")
+        metadata = record_metadata(record)
+        print(f"Updated metadata for {args.type}/{args.select}: "
+              + ("; ".join(f"{field}: {', '.join(value) if isinstance(value, list) else value}"
+                           for field, value in metadata.items()) or "(none)"))
         return 0
 
     if args.command == "extractList":
@@ -592,22 +725,31 @@ def main(argv=None):
         # Registration determines which files are problems; do not scan folders.
         try:
             data = load_registry(BASE_DIR)
-            if args.type not in data["types"]:
-                available = ", ".join(data["types"]) or "none"
-                raise ValueError(f"Unknown type '{args.type}'. Registered types: {available}")
+            available = ", ".join(data["types"]) or "none"
+            for value in (args.type, args.math_type):
+                if value is not None and value not in data["types"]:
+                    raise ValueError(f"Unknown type '{value}'. Registered types: {available}")
+            unknown = [tag for tag in args.tag if tag not in METADATA_TAGS]
+            if unknown:
+                raise ValueError(f"Unknown tag(s): {', '.join(unknown)}. Known tags: {', '.join(METADATA_TAGS)}")
         except (OSError, ValueError) as error:
             print(f"Cannot list problems: {error}", file=sys.stderr)
             return 1
         selected = sorted(
-            (record for record in data["problems"] if record["type"] == args.type),
+            (record for record in data["problems"]
+             if (args.type is None or record["type"] == args.type)
+             and (args.math_type is None or math_type(record) == args.math_type)
+             and all(tag in {tag_name(t) for t in record.get("tags", [])} for tag in args.tag)),
             key=lambda record: record["name"],
         )
+        # Names are printed alone (unique across types), so the output can be
+        # passed to extractList.
         for record in selected:
             if (BASE_DIR / record["file"]).is_file():
                 print(record["name"])
             else:
                 print(
-                    f"Warning: registered problem {args.type}/{record['name']} "
+                    f"Warning: registered problem {record['type']}/{record['name']} "
                     f"is unavailable; missing model file: {record['file']}",
                     file=sys.stderr,
                 )
