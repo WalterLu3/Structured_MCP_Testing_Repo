@@ -34,7 +34,7 @@ The [`solver/`](solver/) directory contains an experimental PATHVICRASH build fo
 | `NCP/`, `LCP/`, `AVI/` | Complementarity and VI models of the more specific types described in [Problem types](#problem-types), including the MCP models of the GAMS Model Library. |
 | `MPCC/`, `QPCC/`, `LPCC/`, `MPEC/`, `QPEC/`, `LPEC/` | Optimization problems with complementarity or equilibrium constraints; see [Problem types](#problem-types). |
 | `EMP/`, `MPSGE/` | Models that need EMP information or MPSGE to specify them, including the MPSGE models of the GAMS Model Library; see [Problem types](#problem-types). |
-| [`VI/LINLib/`](VI/LINLib/) | LINLib instances and scripts for reformulating continuous LPs as VIs/MCPs. |
+| [`VI/LINLib/`](VI/LINLib/) | LINLib instances and scripts for reformulating continuous LPs (and QPs, QCPs) as VIs/MCPs; the LP and QP exports are in `AVI/`, the QCP exports in `VI/`. |
 | [`VI/vimod/`](VI/vimod/) | Additional VI datasets and experiment scripts. |
 | [`VI/small_test/`](VI/small_test/) | Small VI examples and solver option files. |
 | [`stochastic_optimization/`](stochastic_optimization/) | Clear Lake stochastic optimization models and solution algorithms. |
@@ -157,13 +157,13 @@ The registered type folders are described in [Problem types](#problem-types); mo
 
 ### Generating the LINLib LP collection
 
-Export the continuous LPs in `VI/LINLib/instances/` as standalone `VI/<instance>.gms` models:
+Export the continuous LPs in `VI/LINLib/instances/` as standalone `AVI/<instance>.gms` models (each is the affine VI of an LP over its polyhedral feasible set):
 
 ```bash
 python3 VI/LINLib/generate_instances.py --verify
 ```
 
-Each generated file includes GAMS code that writes its own `poly.txt` before the final solve. For example, `VI/agg.gms` contains the MCP formulation for `agg` and the matching polyhedral row information. The original GDX file is not required to run that exported model.
+Each generated file includes GAMS code that writes its own `poly.txt` before the final solve. For example, `AVI/agg.gms` contains the MCP formulation for `agg` and the matching polyhedral row information. The original GDX file is not required to run that exported model.
 
 The batch generator skips non-LP instances and existing output files. Use `--select agg` to select an instance or `--overwrite` to rebuild exports. With `--verify`, it checks each model's poly writer in a temporary directory with the final solve disabled. Results are recorded in `VI/LINLib/generation_report.json`. See the [LINLib instructions](VI/LINLib/README.md) for filtering, fallback exports, and additional options.
 
@@ -171,7 +171,7 @@ Generate any missing LINLib model before selecting it for extraction. For exampl
 
 ```bash
 python3 VI/LINLib/generate_instances.py --select agg --verify
-python3 extractProblem.py extract --type VI --select agg
+python3 extractProblem.py extract --type AVI --select agg
 ```
 
 The extractor requires the selected `.gms` file to exist; missing models produce an error with a suggestion to use the `list` command.
@@ -184,7 +184,7 @@ With `--qtype`, the generator adds a quadratic term with a chosen condition numb
 python3 VI/LINLib/generate_instances.py --select agg --qtype householder --qcond 4 --verify
 ```
 
-The repository includes `<lp>_qh4` and `<lp>_qh8` for ten Netlib LPs (afiro, adlittle, sc50a, blend, share2b, israel, agg, bandm, scfxm1, 25fv47). See the [LINLib instructions](VI/LINLib/README.md#quadratic-programs-with-chosen-conditioning) for the other options.
+The repository includes `AVI/<lp>_qh4` and `AVI/<lp>_qh8` for ten Netlib LPs (afiro, adlittle, sc50a, blend, share2b, israel, agg, bandm, scfxm1, 25fv47). See the [LINLib instructions](VI/LINLib/README.md#quadratic-programs-with-chosen-conditioning) for the other options.
 
 With `--qcp`, the generator also exports LINLib's 26 continuous QCPs (linear objective, convex quadratic constraints) as VIs over their feasible sets, with `poly.txt` listing only the linear rows; see the [LINLib instructions](VI/LINLib/README.md#quadratically-constrained-programs-qcps).
 

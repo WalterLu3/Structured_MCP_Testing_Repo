@@ -872,7 +872,7 @@ abort$(m.solvestat <> 1) 'Solver did not finish normally';
                     self.assertEqual(output.read_bytes(), (self.root / "MCP" / output.name).read_bytes())
 
     def test_extracted_lp_retains_its_standalone_poly_writer(self):
-        shutil.copy2(ROOT / "VI" / "agg.gms", self.root / "VI" / "agg.gms")
+        shutil.copy2(ROOT / "AVI" / "agg.gms", self.root / "VI" / "agg.gms")
         output = self.extract("VI", "agg")
         check, solves = re.subn(r"(?im)^([ \t]*solve[^\n]+;)[ \t]*$", r"* \1", output.read_text())
         self.assertEqual(solves, 1)
