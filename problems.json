@@ -3537,8 +3537,8 @@
     },
     {
       "name": "nash",
-      "type": "MPEC",
-      "file": "MPEC/nash.gms",
+      "type": "MPCC",
+      "file": "MPCC/nash.gms",
       "options": [
         "run"
       ]
