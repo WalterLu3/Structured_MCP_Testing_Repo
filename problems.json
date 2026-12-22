@@ -6622,6 +6622,370 @@
       "type": "EMP",
       "file": "EMP/trafequil2sf.gms",
       "options": []
+    },
+    {
+      "name": "aug3dcqp",
+      "type": "EMP",
+      "file": "EMP/aug3dcqp.gms",
+      "options": []
+    },
+    {
+      "name": "aug2dc",
+      "type": "EMP",
+      "file": "EMP/aug2dc.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "blockqp1",
+      "type": "EMP",
+      "file": "EMP/blockqp1.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "bloweya",
+      "type": "EMP",
+      "file": "EMP/bloweya.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "cvxqp2",
+      "type": "EMP",
+      "file": "EMP/cvxqp2.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "cvxqp3",
+      "type": "EMP",
+      "file": "EMP/cvxqp3.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "ncvxqp1",
+      "type": "EMP",
+      "file": "EMP/ncvxqp1.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "dual1",
+      "type": "EMP",
+      "file": "EMP/dual1.gms",
+      "options": []
+    },
+    {
+      "name": "dualc1",
+      "type": "EMP",
+      "file": "EMP/dualc1.gms",
+      "options": []
+    },
+    {
+      "name": "gouldqp2",
+      "type": "EMP",
+      "file": "EMP/gouldqp2.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "mosarqp1",
+      "type": "EMP",
+      "file": "EMP/mosarqp1.gms",
+      "options": []
+    },
+    {
+      "name": "qpcboei1",
+      "type": "EMP",
+      "file": "EMP/qpcboei1.gms",
+      "options": []
+    },
+    {
+      "name": "qpnboei1",
+      "type": "EMP",
+      "file": "EMP/qpnboei1.gms",
+      "options": []
+    },
+    {
+      "name": "qpcstair",
+      "type": "EMP",
+      "file": "EMP/qpcstair.gms",
+      "options": []
+    },
+    {
+      "name": "qpnstair",
+      "type": "EMP",
+      "file": "EMP/qpnstair.gms",
+      "options": []
+    },
+    {
+      "name": "liswet1",
+      "type": "EMP",
+      "file": "EMP/liswet1.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "ubh1",
+      "type": "EMP",
+      "file": "EMP/ubh1.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "powell20",
+      "type": "EMP",
+      "file": "EMP/powell20.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "static3",
+      "type": "EMP",
+      "file": "EMP/static3.gms",
+      "options": []
+    },
+    {
+      "name": "catena",
+      "type": "EMP",
+      "file": "EMP/catena.gms",
+      "options": []
+    },
+    {
+      "name": "hanging",
+      "type": "EMP",
+      "file": "EMP/hanging.gms",
+      "options": []
+    },
+    {
+      "name": "kissing",
+      "type": "EMP",
+      "file": "EMP/kissing.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "prodpl0",
+      "type": "EMP",
+      "file": "EMP/prodpl0.gms",
+      "options": []
+    },
+    {
+      "name": "swopf",
+      "type": "EMP",
+      "file": "EMP/swopf.gms",
+      "options": []
+    },
+    {
+      "name": "ssebnln",
+      "type": "EMP",
+      "file": "EMP/ssebnln.gms",
+      "options": []
+    },
+    {
+      "name": "core1",
+      "type": "EMP",
+      "file": "EMP/core1.gms",
+      "options": []
+    },
+    {
+      "name": "twirism1",
+      "type": "EMP",
+      "file": "EMP/twirism1.gms",
+      "options": []
+    },
+    {
+      "name": "trimloss",
+      "type": "EMP",
+      "file": "EMP/trimloss.gms",
+      "options": []
+    },
+    {
+      "name": "optcdeg2",
+      "type": "EMP",
+      "file": "EMP/optcdeg2.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "optcntrl",
+      "type": "EMP",
+      "file": "EMP/optcntrl.gms",
+      "options": []
+    },
+    {
+      "name": "orthrega",
+      "type": "EMP",
+      "file": "EMP/orthrega.gms",
+      "options": []
+    },
+    {
+      "name": "trainf",
+      "type": "EMP",
+      "file": "EMP/trainf.gms",
+      "options": []
+    },
+    {
+      "name": "dnieper",
+      "type": "EMP",
+      "file": "EMP/dnieper.gms",
+      "options": []
+    },
+    {
+      "name": "lakes",
+      "type": "EMP",
+      "file": "EMP/lakes.gms",
+      "options": []
+    },
+    {
+      "name": "robot",
+      "type": "EMP",
+      "file": "EMP/robot.gms",
+      "options": []
+    },
+    {
+      "name": "ngone",
+      "type": "EMP",
+      "file": "EMP/ngone.gms",
+      "options": []
+    },
+    {
+      "name": "clnlbeam",
+      "type": "EMP",
+      "file": "EMP/clnlbeam.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "manne",
+      "type": "EMP",
+      "file": "EMP/manne.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "reading1",
+      "type": "EMP",
+      "file": "EMP/reading1.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "svanberg",
+      "type": "EMP",
+      "file": "EMP/svanberg.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "batch",
+      "type": "EMP",
+      "file": "EMP/batch.gms",
+      "options": []
+    },
+    {
+      "name": "hager2",
+      "type": "EMP",
+      "file": "EMP/hager2.gms",
+      "options": [
+        "dimension"
+      ]
+    },
+    {
+      "name": "himmelbj",
+      "type": "EMP",
+      "file": "EMP/himmelbj.gms",
+      "options": []
+    },
+    {
+      "name": "fccu",
+      "type": "EMP",
+      "file": "EMP/fccu.gms",
+      "options": []
+    },
+    {
+      "name": "airport",
+      "type": "EMP",
+      "file": "EMP/airport.gms",
+      "options": []
+    },
+    {
+      "name": "loadbal",
+      "type": "EMP",
+      "file": "EMP/loadbal.gms",
+      "options": []
+    },
+    {
+      "name": "odfits",
+      "type": "EMP",
+      "file": "EMP/odfits.gms",
+      "options": []
+    },
+    {
+      "name": "bigbank",
+      "type": "EMP",
+      "file": "EMP/bigbank.gms",
+      "options": []
+    },
+    {
+      "name": "smbank",
+      "type": "EMP",
+      "file": "EMP/smbank.gms",
+      "options": []
+    },
+    {
+      "name": "dallass",
+      "type": "EMP",
+      "file": "EMP/dallass.gms",
+      "options": []
+    },
+    {
+      "name": "gridnetg",
+      "type": "EMP",
+      "file": "EMP/gridnetg.gms",
+      "options": []
+    },
+    {
+      "name": "gridnete",
+      "type": "EMP",
+      "file": "EMP/gridnete.gms",
+      "options": []
+    },
+    {
+      "name": "spanhyd",
+      "type": "EMP",
+      "file": "EMP/spanhyd.gms",
+      "options": []
+    },
+    {
+      "name": "steenbra",
+      "type": "EMP",
+      "file": "EMP/steenbra.gms",
+      "options": []
+    },
+    {
+      "name": "steenbrc",
+      "type": "EMP",
+      "file": "EMP/steenbrc.gms",
+      "options": []
     }
   ]
 }
