@@ -17,6 +17,10 @@ import tempfile
 
 
 HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent.parent
+# Default output folders by kind: LPs and QPs are affine VIs over polyhedral sets (AVI/);
+# QCPs are VIs over nonpolyhedral sets (VI/).
+OUTPUT = {"LP": ROOT / "AVI", "QCP": ROOT / "VI"}
 SKIP_REASONS = {
     "SKIP_DISCRETE": "contains non-continuous variables",
     "SKIP_QUADRATIC_OBJECTIVE": "contains a quadratic objective",
@@ -237,7 +241,9 @@ def verify_poly_writer(source, expected, work, gams):
 
 def convert_instance(instance, args):
     name = instance.stem if args.qtype == "none" else f"{instance.stem}_{qp_suffix(args)}"
-    target = args.output_dir / f"{name}.gms"
+    targets = ({kind: args.output_dir / f"{name}.gms" for kind in OUTPUT} if args.output_dir
+               else {kind: folder / f"{name}.gms" for kind, folder in OUTPUT.items()})
+    target = next((path for path in targets.values() if path.exists()), targets["LP"])
     result = {"instance": instance.stem, "model": name, "status": "failed"}
     if target.exists() and not args.overwrite:
         return {**result, "status": "existing", "reason": "output already exists"}
@@ -282,6 +288,7 @@ def convert_instance(instance, args):
             source, row_count = embed_poly_writer(original, poly_text)
             if args.verify:
                 verify_poly_writer(source, poly_text, work, args.gams)
+            target = targets["QCP" if status == "QCP" else "LP"]
             write_model(target, source)
             old_log = args.log_dir / f"{name}.log"
             if old_log.exists():
@@ -304,7 +311,8 @@ def convert_instance(instance, args):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--instances-dir", type=Path, default=HERE / "instances")
-    parser.add_argument("--output-dir", type=Path, default=HERE.parent)
+    parser.add_argument("--output-dir", type=Path, default=None,
+                        help="Output folder (default: AVI/ for LPs and QPs, VI/ for QCPs)")
     parser.add_argument("--select", nargs="+", metavar="INSTANCE", help="Export only these instance names")
     parser.add_argument("--overwrite", action="store_true", help="Replace existing output models")
     parser.add_argument("--verify", action="store_true", help="Run each exported model with its solve disabled and check poly.txt")
@@ -329,7 +337,7 @@ def main():
     if not (0 <= args.qneg <= 1 and 0 <= args.qzero <= 1):
         parser.error("--qneg and --qzero must be fractions in [0, 1]")
     args.instances_dir = args.instances_dir.resolve()
-    args.output_dir = args.output_dir.resolve()
+    args.output_dir = args.output_dir.resolve() if args.output_dir else None
     args.log_dir = args.log_dir.resolve()
     args.report = args.report.resolve()
     args.gams = shutil.which(args.gams)
@@ -346,7 +354,8 @@ def main():
         instances = [path for path in instances if path.stem in selected]
     if not instances:
         parser.error("No GDX instances found")
-    args.output_dir.mkdir(parents=True, exist_ok=True)
+    for folder in ([args.output_dir] if args.output_dir else OUTPUT.values()):
+        folder.mkdir(parents=True, exist_ok=True)
     results = []
     for index, instance in enumerate(instances, 1):
         result = convert_instance(instance, args)

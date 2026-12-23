@@ -1,6 +1,6 @@
 * Testing repository version of cycle.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
-* Named cycle_mcplib in the repository, which has the LINLib LP cycle as VI/cycle.
+* Named cycle_mcplib in the repository, which has the LINLib LP cycle as AVI/cycle.
 * Solver limits commented out.
 * ==>cycle.gms
 

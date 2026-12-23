@@ -41,122 +41,122 @@
     },
     {
       "name": "25fv47",
-      "type": "VI",
-      "file": "VI/25fv47.gms",
+      "type": "AVI",
+      "file": "AVI/25fv47.gms",
       "options": []
     },
     {
       "name": "80bau3b",
-      "type": "VI",
-      "file": "VI/80bau3b.gms",
+      "type": "AVI",
+      "file": "AVI/80bau3b.gms",
       "options": []
     },
     {
       "name": "aa01",
-      "type": "VI",
-      "file": "VI/aa01.gms",
+      "type": "AVI",
+      "file": "AVI/aa01.gms",
       "options": []
     },
     {
       "name": "aa03",
-      "type": "VI",
-      "file": "VI/aa03.gms",
+      "type": "AVI",
+      "file": "AVI/aa03.gms",
       "options": []
     },
     {
       "name": "aa3",
-      "type": "VI",
-      "file": "VI/aa3.gms",
+      "type": "AVI",
+      "file": "AVI/aa3.gms",
       "options": []
     },
     {
       "name": "aa4",
-      "type": "VI",
-      "file": "VI/aa4.gms",
+      "type": "AVI",
+      "file": "AVI/aa4.gms",
       "options": []
     },
     {
       "name": "aa5",
-      "type": "VI",
-      "file": "VI/aa5.gms",
+      "type": "AVI",
+      "file": "AVI/aa5.gms",
       "options": []
     },
     {
       "name": "aa6",
-      "type": "VI",
-      "file": "VI/aa6.gms",
+      "type": "AVI",
+      "file": "AVI/aa6.gms",
       "options": []
     },
     {
       "name": "adlittle",
-      "type": "VI",
-      "file": "VI/adlittle.gms",
+      "type": "AVI",
+      "file": "AVI/adlittle.gms",
       "options": []
     },
     {
       "name": "afiro",
-      "type": "VI",
-      "file": "VI/afiro.gms",
+      "type": "AVI",
+      "file": "AVI/afiro.gms",
       "options": []
     },
     {
       "name": "agg",
-      "type": "VI",
-      "file": "VI/agg.gms",
+      "type": "AVI",
+      "file": "AVI/agg.gms",
       "options": []
     },
     {
       "name": "agg2",
-      "type": "VI",
-      "file": "VI/agg2.gms",
+      "type": "AVI",
+      "file": "AVI/agg2.gms",
       "options": []
     },
     {
       "name": "agg3",
-      "type": "VI",
-      "file": "VI/agg3.gms",
+      "type": "AVI",
+      "file": "AVI/agg3.gms",
       "options": []
     },
     {
       "name": "air02",
-      "type": "VI",
-      "file": "VI/air02.gms",
+      "type": "AVI",
+      "file": "AVI/air02.gms",
       "options": []
     },
     {
       "name": "air06",
-      "type": "VI",
-      "file": "VI/air06.gms",
+      "type": "AVI",
+      "file": "AVI/air06.gms",
       "options": []
     },
     {
       "name": "aircraft",
-      "type": "VI",
-      "file": "VI/aircraft.gms",
+      "type": "AVI",
+      "file": "AVI/aircraft.gms",
       "options": []
     },
     {
       "name": "bandm",
-      "type": "VI",
-      "file": "VI/bandm.gms",
+      "type": "AVI",
+      "file": "AVI/bandm.gms",
       "options": []
     },
     {
       "name": "bas1lp",
-      "type": "VI",
-      "file": "VI/bas1lp.gms",
+      "type": "AVI",
+      "file": "AVI/bas1lp.gms",
       "options": []
     },
     {
       "name": "baxter",
-      "type": "VI",
-      "file": "VI/baxter.gms",
+      "type": "AVI",
+      "file": "AVI/baxter.gms",
       "options": []
     },
     {
       "name": "beaconfd",
-      "type": "VI",
-      "file": "VI/beaconfd.gms",
+      "type": "AVI",
+      "file": "AVI/beaconfd.gms",
       "options": []
     },
     {
@@ -167,560 +167,560 @@
     },
     {
       "name": "bgdbg1",
-      "type": "VI",
-      "file": "VI/bgdbg1.gms",
+      "type": "AVI",
+      "file": "AVI/bgdbg1.gms",
       "options": []
     },
     {
       "name": "bgetam",
-      "type": "VI",
-      "file": "VI/bgetam.gms",
+      "type": "AVI",
+      "file": "AVI/bgetam.gms",
       "options": []
     },
     {
       "name": "bgindy",
-      "type": "VI",
-      "file": "VI/bgindy.gms",
+      "type": "AVI",
+      "file": "AVI/bgindy.gms",
       "options": []
     },
     {
       "name": "bgprtr",
-      "type": "VI",
-      "file": "VI/bgprtr.gms",
+      "type": "AVI",
+      "file": "AVI/bgprtr.gms",
       "options": []
     },
     {
       "name": "blend",
-      "type": "VI",
-      "file": "VI/blend.gms",
+      "type": "AVI",
+      "file": "AVI/blend.gms",
       "options": []
     },
     {
       "name": "bnl1",
-      "type": "VI",
-      "file": "VI/bnl1.gms",
+      "type": "AVI",
+      "file": "AVI/bnl1.gms",
       "options": []
     },
     {
       "name": "bnl2",
-      "type": "VI",
-      "file": "VI/bnl2.gms",
+      "type": "AVI",
+      "file": "AVI/bnl2.gms",
       "options": []
     },
     {
       "name": "boeing1",
-      "type": "VI",
-      "file": "VI/boeing1.gms",
+      "type": "AVI",
+      "file": "AVI/boeing1.gms",
       "options": []
     },
     {
       "name": "boeing2",
-      "type": "VI",
-      "file": "VI/boeing2.gms",
+      "type": "AVI",
+      "file": "AVI/boeing2.gms",
       "options": []
     },
     {
       "name": "bore3d",
-      "type": "VI",
-      "file": "VI/bore3d.gms",
+      "type": "AVI",
+      "file": "AVI/bore3d.gms",
       "options": []
     },
     {
       "name": "box1",
-      "type": "VI",
-      "file": "VI/box1.gms",
+      "type": "AVI",
+      "file": "AVI/box1.gms",
       "options": []
     },
     {
       "name": "brandy",
-      "type": "VI",
-      "file": "VI/brandy.gms",
+      "type": "AVI",
+      "file": "AVI/brandy.gms",
       "options": []
     },
     {
       "name": "capri",
-      "type": "VI",
-      "file": "VI/capri.gms",
+      "type": "AVI",
+      "file": "AVI/capri.gms",
       "options": []
     },
     {
       "name": "car4",
-      "type": "VI",
-      "file": "VI/car4.gms",
+      "type": "AVI",
+      "file": "AVI/car4.gms",
       "options": []
     },
     {
       "name": "cari",
-      "type": "VI",
-      "file": "VI/cari.gms",
+      "type": "AVI",
+      "file": "AVI/cari.gms",
       "options": []
     },
     {
       "name": "cep1",
-      "type": "VI",
-      "file": "VI/cep1.gms",
+      "type": "AVI",
+      "file": "AVI/cep1.gms",
       "options": []
     },
     {
       "name": "ceria3d",
-      "type": "VI",
-      "file": "VI/ceria3d.gms",
+      "type": "AVI",
+      "file": "AVI/ceria3d.gms",
       "options": []
     },
     {
       "name": "ch",
-      "type": "VI",
-      "file": "VI/ch.gms",
+      "type": "AVI",
+      "file": "AVI/ch.gms",
       "options": []
     },
     {
       "name": "chemcom",
-      "type": "VI",
-      "file": "VI/chemcom.gms",
+      "type": "AVI",
+      "file": "AVI/chemcom.gms",
       "options": []
     },
     {
       "name": "co5",
-      "type": "VI",
-      "file": "VI/co5.gms",
+      "type": "AVI",
+      "file": "AVI/co5.gms",
       "options": []
     },
     {
       "name": "co9",
-      "type": "VI",
-      "file": "VI/co9.gms",
+      "type": "AVI",
+      "file": "AVI/co9.gms",
       "options": []
     },
     {
       "name": "complex",
-      "type": "VI",
-      "file": "VI/complex.gms",
+      "type": "AVI",
+      "file": "AVI/complex.gms",
       "options": []
     },
     {
       "name": "cplex1",
-      "type": "VI",
-      "file": "VI/cplex1.gms",
+      "type": "AVI",
+      "file": "AVI/cplex1.gms",
       "options": []
     },
     {
       "name": "cplex2",
-      "type": "VI",
-      "file": "VI/cplex2.gms",
+      "type": "AVI",
+      "file": "AVI/cplex2.gms",
       "options": []
     },
     {
       "name": "cq5",
-      "type": "VI",
-      "file": "VI/cq5.gms",
+      "type": "AVI",
+      "file": "AVI/cq5.gms",
       "options": []
     },
     {
       "name": "cq9",
-      "type": "VI",
-      "file": "VI/cq9.gms",
+      "type": "AVI",
+      "file": "AVI/cq9.gms",
       "options": []
     },
     {
       "name": "cr42",
-      "type": "VI",
-      "file": "VI/cr42.gms",
+      "type": "AVI",
+      "file": "AVI/cr42.gms",
       "options": []
     },
     {
       "name": "cre-a",
-      "type": "VI",
-      "file": "VI/cre-a.gms",
+      "type": "AVI",
+      "file": "AVI/cre-a.gms",
       "options": []
     },
     {
       "name": "cre-b",
-      "type": "VI",
-      "file": "VI/cre-b.gms",
+      "type": "AVI",
+      "file": "AVI/cre-b.gms",
       "options": []
     },
     {
       "name": "cre-c",
-      "type": "VI",
-      "file": "VI/cre-c.gms",
+      "type": "AVI",
+      "file": "AVI/cre-c.gms",
       "options": []
     },
     {
       "name": "cre-d",
-      "type": "VI",
-      "file": "VI/cre-d.gms",
+      "type": "AVI",
+      "file": "AVI/cre-d.gms",
       "options": []
     },
     {
       "name": "crew1",
-      "type": "VI",
-      "file": "VI/crew1.gms",
+      "type": "AVI",
+      "file": "AVI/crew1.gms",
       "options": []
     },
     {
       "name": "cycle",
-      "type": "VI",
-      "file": "VI/cycle.gms",
+      "type": "AVI",
+      "file": "AVI/cycle.gms",
       "options": []
     },
     {
       "name": "czprob",
-      "type": "VI",
-      "file": "VI/czprob.gms",
+      "type": "AVI",
+      "file": "AVI/czprob.gms",
       "options": []
     },
     {
       "name": "d2q06c",
-      "type": "VI",
-      "file": "VI/d2q06c.gms",
+      "type": "AVI",
+      "file": "AVI/d2q06c.gms",
       "options": []
     },
     {
       "name": "d6cube",
-      "type": "VI",
-      "file": "VI/d6cube.gms",
+      "type": "AVI",
+      "file": "AVI/d6cube.gms",
       "options": []
     },
     {
       "name": "dbic1",
-      "type": "VI",
-      "file": "VI/dbic1.gms",
+      "type": "AVI",
+      "file": "AVI/dbic1.gms",
       "options": []
     },
     {
       "name": "dbir1",
-      "type": "VI",
-      "file": "VI/dbir1.gms",
+      "type": "AVI",
+      "file": "AVI/dbir1.gms",
       "options": []
     },
     {
       "name": "dbir2",
-      "type": "VI",
-      "file": "VI/dbir2.gms",
+      "type": "AVI",
+      "file": "AVI/dbir2.gms",
       "options": []
     },
     {
       "name": "de063155",
-      "type": "VI",
-      "file": "VI/de063155.gms",
+      "type": "AVI",
+      "file": "AVI/de063155.gms",
       "options": []
     },
     {
       "name": "de063157",
-      "type": "VI",
-      "file": "VI/de063157.gms",
+      "type": "AVI",
+      "file": "AVI/de063157.gms",
       "options": []
     },
     {
       "name": "de080285",
-      "type": "VI",
-      "file": "VI/de080285.gms",
+      "type": "AVI",
+      "file": "AVI/de080285.gms",
       "options": []
     },
     {
       "name": "degen2",
-      "type": "VI",
-      "file": "VI/degen2.gms",
+      "type": "AVI",
+      "file": "AVI/degen2.gms",
       "options": []
     },
     {
       "name": "degen3",
-      "type": "VI",
-      "file": "VI/degen3.gms",
+      "type": "AVI",
+      "file": "AVI/degen3.gms",
       "options": []
     },
     {
       "name": "delf000",
-      "type": "VI",
-      "file": "VI/delf000.gms",
+      "type": "AVI",
+      "file": "AVI/delf000.gms",
       "options": []
     },
     {
       "name": "delf001",
-      "type": "VI",
-      "file": "VI/delf001.gms",
+      "type": "AVI",
+      "file": "AVI/delf001.gms",
       "options": []
     },
     {
       "name": "delf002",
-      "type": "VI",
-      "file": "VI/delf002.gms",
+      "type": "AVI",
+      "file": "AVI/delf002.gms",
       "options": []
     },
     {
       "name": "delf003",
-      "type": "VI",
-      "file": "VI/delf003.gms",
+      "type": "AVI",
+      "file": "AVI/delf003.gms",
       "options": []
     },
     {
       "name": "delf004",
-      "type": "VI",
-      "file": "VI/delf004.gms",
+      "type": "AVI",
+      "file": "AVI/delf004.gms",
       "options": []
     },
     {
       "name": "delf005",
-      "type": "VI",
-      "file": "VI/delf005.gms",
+      "type": "AVI",
+      "file": "AVI/delf005.gms",
       "options": []
     },
     {
       "name": "delf006",
-      "type": "VI",
-      "file": "VI/delf006.gms",
+      "type": "AVI",
+      "file": "AVI/delf006.gms",
       "options": []
     },
     {
       "name": "delf007",
-      "type": "VI",
-      "file": "VI/delf007.gms",
+      "type": "AVI",
+      "file": "AVI/delf007.gms",
       "options": []
     },
     {
       "name": "delf008",
-      "type": "VI",
-      "file": "VI/delf008.gms",
+      "type": "AVI",
+      "file": "AVI/delf008.gms",
       "options": []
     },
     {
       "name": "delf009",
-      "type": "VI",
-      "file": "VI/delf009.gms",
+      "type": "AVI",
+      "file": "AVI/delf009.gms",
       "options": []
     },
     {
       "name": "delf010",
-      "type": "VI",
-      "file": "VI/delf010.gms",
+      "type": "AVI",
+      "file": "AVI/delf010.gms",
       "options": []
     },
     {
       "name": "delf011",
-      "type": "VI",
-      "file": "VI/delf011.gms",
+      "type": "AVI",
+      "file": "AVI/delf011.gms",
       "options": []
     },
     {
       "name": "delf012",
-      "type": "VI",
-      "file": "VI/delf012.gms",
+      "type": "AVI",
+      "file": "AVI/delf012.gms",
       "options": []
     },
     {
       "name": "delf013",
-      "type": "VI",
-      "file": "VI/delf013.gms",
+      "type": "AVI",
+      "file": "AVI/delf013.gms",
       "options": []
     },
     {
       "name": "delf014",
-      "type": "VI",
-      "file": "VI/delf014.gms",
+      "type": "AVI",
+      "file": "AVI/delf014.gms",
       "options": []
     },
     {
       "name": "delf015",
-      "type": "VI",
-      "file": "VI/delf015.gms",
+      "type": "AVI",
+      "file": "AVI/delf015.gms",
       "options": []
     },
     {
       "name": "delf017",
-      "type": "VI",
-      "file": "VI/delf017.gms",
+      "type": "AVI",
+      "file": "AVI/delf017.gms",
       "options": []
     },
     {
       "name": "delf018",
-      "type": "VI",
-      "file": "VI/delf018.gms",
+      "type": "AVI",
+      "file": "AVI/delf018.gms",
       "options": []
     },
     {
       "name": "delf019",
-      "type": "VI",
-      "file": "VI/delf019.gms",
+      "type": "AVI",
+      "file": "AVI/delf019.gms",
       "options": []
     },
     {
       "name": "delf020",
-      "type": "VI",
-      "file": "VI/delf020.gms",
+      "type": "AVI",
+      "file": "AVI/delf020.gms",
       "options": []
     },
     {
       "name": "delf021",
-      "type": "VI",
-      "file": "VI/delf021.gms",
+      "type": "AVI",
+      "file": "AVI/delf021.gms",
       "options": []
     },
     {
       "name": "delf022",
-      "type": "VI",
-      "file": "VI/delf022.gms",
+      "type": "AVI",
+      "file": "AVI/delf022.gms",
       "options": []
     },
     {
       "name": "delf023",
-      "type": "VI",
-      "file": "VI/delf023.gms",
+      "type": "AVI",
+      "file": "AVI/delf023.gms",
       "options": []
     },
     {
       "name": "delf024",
-      "type": "VI",
-      "file": "VI/delf024.gms",
+      "type": "AVI",
+      "file": "AVI/delf024.gms",
       "options": []
     },
     {
       "name": "delf025",
-      "type": "VI",
-      "file": "VI/delf025.gms",
+      "type": "AVI",
+      "file": "AVI/delf025.gms",
       "options": []
     },
     {
       "name": "delf026",
-      "type": "VI",
-      "file": "VI/delf026.gms",
+      "type": "AVI",
+      "file": "AVI/delf026.gms",
       "options": []
     },
     {
       "name": "delf027",
-      "type": "VI",
-      "file": "VI/delf027.gms",
+      "type": "AVI",
+      "file": "AVI/delf027.gms",
       "options": []
     },
     {
       "name": "delf028",
-      "type": "VI",
-      "file": "VI/delf028.gms",
+      "type": "AVI",
+      "file": "AVI/delf028.gms",
       "options": []
     },
     {
       "name": "delf029",
-      "type": "VI",
-      "file": "VI/delf029.gms",
+      "type": "AVI",
+      "file": "AVI/delf029.gms",
       "options": []
     },
     {
       "name": "delf030",
-      "type": "VI",
-      "file": "VI/delf030.gms",
+      "type": "AVI",
+      "file": "AVI/delf030.gms",
       "options": []
     },
     {
       "name": "delf031",
-      "type": "VI",
-      "file": "VI/delf031.gms",
+      "type": "AVI",
+      "file": "AVI/delf031.gms",
       "options": []
     },
     {
       "name": "delf032",
-      "type": "VI",
-      "file": "VI/delf032.gms",
+      "type": "AVI",
+      "file": "AVI/delf032.gms",
       "options": []
     },
     {
       "name": "delf033",
-      "type": "VI",
-      "file": "VI/delf033.gms",
+      "type": "AVI",
+      "file": "AVI/delf033.gms",
       "options": []
     },
     {
       "name": "delf034",
-      "type": "VI",
-      "file": "VI/delf034.gms",
+      "type": "AVI",
+      "file": "AVI/delf034.gms",
       "options": []
     },
     {
       "name": "delf035",
-      "type": "VI",
-      "file": "VI/delf035.gms",
+      "type": "AVI",
+      "file": "AVI/delf035.gms",
       "options": []
     },
     {
       "name": "delf036",
-      "type": "VI",
-      "file": "VI/delf036.gms",
+      "type": "AVI",
+      "file": "AVI/delf036.gms",
       "options": []
     },
     {
       "name": "deter0",
-      "type": "VI",
-      "file": "VI/deter0.gms",
+      "type": "AVI",
+      "file": "AVI/deter0.gms",
       "options": []
     },
     {
       "name": "deter1",
-      "type": "VI",
-      "file": "VI/deter1.gms",
+      "type": "AVI",
+      "file": "AVI/deter1.gms",
       "options": []
     },
     {
       "name": "deter2",
-      "type": "VI",
-      "file": "VI/deter2.gms",
+      "type": "AVI",
+      "file": "AVI/deter2.gms",
       "options": []
     },
     {
       "name": "deter3",
-      "type": "VI",
-      "file": "VI/deter3.gms",
+      "type": "AVI",
+      "file": "AVI/deter3.gms",
       "options": []
     },
     {
       "name": "deter4",
-      "type": "VI",
-      "file": "VI/deter4.gms",
+      "type": "AVI",
+      "file": "AVI/deter4.gms",
       "options": []
     },
     {
       "name": "deter5",
-      "type": "VI",
-      "file": "VI/deter5.gms",
+      "type": "AVI",
+      "file": "AVI/deter5.gms",
       "options": []
     },
     {
       "name": "deter6",
-      "type": "VI",
-      "file": "VI/deter6.gms",
+      "type": "AVI",
+      "file": "AVI/deter6.gms",
       "options": []
     },
     {
       "name": "deter7",
-      "type": "VI",
-      "file": "VI/deter7.gms",
+      "type": "AVI",
+      "file": "AVI/deter7.gms",
       "options": []
     },
     {
       "name": "deter8",
-      "type": "VI",
-      "file": "VI/deter8.gms",
+      "type": "AVI",
+      "file": "AVI/deter8.gms",
       "options": []
     },
     {
       "name": "df2177",
-      "type": "VI",
-      "file": "VI/df2177.gms",
+      "type": "AVI",
+      "file": "AVI/df2177.gms",
       "options": []
     },
     {
       "name": "dfl001",
-      "type": "VI",
-      "file": "VI/dfl001.gms",
+      "type": "AVI",
+      "file": "AVI/dfl001.gms",
       "options": []
     },
     {
       "name": "disp3",
-      "type": "VI",
-      "file": "VI/disp3.gms",
+      "type": "AVI",
+      "file": "AVI/disp3.gms",
       "options": []
     },
     {
       "name": "e226",
-      "type": "VI",
-      "file": "VI/e226.gms",
+      "type": "AVI",
+      "file": "AVI/e226.gms",
       "options": []
     },
     {
@@ -731,218 +731,218 @@
     },
     {
       "name": "etamacro",
-      "type": "VI",
-      "file": "VI/etamacro.gms",
+      "type": "AVI",
+      "file": "AVI/etamacro.gms",
       "options": []
     },
     {
       "name": "ex3sta1",
-      "type": "VI",
-      "file": "VI/ex3sta1.gms",
+      "type": "AVI",
+      "file": "AVI/ex3sta1.gms",
       "options": []
     },
     {
       "name": "ex72a",
-      "type": "VI",
-      "file": "VI/ex72a.gms",
+      "type": "AVI",
+      "file": "AVI/ex72a.gms",
       "options": []
     },
     {
       "name": "ex73a",
-      "type": "VI",
-      "file": "VI/ex73a.gms",
+      "type": "AVI",
+      "file": "AVI/ex73a.gms",
       "options": []
     },
     {
       "name": "farm",
-      "type": "VI",
-      "file": "VI/farm.gms",
+      "type": "AVI",
+      "file": "AVI/farm.gms",
       "options": []
     },
     {
       "name": "fffff800",
-      "type": "VI",
-      "file": "VI/fffff800.gms",
+      "type": "AVI",
+      "file": "AVI/fffff800.gms",
       "options": []
     },
     {
       "name": "finnis",
-      "type": "VI",
-      "file": "VI/finnis.gms",
+      "type": "AVI",
+      "file": "AVI/finnis.gms",
       "options": []
     },
     {
       "name": "fit1d",
-      "type": "VI",
-      "file": "VI/fit1d.gms",
+      "type": "AVI",
+      "file": "AVI/fit1d.gms",
       "options": []
     },
     {
       "name": "fit1p",
-      "type": "VI",
-      "file": "VI/fit1p.gms",
+      "type": "AVI",
+      "file": "AVI/fit1p.gms",
       "options": []
     },
     {
       "name": "fit2d",
-      "type": "VI",
-      "file": "VI/fit2d.gms",
+      "type": "AVI",
+      "file": "AVI/fit2d.gms",
       "options": []
     },
     {
       "name": "fit2p",
-      "type": "VI",
-      "file": "VI/fit2p.gms",
+      "type": "AVI",
+      "file": "AVI/fit2p.gms",
       "options": []
     },
     {
       "name": "fome10",
-      "type": "VI",
-      "file": "VI/fome10.gms",
+      "type": "AVI",
+      "file": "AVI/fome10.gms",
       "options": []
     },
     {
       "name": "fome11",
-      "type": "VI",
-      "file": "VI/fome11.gms",
+      "type": "AVI",
+      "file": "AVI/fome11.gms",
       "options": []
     },
     {
       "name": "fome12",
-      "type": "VI",
-      "file": "VI/fome12.gms",
+      "type": "AVI",
+      "file": "AVI/fome12.gms",
       "options": []
     },
     {
       "name": "fome13",
-      "type": "VI",
-      "file": "VI/fome13.gms",
+      "type": "AVI",
+      "file": "AVI/fome13.gms",
       "options": []
     },
     {
       "name": "fome20",
-      "type": "VI",
-      "file": "VI/fome20.gms",
+      "type": "AVI",
+      "file": "AVI/fome20.gms",
       "options": []
     },
     {
       "name": "fome21",
-      "type": "VI",
-      "file": "VI/fome21.gms",
+      "type": "AVI",
+      "file": "AVI/fome21.gms",
       "options": []
     },
     {
       "name": "forest6",
-      "type": "VI",
-      "file": "VI/forest6.gms",
+      "type": "AVI",
+      "file": "AVI/forest6.gms",
       "options": []
     },
     {
       "name": "forplan",
-      "type": "VI",
-      "file": "VI/forplan.gms",
+      "type": "AVI",
+      "file": "AVI/forplan.gms",
       "options": []
     },
     {
       "name": "fxm2-16",
-      "type": "VI",
-      "file": "VI/fxm2-16.gms",
+      "type": "AVI",
+      "file": "AVI/fxm2-16.gms",
       "options": []
     },
     {
       "name": "fxm2-6",
-      "type": "VI",
-      "file": "VI/fxm2-6.gms",
+      "type": "AVI",
+      "file": "AVI/fxm2-6.gms",
       "options": []
     },
     {
       "name": "fxm3_16",
-      "type": "VI",
-      "file": "VI/fxm3_16.gms",
+      "type": "AVI",
+      "file": "AVI/fxm3_16.gms",
       "options": []
     },
     {
       "name": "fxm3_6",
-      "type": "VI",
-      "file": "VI/fxm3_6.gms",
+      "type": "AVI",
+      "file": "AVI/fxm3_6.gms",
       "options": []
     },
     {
       "name": "fxm4_6",
-      "type": "VI",
-      "file": "VI/fxm4_6.gms",
+      "type": "AVI",
+      "file": "AVI/fxm4_6.gms",
       "options": []
     },
     {
       "name": "galenet",
-      "type": "VI",
-      "file": "VI/galenet.gms",
+      "type": "AVI",
+      "file": "AVI/galenet.gms",
       "options": []
     },
     {
       "name": "gams10a",
-      "type": "VI",
-      "file": "VI/gams10a.gms",
+      "type": "AVI",
+      "file": "AVI/gams10a.gms",
       "options": []
     },
     {
       "name": "gams10am",
-      "type": "VI",
-      "file": "VI/gams10am.gms",
+      "type": "AVI",
+      "file": "AVI/gams10am.gms",
       "options": []
     },
     {
       "name": "gams30a",
-      "type": "VI",
-      "file": "VI/gams30a.gms",
+      "type": "AVI",
+      "file": "AVI/gams30a.gms",
       "options": []
     },
     {
       "name": "gams30am",
-      "type": "VI",
-      "file": "VI/gams30am.gms",
+      "type": "AVI",
+      "file": "AVI/gams30am.gms",
       "options": []
     },
     {
       "name": "gams60am",
-      "type": "VI",
-      "file": "VI/gams60am.gms",
+      "type": "AVI",
+      "file": "AVI/gams60am.gms",
       "options": []
     },
     {
       "name": "ganges",
-      "type": "VI",
-      "file": "VI/ganges.gms",
+      "type": "AVI",
+      "file": "AVI/ganges.gms",
       "options": []
     },
     {
       "name": "gas11",
-      "type": "VI",
-      "file": "VI/gas11.gms",
+      "type": "AVI",
+      "file": "AVI/gas11.gms",
       "options": []
     },
     {
       "name": "ge",
-      "type": "VI",
-      "file": "VI/ge.gms",
+      "type": "AVI",
+      "file": "AVI/ge.gms",
       "options": []
     },
     {
       "name": "gen1",
-      "type": "VI",
-      "file": "VI/gen1.gms",
+      "type": "AVI",
+      "file": "AVI/gen1.gms",
       "options": []
     },
     {
       "name": "gen2",
-      "type": "VI",
-      "file": "VI/gen2.gms",
+      "type": "AVI",
+      "file": "AVI/gen2.gms",
       "options": []
     },
     {
       "name": "gen4",
-      "type": "VI",
-      "file": "VI/gen4.gms",
+      "type": "AVI",
+      "file": "AVI/gen4.gms",
       "options": []
     },
     {
@@ -977,692 +977,692 @@
     },
     {
       "name": "gfrd-pnc",
-      "type": "VI",
-      "file": "VI/gfrd-pnc.gms",
+      "type": "AVI",
+      "file": "AVI/gfrd-pnc.gms",
       "options": []
     },
     {
       "name": "gosh",
-      "type": "VI",
-      "file": "VI/gosh.gms",
+      "type": "AVI",
+      "file": "AVI/gosh.gms",
       "options": []
     },
     {
       "name": "gran",
-      "type": "VI",
-      "file": "VI/gran.gms",
+      "type": "AVI",
+      "file": "AVI/gran.gms",
       "options": []
     },
     {
       "name": "greenbea",
-      "type": "VI",
-      "file": "VI/greenbea.gms",
+      "type": "AVI",
+      "file": "AVI/greenbea.gms",
       "options": []
     },
     {
       "name": "greenbeb",
-      "type": "VI",
-      "file": "VI/greenbeb.gms",
+      "type": "AVI",
+      "file": "AVI/greenbeb.gms",
       "options": []
     },
     {
       "name": "greenbei",
-      "type": "VI",
-      "file": "VI/greenbei.gms",
+      "type": "AVI",
+      "file": "AVI/greenbei.gms",
       "options": []
     },
     {
       "name": "grow15",
-      "type": "VI",
-      "file": "VI/grow15.gms",
+      "type": "AVI",
+      "file": "AVI/grow15.gms",
       "options": []
     },
     {
       "name": "grow22",
-      "type": "VI",
-      "file": "VI/grow22.gms",
+      "type": "AVI",
+      "file": "AVI/grow22.gms",
       "options": []
     },
     {
       "name": "grow7",
-      "type": "VI",
-      "file": "VI/grow7.gms",
+      "type": "AVI",
+      "file": "AVI/grow7.gms",
       "options": []
     },
     {
       "name": "iiasa",
-      "type": "VI",
-      "file": "VI/iiasa.gms",
+      "type": "AVI",
+      "file": "AVI/iiasa.gms",
       "options": []
     },
     {
       "name": "iprob",
-      "type": "VI",
-      "file": "VI/iprob.gms",
+      "type": "AVI",
+      "file": "AVI/iprob.gms",
       "options": []
     },
     {
       "name": "israel",
-      "type": "VI",
-      "file": "VI/israel.gms",
+      "type": "AVI",
+      "file": "AVI/israel.gms",
       "options": []
     },
     {
       "name": "itest2",
-      "type": "VI",
-      "file": "VI/itest2.gms",
+      "type": "AVI",
+      "file": "AVI/itest2.gms",
       "options": []
     },
     {
       "name": "itest6",
-      "type": "VI",
-      "file": "VI/itest6.gms",
+      "type": "AVI",
+      "file": "AVI/itest6.gms",
       "options": []
     },
     {
       "name": "jendrec1",
-      "type": "VI",
-      "file": "VI/jendrec1.gms",
+      "type": "AVI",
+      "file": "AVI/jendrec1.gms",
       "options": []
     },
     {
       "name": "kb2",
-      "type": "VI",
-      "file": "VI/kb2.gms",
+      "type": "AVI",
+      "file": "AVI/kb2.gms",
       "options": []
     },
     {
       "name": "ken-07",
-      "type": "VI",
-      "file": "VI/ken-07.gms",
+      "type": "AVI",
+      "file": "AVI/ken-07.gms",
       "options": []
     },
     {
       "name": "ken-11",
-      "type": "VI",
-      "file": "VI/ken-11.gms",
+      "type": "AVI",
+      "file": "AVI/ken-11.gms",
       "options": []
     },
     {
       "name": "ken-13",
-      "type": "VI",
-      "file": "VI/ken-13.gms",
+      "type": "AVI",
+      "file": "AVI/ken-13.gms",
       "options": []
     },
     {
       "name": "ken-18",
-      "type": "VI",
-      "file": "VI/ken-18.gms",
+      "type": "AVI",
+      "file": "AVI/ken-18.gms",
       "options": []
     },
     {
       "name": "kent",
-      "type": "VI",
-      "file": "VI/kent.gms",
+      "type": "AVI",
+      "file": "AVI/kent.gms",
       "options": []
     },
     {
       "name": "kl02",
-      "type": "VI",
-      "file": "VI/kl02.gms",
+      "type": "AVI",
+      "file": "AVI/kl02.gms",
       "options": []
     },
     {
       "name": "kleemin3",
-      "type": "VI",
-      "file": "VI/kleemin3.gms",
+      "type": "AVI",
+      "file": "AVI/kleemin3.gms",
       "options": []
     },
     {
       "name": "kleemin4",
-      "type": "VI",
-      "file": "VI/kleemin4.gms",
+      "type": "AVI",
+      "file": "AVI/kleemin4.gms",
       "options": []
     },
     {
       "name": "kleemin5",
-      "type": "VI",
-      "file": "VI/kleemin5.gms",
+      "type": "AVI",
+      "file": "AVI/kleemin5.gms",
       "options": []
     },
     {
       "name": "kleemin6",
-      "type": "VI",
-      "file": "VI/kleemin6.gms",
+      "type": "AVI",
+      "file": "AVI/kleemin6.gms",
       "options": []
     },
     {
       "name": "kleemin7",
-      "type": "VI",
-      "file": "VI/kleemin7.gms",
+      "type": "AVI",
+      "file": "AVI/kleemin7.gms",
       "options": []
     },
     {
       "name": "kleemin8",
-      "type": "VI",
-      "file": "VI/kleemin8.gms",
+      "type": "AVI",
+      "file": "AVI/kleemin8.gms",
       "options": []
     },
     {
       "name": "klein1",
-      "type": "VI",
-      "file": "VI/klein1.gms",
+      "type": "AVI",
+      "file": "AVI/klein1.gms",
       "options": []
     },
     {
       "name": "klein2",
-      "type": "VI",
-      "file": "VI/klein2.gms",
+      "type": "AVI",
+      "file": "AVI/klein2.gms",
       "options": []
     },
     {
       "name": "klein3",
-      "type": "VI",
-      "file": "VI/klein3.gms",
+      "type": "AVI",
+      "file": "AVI/klein3.gms",
       "options": []
     },
     {
       "name": "l30",
-      "type": "VI",
-      "file": "VI/l30.gms",
+      "type": "AVI",
+      "file": "AVI/l30.gms",
       "options": []
     },
     {
       "name": "l9",
-      "type": "VI",
-      "file": "VI/l9.gms",
+      "type": "AVI",
+      "file": "AVI/l9.gms",
       "options": []
     },
     {
       "name": "large000",
-      "type": "VI",
-      "file": "VI/large000.gms",
+      "type": "AVI",
+      "file": "AVI/large000.gms",
       "options": []
     },
     {
       "name": "large001",
-      "type": "VI",
-      "file": "VI/large001.gms",
+      "type": "AVI",
+      "file": "AVI/large001.gms",
       "options": []
     },
     {
       "name": "large002",
-      "type": "VI",
-      "file": "VI/large002.gms",
+      "type": "AVI",
+      "file": "AVI/large002.gms",
       "options": []
     },
     {
       "name": "large003",
-      "type": "VI",
-      "file": "VI/large003.gms",
+      "type": "AVI",
+      "file": "AVI/large003.gms",
       "options": []
     },
     {
       "name": "large004",
-      "type": "VI",
-      "file": "VI/large004.gms",
+      "type": "AVI",
+      "file": "AVI/large004.gms",
       "options": []
     },
     {
       "name": "large005",
-      "type": "VI",
-      "file": "VI/large005.gms",
+      "type": "AVI",
+      "file": "AVI/large005.gms",
       "options": []
     },
     {
       "name": "large006",
-      "type": "VI",
-      "file": "VI/large006.gms",
+      "type": "AVI",
+      "file": "AVI/large006.gms",
       "options": []
     },
     {
       "name": "large007",
-      "type": "VI",
-      "file": "VI/large007.gms",
+      "type": "AVI",
+      "file": "AVI/large007.gms",
       "options": []
     },
     {
       "name": "large008",
-      "type": "VI",
-      "file": "VI/large008.gms",
+      "type": "AVI",
+      "file": "AVI/large008.gms",
       "options": []
     },
     {
       "name": "large009",
-      "type": "VI",
-      "file": "VI/large009.gms",
+      "type": "AVI",
+      "file": "AVI/large009.gms",
       "options": []
     },
     {
       "name": "large010",
-      "type": "VI",
-      "file": "VI/large010.gms",
+      "type": "AVI",
+      "file": "AVI/large010.gms",
       "options": []
     },
     {
       "name": "large011",
-      "type": "VI",
-      "file": "VI/large011.gms",
+      "type": "AVI",
+      "file": "AVI/large011.gms",
       "options": []
     },
     {
       "name": "large012",
-      "type": "VI",
-      "file": "VI/large012.gms",
+      "type": "AVI",
+      "file": "AVI/large012.gms",
       "options": []
     },
     {
       "name": "large013",
-      "type": "VI",
-      "file": "VI/large013.gms",
+      "type": "AVI",
+      "file": "AVI/large013.gms",
       "options": []
     },
     {
       "name": "large014",
-      "type": "VI",
-      "file": "VI/large014.gms",
+      "type": "AVI",
+      "file": "AVI/large014.gms",
       "options": []
     },
     {
       "name": "large015",
-      "type": "VI",
-      "file": "VI/large015.gms",
+      "type": "AVI",
+      "file": "AVI/large015.gms",
       "options": []
     },
     {
       "name": "large016",
-      "type": "VI",
-      "file": "VI/large016.gms",
+      "type": "AVI",
+      "file": "AVI/large016.gms",
       "options": []
     },
     {
       "name": "large017",
-      "type": "VI",
-      "file": "VI/large017.gms",
+      "type": "AVI",
+      "file": "AVI/large017.gms",
       "options": []
     },
     {
       "name": "large018",
-      "type": "VI",
-      "file": "VI/large018.gms",
+      "type": "AVI",
+      "file": "AVI/large018.gms",
       "options": []
     },
     {
       "name": "large019",
-      "type": "VI",
-      "file": "VI/large019.gms",
+      "type": "AVI",
+      "file": "AVI/large019.gms",
       "options": []
     },
     {
       "name": "large020",
-      "type": "VI",
-      "file": "VI/large020.gms",
+      "type": "AVI",
+      "file": "AVI/large020.gms",
       "options": []
     },
     {
       "name": "large021",
-      "type": "VI",
-      "file": "VI/large021.gms",
+      "type": "AVI",
+      "file": "AVI/large021.gms",
       "options": []
     },
     {
       "name": "large022",
-      "type": "VI",
-      "file": "VI/large022.gms",
+      "type": "AVI",
+      "file": "AVI/large022.gms",
       "options": []
     },
     {
       "name": "large023",
-      "type": "VI",
-      "file": "VI/large023.gms",
+      "type": "AVI",
+      "file": "AVI/large023.gms",
       "options": []
     },
     {
       "name": "large024",
-      "type": "VI",
-      "file": "VI/large024.gms",
+      "type": "AVI",
+      "file": "AVI/large024.gms",
       "options": []
     },
     {
       "name": "large025",
-      "type": "VI",
-      "file": "VI/large025.gms",
+      "type": "AVI",
+      "file": "AVI/large025.gms",
       "options": []
     },
     {
       "name": "large026",
-      "type": "VI",
-      "file": "VI/large026.gms",
+      "type": "AVI",
+      "file": "AVI/large026.gms",
       "options": []
     },
     {
       "name": "large027",
-      "type": "VI",
-      "file": "VI/large027.gms",
+      "type": "AVI",
+      "file": "AVI/large027.gms",
       "options": []
     },
     {
       "name": "large028",
-      "type": "VI",
-      "file": "VI/large028.gms",
+      "type": "AVI",
+      "file": "AVI/large028.gms",
       "options": []
     },
     {
       "name": "large029",
-      "type": "VI",
-      "file": "VI/large029.gms",
+      "type": "AVI",
+      "file": "AVI/large029.gms",
       "options": []
     },
     {
       "name": "large030",
-      "type": "VI",
-      "file": "VI/large030.gms",
+      "type": "AVI",
+      "file": "AVI/large030.gms",
       "options": []
     },
     {
       "name": "large031",
-      "type": "VI",
-      "file": "VI/large031.gms",
+      "type": "AVI",
+      "file": "AVI/large031.gms",
       "options": []
     },
     {
       "name": "large032",
-      "type": "VI",
-      "file": "VI/large032.gms",
+      "type": "AVI",
+      "file": "AVI/large032.gms",
       "options": []
     },
     {
       "name": "large033",
-      "type": "VI",
-      "file": "VI/large033.gms",
+      "type": "AVI",
+      "file": "AVI/large033.gms",
       "options": []
     },
     {
       "name": "large034",
-      "type": "VI",
-      "file": "VI/large034.gms",
+      "type": "AVI",
+      "file": "AVI/large034.gms",
       "options": []
     },
     {
       "name": "large035",
-      "type": "VI",
-      "file": "VI/large035.gms",
+      "type": "AVI",
+      "file": "AVI/large035.gms",
       "options": []
     },
     {
       "name": "large036",
-      "type": "VI",
-      "file": "VI/large036.gms",
+      "type": "AVI",
+      "file": "AVI/large036.gms",
       "options": []
     },
     {
       "name": "lotfi",
-      "type": "VI",
-      "file": "VI/lotfi.gms",
+      "type": "AVI",
+      "file": "AVI/lotfi.gms",
       "options": []
     },
     {
       "name": "lp22",
-      "type": "VI",
-      "file": "VI/lp22.gms",
+      "type": "AVI",
+      "file": "AVI/lp22.gms",
       "options": []
     },
     {
       "name": "lpl1",
-      "type": "VI",
-      "file": "VI/lpl1.gms",
+      "type": "AVI",
+      "file": "AVI/lpl1.gms",
       "options": []
     },
     {
       "name": "lpl2",
-      "type": "VI",
-      "file": "VI/lpl2.gms",
+      "type": "AVI",
+      "file": "AVI/lpl2.gms",
       "options": []
     },
     {
       "name": "lpl3",
-      "type": "VI",
-      "file": "VI/lpl3.gms",
+      "type": "AVI",
+      "file": "AVI/lpl3.gms",
       "options": []
     },
     {
       "name": "maros-r7",
-      "type": "VI",
-      "file": "VI/maros-r7.gms",
+      "type": "AVI",
+      "file": "AVI/maros-r7.gms",
       "options": []
     },
     {
       "name": "maros",
-      "type": "VI",
-      "file": "VI/maros.gms",
+      "type": "AVI",
+      "file": "AVI/maros.gms",
       "options": []
     },
     {
       "name": "mod2",
-      "type": "VI",
-      "file": "VI/mod2.gms",
+      "type": "AVI",
+      "file": "AVI/mod2.gms",
       "options": []
     },
     {
       "name": "model1",
-      "type": "VI",
-      "file": "VI/model1.gms",
+      "type": "AVI",
+      "file": "AVI/model1.gms",
       "options": []
     },
     {
       "name": "model10",
-      "type": "VI",
-      "file": "VI/model10.gms",
+      "type": "AVI",
+      "file": "AVI/model10.gms",
       "options": []
     },
     {
       "name": "model11",
-      "type": "VI",
-      "file": "VI/model11.gms",
+      "type": "AVI",
+      "file": "AVI/model11.gms",
       "options": []
     },
     {
       "name": "model2",
-      "type": "VI",
-      "file": "VI/model2.gms",
+      "type": "AVI",
+      "file": "AVI/model2.gms",
       "options": []
     },
     {
       "name": "model3",
-      "type": "VI",
-      "file": "VI/model3.gms",
+      "type": "AVI",
+      "file": "AVI/model3.gms",
       "options": []
     },
     {
       "name": "model4",
-      "type": "VI",
-      "file": "VI/model4.gms",
+      "type": "AVI",
+      "file": "AVI/model4.gms",
       "options": []
     },
     {
       "name": "model5",
-      "type": "VI",
-      "file": "VI/model5.gms",
+      "type": "AVI",
+      "file": "AVI/model5.gms",
       "options": []
     },
     {
       "name": "model6",
-      "type": "VI",
-      "file": "VI/model6.gms",
+      "type": "AVI",
+      "file": "AVI/model6.gms",
       "options": []
     },
     {
       "name": "model7",
-      "type": "VI",
-      "file": "VI/model7.gms",
+      "type": "AVI",
+      "file": "AVI/model7.gms",
       "options": []
     },
     {
       "name": "model8",
-      "type": "VI",
-      "file": "VI/model8.gms",
+      "type": "AVI",
+      "file": "AVI/model8.gms",
       "options": []
     },
     {
       "name": "model9",
-      "type": "VI",
-      "file": "VI/model9.gms",
+      "type": "AVI",
+      "file": "AVI/model9.gms",
       "options": []
     },
     {
       "name": "modszk1",
-      "type": "VI",
-      "file": "VI/modszk1.gms",
+      "type": "AVI",
+      "file": "AVI/modszk1.gms",
       "options": []
     },
     {
       "name": "mondou2",
-      "type": "VI",
-      "file": "VI/mondou2.gms",
+      "type": "AVI",
+      "file": "AVI/mondou2.gms",
       "options": []
     },
     {
       "name": "multi",
-      "type": "VI",
-      "file": "VI/multi.gms",
+      "type": "AVI",
+      "file": "AVI/multi.gms",
       "options": []
     },
     {
       "name": "nemsafm",
-      "type": "VI",
-      "file": "VI/nemsafm.gms",
+      "type": "AVI",
+      "file": "AVI/nemsafm.gms",
       "options": []
     },
     {
       "name": "nemscem",
-      "type": "VI",
-      "file": "VI/nemscem.gms",
+      "type": "AVI",
+      "file": "AVI/nemscem.gms",
       "options": []
     },
     {
       "name": "nemsemm1",
-      "type": "VI",
-      "file": "VI/nemsemm1.gms",
+      "type": "AVI",
+      "file": "AVI/nemsemm1.gms",
       "options": []
     },
     {
       "name": "nemsemm2",
-      "type": "VI",
-      "file": "VI/nemsemm2.gms",
+      "type": "AVI",
+      "file": "AVI/nemsemm2.gms",
       "options": []
     },
     {
       "name": "nemspmm1",
-      "type": "VI",
-      "file": "VI/nemspmm1.gms",
+      "type": "AVI",
+      "file": "AVI/nemspmm1.gms",
       "options": []
     },
     {
       "name": "nemspmm2",
-      "type": "VI",
-      "file": "VI/nemspmm2.gms",
+      "type": "AVI",
+      "file": "AVI/nemspmm2.gms",
       "options": []
     },
     {
       "name": "nemswrld",
-      "type": "VI",
-      "file": "VI/nemswrld.gms",
+      "type": "AVI",
+      "file": "AVI/nemswrld.gms",
       "options": []
     },
     {
       "name": "nesm",
-      "type": "VI",
-      "file": "VI/nesm.gms",
+      "type": "AVI",
+      "file": "AVI/nesm.gms",
       "options": []
     },
     {
       "name": "nl",
-      "type": "VI",
-      "file": "VI/nl.gms",
+      "type": "AVI",
+      "file": "AVI/nl.gms",
       "options": []
     },
     {
       "name": "nsct1",
-      "type": "VI",
-      "file": "VI/nsct1.gms",
+      "type": "AVI",
+      "file": "AVI/nsct1.gms",
       "options": []
     },
     {
       "name": "nsct2",
-      "type": "VI",
-      "file": "VI/nsct2.gms",
+      "type": "AVI",
+      "file": "AVI/nsct2.gms",
       "options": []
     },
     {
       "name": "nsic1",
-      "type": "VI",
-      "file": "VI/nsic1.gms",
+      "type": "AVI",
+      "file": "AVI/nsic1.gms",
       "options": []
     },
     {
       "name": "nsic2",
-      "type": "VI",
-      "file": "VI/nsic2.gms",
+      "type": "AVI",
+      "file": "AVI/nsic2.gms",
       "options": []
     },
     {
       "name": "nsir1",
-      "type": "VI",
-      "file": "VI/nsir1.gms",
+      "type": "AVI",
+      "file": "AVI/nsir1.gms",
       "options": []
     },
     {
       "name": "nsir2",
-      "type": "VI",
-      "file": "VI/nsir2.gms",
+      "type": "AVI",
+      "file": "AVI/nsir2.gms",
       "options": []
     },
     {
       "name": "nug05",
-      "type": "VI",
-      "file": "VI/nug05.gms",
+      "type": "AVI",
+      "file": "AVI/nug05.gms",
       "options": []
     },
     {
       "name": "nug06",
-      "type": "VI",
-      "file": "VI/nug06.gms",
+      "type": "AVI",
+      "file": "AVI/nug06.gms",
       "options": []
     },
     {
       "name": "nug07",
-      "type": "VI",
-      "file": "VI/nug07.gms",
+      "type": "AVI",
+      "file": "AVI/nug07.gms",
       "options": []
     },
     {
       "name": "nug12",
-      "type": "VI",
-      "file": "VI/nug12.gms",
+      "type": "AVI",
+      "file": "AVI/nug12.gms",
       "options": []
     },
     {
       "name": "nug15",
-      "type": "VI",
-      "file": "VI/nug15.gms",
+      "type": "AVI",
+      "file": "AVI/nug15.gms",
       "options": []
     },
     {
       "name": "nug20",
-      "type": "VI",
-      "file": "VI/nug20.gms",
+      "type": "AVI",
+      "file": "AVI/nug20.gms",
       "options": []
     },
     {
       "name": "nug30",
-      "type": "VI",
-      "file": "VI/nug30.gms",
+      "type": "AVI",
+      "file": "AVI/nug30.gms",
       "options": []
     },
     {
       "name": "nw14",
-      "type": "VI",
-      "file": "VI/nw14.gms",
+      "type": "AVI",
+      "file": "AVI/nw14.gms",
       "options": []
     },
     {
@@ -1673,212 +1673,212 @@
     },
     {
       "name": "orna1",
-      "type": "VI",
-      "file": "VI/orna1.gms",
+      "type": "AVI",
+      "file": "AVI/orna1.gms",
       "options": []
     },
     {
       "name": "orna2",
-      "type": "VI",
-      "file": "VI/orna2.gms",
+      "type": "AVI",
+      "file": "AVI/orna2.gms",
       "options": []
     },
     {
       "name": "orna3",
-      "type": "VI",
-      "file": "VI/orna3.gms",
+      "type": "AVI",
+      "file": "AVI/orna3.gms",
       "options": []
     },
     {
       "name": "orna4",
-      "type": "VI",
-      "file": "VI/orna4.gms",
+      "type": "AVI",
+      "file": "AVI/orna4.gms",
       "options": []
     },
     {
       "name": "orna7",
-      "type": "VI",
-      "file": "VI/orna7.gms",
+      "type": "AVI",
+      "file": "AVI/orna7.gms",
       "options": []
     },
     {
       "name": "orswq2",
-      "type": "VI",
-      "file": "VI/orswq2.gms",
+      "type": "AVI",
+      "file": "AVI/orswq2.gms",
       "options": []
     },
     {
       "name": "osa-07",
-      "type": "VI",
-      "file": "VI/osa-07.gms",
+      "type": "AVI",
+      "file": "AVI/osa-07.gms",
       "options": []
     },
     {
       "name": "osa-14",
-      "type": "VI",
-      "file": "VI/osa-14.gms",
+      "type": "AVI",
+      "file": "AVI/osa-14.gms",
       "options": []
     },
     {
       "name": "osa-30",
-      "type": "VI",
-      "file": "VI/osa-30.gms",
+      "type": "AVI",
+      "file": "AVI/osa-30.gms",
       "options": []
     },
     {
       "name": "osa-60",
-      "type": "VI",
-      "file": "VI/osa-60.gms",
+      "type": "AVI",
+      "file": "AVI/osa-60.gms",
       "options": []
     },
     {
       "name": "p0040",
-      "type": "VI",
-      "file": "VI/p0040.gms",
+      "type": "AVI",
+      "file": "AVI/p0040.gms",
       "options": []
     },
     {
       "name": "p010",
-      "type": "VI",
-      "file": "VI/p010.gms",
+      "type": "AVI",
+      "file": "AVI/p010.gms",
       "options": []
     },
     {
       "name": "p0291",
-      "type": "VI",
-      "file": "VI/p0291.gms",
+      "type": "AVI",
+      "file": "AVI/p0291.gms",
       "options": []
     },
     {
       "name": "p05",
-      "type": "VI",
-      "file": "VI/p05.gms",
+      "type": "AVI",
+      "file": "AVI/p05.gms",
       "options": []
     },
     {
       "name": "p19",
-      "type": "VI",
-      "file": "VI/p19.gms",
+      "type": "AVI",
+      "file": "AVI/p19.gms",
       "options": []
     },
     {
       "name": "p6000",
-      "type": "VI",
-      "file": "VI/p6000.gms",
+      "type": "AVI",
+      "file": "AVI/p6000.gms",
       "options": []
     },
     {
       "name": "pang",
-      "type": "VI",
-      "file": "VI/pang.gms",
+      "type": "AVI",
+      "file": "AVI/pang.gms",
       "options": []
     },
     {
       "name": "pcb1000",
-      "type": "VI",
-      "file": "VI/pcb1000.gms",
+      "type": "AVI",
+      "file": "AVI/pcb1000.gms",
       "options": []
     },
     {
       "name": "pcb3000",
-      "type": "VI",
-      "file": "VI/pcb3000.gms",
+      "type": "AVI",
+      "file": "AVI/pcb3000.gms",
       "options": []
     },
     {
       "name": "pds-02",
-      "type": "VI",
-      "file": "VI/pds-02.gms",
+      "type": "AVI",
+      "file": "AVI/pds-02.gms",
       "options": []
     },
     {
       "name": "pds-06",
-      "type": "VI",
-      "file": "VI/pds-06.gms",
+      "type": "AVI",
+      "file": "AVI/pds-06.gms",
       "options": []
     },
     {
       "name": "pds-10",
-      "type": "VI",
-      "file": "VI/pds-10.gms",
+      "type": "AVI",
+      "file": "AVI/pds-10.gms",
       "options": []
     },
     {
       "name": "pds-100",
-      "type": "VI",
-      "file": "VI/pds-100.gms",
+      "type": "AVI",
+      "file": "AVI/pds-100.gms",
       "options": []
     },
     {
       "name": "pds-2",
-      "type": "VI",
-      "file": "VI/pds-2.gms",
+      "type": "AVI",
+      "file": "AVI/pds-2.gms",
       "options": []
     },
     {
       "name": "pds-20",
-      "type": "VI",
-      "file": "VI/pds-20.gms",
+      "type": "AVI",
+      "file": "AVI/pds-20.gms",
       "options": []
     },
     {
       "name": "pds-30",
-      "type": "VI",
-      "file": "VI/pds-30.gms",
+      "type": "AVI",
+      "file": "AVI/pds-30.gms",
       "options": []
     },
     {
       "name": "pds-40",
-      "type": "VI",
-      "file": "VI/pds-40.gms",
+      "type": "AVI",
+      "file": "AVI/pds-40.gms",
       "options": []
     },
     {
       "name": "pds-50",
-      "type": "VI",
-      "file": "VI/pds-50.gms",
+      "type": "AVI",
+      "file": "AVI/pds-50.gms",
       "options": []
     },
     {
       "name": "pds-60",
-      "type": "VI",
-      "file": "VI/pds-60.gms",
+      "type": "AVI",
+      "file": "AVI/pds-60.gms",
       "options": []
     },
     {
       "name": "pds-70",
-      "type": "VI",
-      "file": "VI/pds-70.gms",
+      "type": "AVI",
+      "file": "AVI/pds-70.gms",
       "options": []
     },
     {
       "name": "pds-80",
-      "type": "VI",
-      "file": "VI/pds-80.gms",
+      "type": "AVI",
+      "file": "AVI/pds-80.gms",
       "options": []
     },
     {
       "name": "pds-90",
-      "type": "VI",
-      "file": "VI/pds-90.gms",
+      "type": "AVI",
+      "file": "AVI/pds-90.gms",
       "options": []
     },
     {
       "name": "perold",
-      "type": "VI",
-      "file": "VI/perold.gms",
+      "type": "AVI",
+      "file": "AVI/perold.gms",
       "options": []
     },
     {
       "name": "pf2177",
-      "type": "VI",
-      "file": "VI/pf2177.gms",
+      "type": "AVI",
+      "file": "AVI/pf2177.gms",
       "options": []
     },
     {
       "name": "pgp2",
-      "type": "VI",
-      "file": "VI/pgp2.gms",
+      "type": "AVI",
+      "file": "AVI/pgp2.gms",
       "options": []
     },
     {
@@ -1889,1352 +1889,1352 @@
     },
     {
       "name": "pilot-ja",
-      "type": "VI",
-      "file": "VI/pilot-ja.gms",
+      "type": "AVI",
+      "file": "AVI/pilot-ja.gms",
       "options": []
     },
     {
       "name": "pilot-we",
-      "type": "VI",
-      "file": "VI/pilot-we.gms",
+      "type": "AVI",
+      "file": "AVI/pilot-we.gms",
       "options": []
     },
     {
       "name": "pilot",
-      "type": "VI",
-      "file": "VI/pilot.gms",
+      "type": "AVI",
+      "file": "AVI/pilot.gms",
       "options": []
     },
     {
       "name": "pilot4",
-      "type": "VI",
-      "file": "VI/pilot4.gms",
+      "type": "AVI",
+      "file": "AVI/pilot4.gms",
       "options": []
     },
     {
       "name": "pilot4i",
-      "type": "VI",
-      "file": "VI/pilot4i.gms",
+      "type": "AVI",
+      "file": "AVI/pilot4i.gms",
       "options": []
     },
     {
       "name": "pilot87",
-      "type": "VI",
-      "file": "VI/pilot87.gms",
+      "type": "AVI",
+      "file": "AVI/pilot87.gms",
       "options": []
     },
     {
       "name": "pilotnov",
-      "type": "VI",
-      "file": "VI/pilotnov.gms",
+      "type": "AVI",
+      "file": "AVI/pilotnov.gms",
       "options": []
     },
     {
       "name": "pldd000b",
-      "type": "VI",
-      "file": "VI/pldd000b.gms",
+      "type": "AVI",
+      "file": "AVI/pldd000b.gms",
       "options": []
     },
     {
       "name": "pldd001b",
-      "type": "VI",
-      "file": "VI/pldd001b.gms",
+      "type": "AVI",
+      "file": "AVI/pldd001b.gms",
       "options": []
     },
     {
       "name": "pldd002b",
-      "type": "VI",
-      "file": "VI/pldd002b.gms",
+      "type": "AVI",
+      "file": "AVI/pldd002b.gms",
       "options": []
     },
     {
       "name": "pldd003b",
-      "type": "VI",
-      "file": "VI/pldd003b.gms",
+      "type": "AVI",
+      "file": "AVI/pldd003b.gms",
       "options": []
     },
     {
       "name": "pldd004b",
-      "type": "VI",
-      "file": "VI/pldd004b.gms",
+      "type": "AVI",
+      "file": "AVI/pldd004b.gms",
       "options": []
     },
     {
       "name": "pldd005b",
-      "type": "VI",
-      "file": "VI/pldd005b.gms",
+      "type": "AVI",
+      "file": "AVI/pldd005b.gms",
       "options": []
     },
     {
       "name": "pldd006b",
-      "type": "VI",
-      "file": "VI/pldd006b.gms",
+      "type": "AVI",
+      "file": "AVI/pldd006b.gms",
       "options": []
     },
     {
       "name": "pldd007b",
-      "type": "VI",
-      "file": "VI/pldd007b.gms",
+      "type": "AVI",
+      "file": "AVI/pldd007b.gms",
       "options": []
     },
     {
       "name": "pldd008b",
-      "type": "VI",
-      "file": "VI/pldd008b.gms",
+      "type": "AVI",
+      "file": "AVI/pldd008b.gms",
       "options": []
     },
     {
       "name": "pldd009b",
-      "type": "VI",
-      "file": "VI/pldd009b.gms",
+      "type": "AVI",
+      "file": "AVI/pldd009b.gms",
       "options": []
     },
     {
       "name": "pldd010b",
-      "type": "VI",
-      "file": "VI/pldd010b.gms",
+      "type": "AVI",
+      "file": "AVI/pldd010b.gms",
       "options": []
     },
     {
       "name": "pldd011b",
-      "type": "VI",
-      "file": "VI/pldd011b.gms",
+      "type": "AVI",
+      "file": "AVI/pldd011b.gms",
       "options": []
     },
     {
       "name": "pldd012b",
-      "type": "VI",
-      "file": "VI/pldd012b.gms",
+      "type": "AVI",
+      "file": "AVI/pldd012b.gms",
       "options": []
     },
     {
       "name": "pltexpa2-16",
-      "type": "VI",
-      "file": "VI/pltexpa2-16.gms",
+      "type": "AVI",
+      "file": "AVI/pltexpa2-16.gms",
       "options": []
     },
     {
       "name": "pltexpa2-6",
-      "type": "VI",
-      "file": "VI/pltexpa2-6.gms",
+      "type": "AVI",
+      "file": "AVI/pltexpa2-6.gms",
       "options": []
     },
     {
       "name": "pltexpa3_16",
-      "type": "VI",
-      "file": "VI/pltexpa3_16.gms",
+      "type": "AVI",
+      "file": "AVI/pltexpa3_16.gms",
       "options": []
     },
     {
       "name": "pltexpa3_6",
-      "type": "VI",
-      "file": "VI/pltexpa3_6.gms",
+      "type": "AVI",
+      "file": "AVI/pltexpa3_6.gms",
       "options": []
     },
     {
       "name": "pltexpa4_6",
-      "type": "VI",
-      "file": "VI/pltexpa4_6.gms",
+      "type": "AVI",
+      "file": "AVI/pltexpa4_6.gms",
       "options": []
     },
     {
       "name": "primagaz",
-      "type": "VI",
-      "file": "VI/primagaz.gms",
+      "type": "AVI",
+      "file": "AVI/primagaz.gms",
       "options": []
     },
     {
       "name": "problem",
-      "type": "VI",
-      "file": "VI/problem.gms",
+      "type": "AVI",
+      "file": "AVI/problem.gms",
       "options": []
     },
     {
       "name": "progas",
-      "type": "VI",
-      "file": "VI/progas.gms",
+      "type": "AVI",
+      "file": "AVI/progas.gms",
       "options": []
     },
     {
       "name": "qap08",
-      "type": "VI",
-      "file": "VI/qap08.gms",
+      "type": "AVI",
+      "file": "AVI/qap08.gms",
       "options": []
     },
     {
       "name": "qap12",
-      "type": "VI",
-      "file": "VI/qap12.gms",
+      "type": "AVI",
+      "file": "AVI/qap12.gms",
       "options": []
     },
     {
       "name": "qap15",
-      "type": "VI",
-      "file": "VI/qap15.gms",
+      "type": "AVI",
+      "file": "AVI/qap15.gms",
       "options": []
     },
     {
       "name": "qiulp",
-      "type": "VI",
-      "file": "VI/qiulp.gms",
+      "type": "AVI",
+      "file": "AVI/qiulp.gms",
       "options": []
     },
     {
       "name": "qual",
-      "type": "VI",
-      "file": "VI/qual.gms",
+      "type": "AVI",
+      "file": "AVI/qual.gms",
       "options": []
     },
     {
       "name": "r05",
-      "type": "VI",
-      "file": "VI/r05.gms",
+      "type": "AVI",
+      "file": "AVI/r05.gms",
       "options": []
     },
     {
       "name": "rail2586",
-      "type": "VI",
-      "file": "VI/rail2586.gms",
+      "type": "AVI",
+      "file": "AVI/rail2586.gms",
       "options": []
     },
     {
       "name": "rail4284",
-      "type": "VI",
-      "file": "VI/rail4284.gms",
+      "type": "AVI",
+      "file": "AVI/rail4284.gms",
       "options": []
     },
     {
       "name": "rail507",
-      "type": "VI",
-      "file": "VI/rail507.gms",
+      "type": "AVI",
+      "file": "AVI/rail507.gms",
       "options": []
     },
     {
       "name": "rail516",
-      "type": "VI",
-      "file": "VI/rail516.gms",
+      "type": "AVI",
+      "file": "AVI/rail516.gms",
       "options": []
     },
     {
       "name": "rail582",
-      "type": "VI",
-      "file": "VI/rail582.gms",
+      "type": "AVI",
+      "file": "AVI/rail582.gms",
       "options": []
     },
     {
       "name": "rat1",
-      "type": "VI",
-      "file": "VI/rat1.gms",
+      "type": "AVI",
+      "file": "AVI/rat1.gms",
       "options": []
     },
     {
       "name": "rat5",
-      "type": "VI",
-      "file": "VI/rat5.gms",
+      "type": "AVI",
+      "file": "AVI/rat5.gms",
       "options": []
     },
     {
       "name": "rat7a",
-      "type": "VI",
-      "file": "VI/rat7a.gms",
+      "type": "AVI",
+      "file": "AVI/rat7a.gms",
       "options": []
     },
     {
       "name": "reactor",
-      "type": "VI",
-      "file": "VI/reactor.gms",
+      "type": "AVI",
+      "file": "AVI/reactor.gms",
       "options": []
     },
     {
       "name": "recipe",
-      "type": "VI",
-      "file": "VI/recipe.gms",
+      "type": "AVI",
+      "file": "AVI/recipe.gms",
       "options": []
     },
     {
       "name": "refine",
-      "type": "VI",
-      "file": "VI/refine.gms",
+      "type": "AVI",
+      "file": "AVI/refine.gms",
       "options": []
     },
     {
       "name": "refinery",
-      "type": "VI",
-      "file": "VI/refinery.gms",
+      "type": "AVI",
+      "file": "AVI/refinery.gms",
       "options": []
     },
     {
       "name": "rlfddd",
-      "type": "VI",
-      "file": "VI/rlfddd.gms",
+      "type": "AVI",
+      "file": "AVI/rlfddd.gms",
       "options": []
     },
     {
       "name": "rlfdual",
-      "type": "VI",
-      "file": "VI/rlfdual.gms",
+      "type": "AVI",
+      "file": "AVI/rlfdual.gms",
       "options": []
     },
     {
       "name": "rlfprim",
-      "type": "VI",
-      "file": "VI/rlfprim.gms",
+      "type": "AVI",
+      "file": "AVI/rlfprim.gms",
       "options": []
     },
     {
       "name": "rosen1",
-      "type": "VI",
-      "file": "VI/rosen1.gms",
+      "type": "AVI",
+      "file": "AVI/rosen1.gms",
       "options": []
     },
     {
       "name": "rosen10",
-      "type": "VI",
-      "file": "VI/rosen10.gms",
+      "type": "AVI",
+      "file": "AVI/rosen10.gms",
       "options": []
     },
     {
       "name": "rosen2",
-      "type": "VI",
-      "file": "VI/rosen2.gms",
+      "type": "AVI",
+      "file": "AVI/rosen2.gms",
       "options": []
     },
     {
       "name": "rosen7",
-      "type": "VI",
-      "file": "VI/rosen7.gms",
+      "type": "AVI",
+      "file": "AVI/rosen7.gms",
       "options": []
     },
     {
       "name": "rosen8",
-      "type": "VI",
-      "file": "VI/rosen8.gms",
+      "type": "AVI",
+      "file": "AVI/rosen8.gms",
       "options": []
     },
     {
       "name": "route",
-      "type": "VI",
-      "file": "VI/route.gms",
+      "type": "AVI",
+      "file": "AVI/route.gms",
       "options": []
     },
     {
       "name": "sc105",
-      "type": "VI",
-      "file": "VI/sc105.gms",
+      "type": "AVI",
+      "file": "AVI/sc105.gms",
       "options": []
     },
     {
       "name": "sc205-2r-100",
-      "type": "VI",
-      "file": "VI/sc205-2r-100.gms",
+      "type": "AVI",
+      "file": "AVI/sc205-2r-100.gms",
       "options": []
     },
     {
       "name": "sc205-2r-16",
-      "type": "VI",
-      "file": "VI/sc205-2r-16.gms",
+      "type": "AVI",
+      "file": "AVI/sc205-2r-16.gms",
       "options": []
     },
     {
       "name": "sc205-2r-1600",
-      "type": "VI",
-      "file": "VI/sc205-2r-1600.gms",
+      "type": "AVI",
+      "file": "AVI/sc205-2r-1600.gms",
       "options": []
     },
     {
       "name": "sc205-2r-200",
-      "type": "VI",
-      "file": "VI/sc205-2r-200.gms",
+      "type": "AVI",
+      "file": "AVI/sc205-2r-200.gms",
       "options": []
     },
     {
       "name": "sc205-2r-27",
-      "type": "VI",
-      "file": "VI/sc205-2r-27.gms",
+      "type": "AVI",
+      "file": "AVI/sc205-2r-27.gms",
       "options": []
     },
     {
       "name": "sc205-2r-32",
-      "type": "VI",
-      "file": "VI/sc205-2r-32.gms",
+      "type": "AVI",
+      "file": "AVI/sc205-2r-32.gms",
       "options": []
     },
     {
       "name": "sc205-2r-4",
-      "type": "VI",
-      "file": "VI/sc205-2r-4.gms",
+      "type": "AVI",
+      "file": "AVI/sc205-2r-4.gms",
       "options": []
     },
     {
       "name": "sc205-2r-400",
-      "type": "VI",
-      "file": "VI/sc205-2r-400.gms",
+      "type": "AVI",
+      "file": "AVI/sc205-2r-400.gms",
       "options": []
     },
     {
       "name": "sc205-2r-50",
-      "type": "VI",
-      "file": "VI/sc205-2r-50.gms",
+      "type": "AVI",
+      "file": "AVI/sc205-2r-50.gms",
       "options": []
     },
     {
       "name": "sc205-2r-64",
-      "type": "VI",
-      "file": "VI/sc205-2r-64.gms",
+      "type": "AVI",
+      "file": "AVI/sc205-2r-64.gms",
       "options": []
     },
     {
       "name": "sc205-2r-8",
-      "type": "VI",
-      "file": "VI/sc205-2r-8.gms",
+      "type": "AVI",
+      "file": "AVI/sc205-2r-8.gms",
       "options": []
     },
     {
       "name": "sc205-2r-800",
-      "type": "VI",
-      "file": "VI/sc205-2r-800.gms",
+      "type": "AVI",
+      "file": "AVI/sc205-2r-800.gms",
       "options": []
     },
     {
       "name": "sc205",
-      "type": "VI",
-      "file": "VI/sc205.gms",
+      "type": "AVI",
+      "file": "AVI/sc205.gms",
       "options": []
     },
     {
       "name": "sc50a",
-      "type": "VI",
-      "file": "VI/sc50a.gms",
+      "type": "AVI",
+      "file": "AVI/sc50a.gms",
       "options": []
     },
     {
       "name": "sc50b",
-      "type": "VI",
-      "file": "VI/sc50b.gms",
+      "type": "AVI",
+      "file": "AVI/sc50b.gms",
       "options": []
     },
     {
       "name": "scagr25",
-      "type": "VI",
-      "file": "VI/scagr25.gms",
+      "type": "AVI",
+      "file": "AVI/scagr25.gms",
       "options": []
     },
     {
       "name": "scagr7-2b-16",
-      "type": "VI",
-      "file": "VI/scagr7-2b-16.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2b-16.gms",
       "options": []
     },
     {
       "name": "scagr7-2b-4",
-      "type": "VI",
-      "file": "VI/scagr7-2b-4.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2b-4.gms",
       "options": []
     },
     {
       "name": "scagr7-2b-64",
-      "type": "VI",
-      "file": "VI/scagr7-2b-64.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2b-64.gms",
       "options": []
     },
     {
       "name": "scagr7-2c-16",
-      "type": "VI",
-      "file": "VI/scagr7-2c-16.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2c-16.gms",
       "options": []
     },
     {
       "name": "scagr7-2c-4",
-      "type": "VI",
-      "file": "VI/scagr7-2c-4.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2c-4.gms",
       "options": []
     },
     {
       "name": "scagr7-2c-64",
-      "type": "VI",
-      "file": "VI/scagr7-2c-64.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2c-64.gms",
       "options": []
     },
     {
       "name": "scagr7-2r-108",
-      "type": "VI",
-      "file": "VI/scagr7-2r-108.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2r-108.gms",
       "options": []
     },
     {
       "name": "scagr7-2r-16",
-      "type": "VI",
-      "file": "VI/scagr7-2r-16.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2r-16.gms",
       "options": []
     },
     {
       "name": "scagr7-2r-216",
-      "type": "VI",
-      "file": "VI/scagr7-2r-216.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2r-216.gms",
       "options": []
     },
     {
       "name": "scagr7-2r-27",
-      "type": "VI",
-      "file": "VI/scagr7-2r-27.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2r-27.gms",
       "options": []
     },
     {
       "name": "scagr7-2r-32",
-      "type": "VI",
-      "file": "VI/scagr7-2r-32.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2r-32.gms",
       "options": []
     },
     {
       "name": "scagr7-2r-4",
-      "type": "VI",
-      "file": "VI/scagr7-2r-4.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2r-4.gms",
       "options": []
     },
     {
       "name": "scagr7-2r-432",
-      "type": "VI",
-      "file": "VI/scagr7-2r-432.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2r-432.gms",
       "options": []
     },
     {
       "name": "scagr7-2r-54",
-      "type": "VI",
-      "file": "VI/scagr7-2r-54.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2r-54.gms",
       "options": []
     },
     {
       "name": "scagr7-2r-64",
-      "type": "VI",
-      "file": "VI/scagr7-2r-64.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2r-64.gms",
       "options": []
     },
     {
       "name": "scagr7-2r-8",
-      "type": "VI",
-      "file": "VI/scagr7-2r-8.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2r-8.gms",
       "options": []
     },
     {
       "name": "scagr7-2r-864",
-      "type": "VI",
-      "file": "VI/scagr7-2r-864.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7-2r-864.gms",
       "options": []
     },
     {
       "name": "scagr7",
-      "type": "VI",
-      "file": "VI/scagr7.gms",
+      "type": "AVI",
+      "file": "AVI/scagr7.gms",
       "options": []
     },
     {
       "name": "scfxm1-2b-16",
-      "type": "VI",
-      "file": "VI/scfxm1-2b-16.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1-2b-16.gms",
       "options": []
     },
     {
       "name": "scfxm1-2b-4",
-      "type": "VI",
-      "file": "VI/scfxm1-2b-4.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1-2b-4.gms",
       "options": []
     },
     {
       "name": "scfxm1-2b-64",
-      "type": "VI",
-      "file": "VI/scfxm1-2b-64.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1-2b-64.gms",
       "options": []
     },
     {
       "name": "scfxm1-2c-4",
-      "type": "VI",
-      "file": "VI/scfxm1-2c-4.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1-2c-4.gms",
       "options": []
     },
     {
       "name": "scfxm1-2r-128",
-      "type": "VI",
-      "file": "VI/scfxm1-2r-128.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1-2r-128.gms",
       "options": []
     },
     {
       "name": "scfxm1-2r-16",
-      "type": "VI",
-      "file": "VI/scfxm1-2r-16.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1-2r-16.gms",
       "options": []
     },
     {
       "name": "scfxm1-2r-256",
-      "type": "VI",
-      "file": "VI/scfxm1-2r-256.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1-2r-256.gms",
       "options": []
     },
     {
       "name": "scfxm1-2r-27",
-      "type": "VI",
-      "file": "VI/scfxm1-2r-27.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1-2r-27.gms",
       "options": []
     },
     {
       "name": "scfxm1-2r-32",
-      "type": "VI",
-      "file": "VI/scfxm1-2r-32.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1-2r-32.gms",
       "options": []
     },
     {
       "name": "scfxm1-2r-4",
-      "type": "VI",
-      "file": "VI/scfxm1-2r-4.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1-2r-4.gms",
       "options": []
     },
     {
       "name": "scfxm1-2r-64",
-      "type": "VI",
-      "file": "VI/scfxm1-2r-64.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1-2r-64.gms",
       "options": []
     },
     {
       "name": "scfxm1-2r-8",
-      "type": "VI",
-      "file": "VI/scfxm1-2r-8.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1-2r-8.gms",
       "options": []
     },
     {
       "name": "scfxm1-2r-96",
-      "type": "VI",
-      "file": "VI/scfxm1-2r-96.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1-2r-96.gms",
       "options": []
     },
     {
       "name": "scfxm1",
-      "type": "VI",
-      "file": "VI/scfxm1.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1.gms",
       "options": []
     },
     {
       "name": "scfxm2",
-      "type": "VI",
-      "file": "VI/scfxm2.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm2.gms",
       "options": []
     },
     {
       "name": "scfxm3",
-      "type": "VI",
-      "file": "VI/scfxm3.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm3.gms",
       "options": []
     },
     {
       "name": "scorpion",
-      "type": "VI",
-      "file": "VI/scorpion.gms",
+      "type": "AVI",
+      "file": "AVI/scorpion.gms",
       "options": []
     },
     {
       "name": "scrs8-2b-16",
-      "type": "VI",
-      "file": "VI/scrs8-2b-16.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2b-16.gms",
       "options": []
     },
     {
       "name": "scrs8-2b-4",
-      "type": "VI",
-      "file": "VI/scrs8-2b-4.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2b-4.gms",
       "options": []
     },
     {
       "name": "scrs8-2b-64",
-      "type": "VI",
-      "file": "VI/scrs8-2b-64.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2b-64.gms",
       "options": []
     },
     {
       "name": "scrs8-2c-16",
-      "type": "VI",
-      "file": "VI/scrs8-2c-16.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2c-16.gms",
       "options": []
     },
     {
       "name": "scrs8-2c-32",
-      "type": "VI",
-      "file": "VI/scrs8-2c-32.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2c-32.gms",
       "options": []
     },
     {
       "name": "scrs8-2c-4",
-      "type": "VI",
-      "file": "VI/scrs8-2c-4.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2c-4.gms",
       "options": []
     },
     {
       "name": "scrs8-2c-64",
-      "type": "VI",
-      "file": "VI/scrs8-2c-64.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2c-64.gms",
       "options": []
     },
     {
       "name": "scrs8-2c-8",
-      "type": "VI",
-      "file": "VI/scrs8-2c-8.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2c-8.gms",
       "options": []
     },
     {
       "name": "scrs8-2r-128",
-      "type": "VI",
-      "file": "VI/scrs8-2r-128.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2r-128.gms",
       "options": []
     },
     {
       "name": "scrs8-2r-16",
-      "type": "VI",
-      "file": "VI/scrs8-2r-16.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2r-16.gms",
       "options": []
     },
     {
       "name": "scrs8-2r-256",
-      "type": "VI",
-      "file": "VI/scrs8-2r-256.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2r-256.gms",
       "options": []
     },
     {
       "name": "scrs8-2r-27",
-      "type": "VI",
-      "file": "VI/scrs8-2r-27.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2r-27.gms",
       "options": []
     },
     {
       "name": "scrs8-2r-32",
-      "type": "VI",
-      "file": "VI/scrs8-2r-32.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2r-32.gms",
       "options": []
     },
     {
       "name": "scrs8-2r-4",
-      "type": "VI",
-      "file": "VI/scrs8-2r-4.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2r-4.gms",
       "options": []
     },
     {
       "name": "scrs8-2r-512",
-      "type": "VI",
-      "file": "VI/scrs8-2r-512.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2r-512.gms",
       "options": []
     },
     {
       "name": "scrs8-2r-64",
-      "type": "VI",
-      "file": "VI/scrs8-2r-64.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2r-64.gms",
       "options": []
     },
     {
       "name": "scrs8-2r-64b",
-      "type": "VI",
-      "file": "VI/scrs8-2r-64b.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2r-64b.gms",
       "options": []
     },
     {
       "name": "scrs8-2r-8",
-      "type": "VI",
-      "file": "VI/scrs8-2r-8.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8-2r-8.gms",
       "options": []
     },
     {
       "name": "scrs8",
-      "type": "VI",
-      "file": "VI/scrs8.gms",
+      "type": "AVI",
+      "file": "AVI/scrs8.gms",
       "options": []
     },
     {
       "name": "scsd1",
-      "type": "VI",
-      "file": "VI/scsd1.gms",
+      "type": "AVI",
+      "file": "AVI/scsd1.gms",
       "options": []
     },
     {
       "name": "scsd6",
-      "type": "VI",
-      "file": "VI/scsd6.gms",
+      "type": "AVI",
+      "file": "AVI/scsd6.gms",
       "options": []
     },
     {
       "name": "scsd8-2b-16",
-      "type": "VI",
-      "file": "VI/scsd8-2b-16.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2b-16.gms",
       "options": []
     },
     {
       "name": "scsd8-2b-4",
-      "type": "VI",
-      "file": "VI/scsd8-2b-4.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2b-4.gms",
       "options": []
     },
     {
       "name": "scsd8-2b-64",
-      "type": "VI",
-      "file": "VI/scsd8-2b-64.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2b-64.gms",
       "options": []
     },
     {
       "name": "scsd8-2c-16",
-      "type": "VI",
-      "file": "VI/scsd8-2c-16.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2c-16.gms",
       "options": []
     },
     {
       "name": "scsd8-2c-4",
-      "type": "VI",
-      "file": "VI/scsd8-2c-4.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2c-4.gms",
       "options": []
     },
     {
       "name": "scsd8-2c-64",
-      "type": "VI",
-      "file": "VI/scsd8-2c-64.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2c-64.gms",
       "options": []
     },
     {
       "name": "scsd8-2r-108",
-      "type": "VI",
-      "file": "VI/scsd8-2r-108.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2r-108.gms",
       "options": []
     },
     {
       "name": "scsd8-2r-16",
-      "type": "VI",
-      "file": "VI/scsd8-2r-16.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2r-16.gms",
       "options": []
     },
     {
       "name": "scsd8-2r-216",
-      "type": "VI",
-      "file": "VI/scsd8-2r-216.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2r-216.gms",
       "options": []
     },
     {
       "name": "scsd8-2r-27",
-      "type": "VI",
-      "file": "VI/scsd8-2r-27.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2r-27.gms",
       "options": []
     },
     {
       "name": "scsd8-2r-32",
-      "type": "VI",
-      "file": "VI/scsd8-2r-32.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2r-32.gms",
       "options": []
     },
     {
       "name": "scsd8-2r-4",
-      "type": "VI",
-      "file": "VI/scsd8-2r-4.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2r-4.gms",
       "options": []
     },
     {
       "name": "scsd8-2r-432",
-      "type": "VI",
-      "file": "VI/scsd8-2r-432.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2r-432.gms",
       "options": []
     },
     {
       "name": "scsd8-2r-54",
-      "type": "VI",
-      "file": "VI/scsd8-2r-54.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2r-54.gms",
       "options": []
     },
     {
       "name": "scsd8-2r-64",
-      "type": "VI",
-      "file": "VI/scsd8-2r-64.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2r-64.gms",
       "options": []
     },
     {
       "name": "scsd8-2r-8",
-      "type": "VI",
-      "file": "VI/scsd8-2r-8.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2r-8.gms",
       "options": []
     },
     {
       "name": "scsd8-2r-8b",
-      "type": "VI",
-      "file": "VI/scsd8-2r-8b.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8-2r-8b.gms",
       "options": []
     },
     {
       "name": "scsd8",
-      "type": "VI",
-      "file": "VI/scsd8.gms",
+      "type": "AVI",
+      "file": "AVI/scsd8.gms",
       "options": []
     },
     {
       "name": "sctap1-2b-16",
-      "type": "VI",
-      "file": "VI/sctap1-2b-16.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2b-16.gms",
       "options": []
     },
     {
       "name": "sctap1-2b-4",
-      "type": "VI",
-      "file": "VI/sctap1-2b-4.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2b-4.gms",
       "options": []
     },
     {
       "name": "sctap1-2b-64",
-      "type": "VI",
-      "file": "VI/sctap1-2b-64.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2b-64.gms",
       "options": []
     },
     {
       "name": "sctap1-2c-16",
-      "type": "VI",
-      "file": "VI/sctap1-2c-16.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2c-16.gms",
       "options": []
     },
     {
       "name": "sctap1-2c-4",
-      "type": "VI",
-      "file": "VI/sctap1-2c-4.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2c-4.gms",
       "options": []
     },
     {
       "name": "sctap1-2c-64",
-      "type": "VI",
-      "file": "VI/sctap1-2c-64.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2c-64.gms",
       "options": []
     },
     {
       "name": "sctap1-2r-108",
-      "type": "VI",
-      "file": "VI/sctap1-2r-108.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2r-108.gms",
       "options": []
     },
     {
       "name": "sctap1-2r-16",
-      "type": "VI",
-      "file": "VI/sctap1-2r-16.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2r-16.gms",
       "options": []
     },
     {
       "name": "sctap1-2r-216",
-      "type": "VI",
-      "file": "VI/sctap1-2r-216.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2r-216.gms",
       "options": []
     },
     {
       "name": "sctap1-2r-27",
-      "type": "VI",
-      "file": "VI/sctap1-2r-27.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2r-27.gms",
       "options": []
     },
     {
       "name": "sctap1-2r-32",
-      "type": "VI",
-      "file": "VI/sctap1-2r-32.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2r-32.gms",
       "options": []
     },
     {
       "name": "sctap1-2r-4",
-      "type": "VI",
-      "file": "VI/sctap1-2r-4.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2r-4.gms",
       "options": []
     },
     {
       "name": "sctap1-2r-480",
-      "type": "VI",
-      "file": "VI/sctap1-2r-480.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2r-480.gms",
       "options": []
     },
     {
       "name": "sctap1-2r-54",
-      "type": "VI",
-      "file": "VI/sctap1-2r-54.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2r-54.gms",
       "options": []
     },
     {
       "name": "sctap1-2r-64",
-      "type": "VI",
-      "file": "VI/sctap1-2r-64.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2r-64.gms",
       "options": []
     },
     {
       "name": "sctap1-2r-8",
-      "type": "VI",
-      "file": "VI/sctap1-2r-8.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2r-8.gms",
       "options": []
     },
     {
       "name": "sctap1-2r-8b",
-      "type": "VI",
-      "file": "VI/sctap1-2r-8b.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1-2r-8b.gms",
       "options": []
     },
     {
       "name": "sctap1",
-      "type": "VI",
-      "file": "VI/sctap1.gms",
+      "type": "AVI",
+      "file": "AVI/sctap1.gms",
       "options": []
     },
     {
       "name": "sctap2",
-      "type": "VI",
-      "file": "VI/sctap2.gms",
+      "type": "AVI",
+      "file": "AVI/sctap2.gms",
       "options": []
     },
     {
       "name": "sctap3",
-      "type": "VI",
-      "file": "VI/sctap3.gms",
+      "type": "AVI",
+      "file": "AVI/sctap3.gms",
       "options": []
     },
     {
       "name": "seba",
-      "type": "VI",
-      "file": "VI/seba.gms",
+      "type": "AVI",
+      "file": "AVI/seba.gms",
       "options": []
     },
     {
       "name": "self",
-      "type": "VI",
-      "file": "VI/self.gms",
+      "type": "AVI",
+      "file": "AVI/self.gms",
       "options": []
     },
     {
       "name": "seymourl",
-      "type": "VI",
-      "file": "VI/seymourl.gms",
+      "type": "AVI",
+      "file": "AVI/seymourl.gms",
       "options": []
     },
     {
       "name": "sgpf5y6",
-      "type": "VI",
-      "file": "VI/sgpf5y6.gms",
+      "type": "AVI",
+      "file": "AVI/sgpf5y6.gms",
       "options": []
     },
     {
       "name": "share1b",
-      "type": "VI",
-      "file": "VI/share1b.gms",
+      "type": "AVI",
+      "file": "AVI/share1b.gms",
       "options": []
     },
     {
       "name": "share2b",
-      "type": "VI",
-      "file": "VI/share2b.gms",
+      "type": "AVI",
+      "file": "AVI/share2b.gms",
       "options": []
     },
     {
       "name": "shell",
-      "type": "VI",
-      "file": "VI/shell.gms",
+      "type": "AVI",
+      "file": "AVI/shell.gms",
       "options": []
     },
     {
       "name": "ship04l",
-      "type": "VI",
-      "file": "VI/ship04l.gms",
+      "type": "AVI",
+      "file": "AVI/ship04l.gms",
       "options": []
     },
     {
       "name": "ship04s",
-      "type": "VI",
-      "file": "VI/ship04s.gms",
+      "type": "AVI",
+      "file": "AVI/ship04s.gms",
       "options": []
     },
     {
       "name": "ship08l",
-      "type": "VI",
-      "file": "VI/ship08l.gms",
+      "type": "AVI",
+      "file": "AVI/ship08l.gms",
       "options": []
     },
     {
       "name": "ship08s",
-      "type": "VI",
-      "file": "VI/ship08s.gms",
+      "type": "AVI",
+      "file": "AVI/ship08s.gms",
       "options": []
     },
     {
       "name": "ship12l",
-      "type": "VI",
-      "file": "VI/ship12l.gms",
+      "type": "AVI",
+      "file": "AVI/ship12l.gms",
       "options": []
     },
     {
       "name": "ship12s",
-      "type": "VI",
-      "file": "VI/ship12s.gms",
+      "type": "AVI",
+      "file": "AVI/ship12s.gms",
       "options": []
     },
     {
       "name": "sierra",
-      "type": "VI",
-      "file": "VI/sierra.gms",
+      "type": "AVI",
+      "file": "AVI/sierra.gms",
       "options": []
     },
     {
       "name": "slptsk",
-      "type": "VI",
-      "file": "VI/slptsk.gms",
+      "type": "AVI",
+      "file": "AVI/slptsk.gms",
       "options": []
     },
     {
       "name": "small000",
-      "type": "VI",
-      "file": "VI/small000.gms",
+      "type": "AVI",
+      "file": "AVI/small000.gms",
       "options": []
     },
     {
       "name": "small001",
-      "type": "VI",
-      "file": "VI/small001.gms",
+      "type": "AVI",
+      "file": "AVI/small001.gms",
       "options": []
     },
     {
       "name": "small002",
-      "type": "VI",
-      "file": "VI/small002.gms",
+      "type": "AVI",
+      "file": "AVI/small002.gms",
       "options": []
     },
     {
       "name": "small003",
-      "type": "VI",
-      "file": "VI/small003.gms",
+      "type": "AVI",
+      "file": "AVI/small003.gms",
       "options": []
     },
     {
       "name": "small004",
-      "type": "VI",
-      "file": "VI/small004.gms",
+      "type": "AVI",
+      "file": "AVI/small004.gms",
       "options": []
     },
     {
       "name": "small005",
-      "type": "VI",
-      "file": "VI/small005.gms",
+      "type": "AVI",
+      "file": "AVI/small005.gms",
       "options": []
     },
     {
       "name": "small006",
-      "type": "VI",
-      "file": "VI/small006.gms",
+      "type": "AVI",
+      "file": "AVI/small006.gms",
       "options": []
     },
     {
       "name": "small007",
-      "type": "VI",
-      "file": "VI/small007.gms",
+      "type": "AVI",
+      "file": "AVI/small007.gms",
       "options": []
     },
     {
       "name": "small008",
-      "type": "VI",
-      "file": "VI/small008.gms",
+      "type": "AVI",
+      "file": "AVI/small008.gms",
       "options": []
     },
     {
       "name": "small009",
-      "type": "VI",
-      "file": "VI/small009.gms",
+      "type": "AVI",
+      "file": "AVI/small009.gms",
       "options": []
     },
     {
       "name": "small010",
-      "type": "VI",
-      "file": "VI/small010.gms",
+      "type": "AVI",
+      "file": "AVI/small010.gms",
       "options": []
     },
     {
       "name": "small011",
-      "type": "VI",
-      "file": "VI/small011.gms",
+      "type": "AVI",
+      "file": "AVI/small011.gms",
       "options": []
     },
     {
       "name": "small012",
-      "type": "VI",
-      "file": "VI/small012.gms",
+      "type": "AVI",
+      "file": "AVI/small012.gms",
       "options": []
     },
     {
       "name": "small013",
-      "type": "VI",
-      "file": "VI/small013.gms",
+      "type": "AVI",
+      "file": "AVI/small013.gms",
       "options": []
     },
     {
       "name": "small014",
-      "type": "VI",
-      "file": "VI/small014.gms",
+      "type": "AVI",
+      "file": "AVI/small014.gms",
       "options": []
     },
     {
       "name": "small015",
-      "type": "VI",
-      "file": "VI/small015.gms",
+      "type": "AVI",
+      "file": "AVI/small015.gms",
       "options": []
     },
     {
       "name": "small016",
-      "type": "VI",
-      "file": "VI/small016.gms",
+      "type": "AVI",
+      "file": "AVI/small016.gms",
       "options": []
     },
     {
       "name": "south31",
-      "type": "VI",
-      "file": "VI/south31.gms",
+      "type": "AVI",
+      "file": "AVI/south31.gms",
       "options": []
     },
     {
       "name": "stair",
-      "type": "VI",
-      "file": "VI/stair.gms",
+      "type": "AVI",
+      "file": "AVI/stair.gms",
       "options": []
     },
     {
       "name": "standata",
-      "type": "VI",
-      "file": "VI/standata.gms",
+      "type": "AVI",
+      "file": "AVI/standata.gms",
       "options": []
     },
     {
       "name": "standgub",
-      "type": "VI",
-      "file": "VI/standgub.gms",
+      "type": "AVI",
+      "file": "AVI/standgub.gms",
       "options": []
     },
     {
       "name": "standmps",
-      "type": "VI",
-      "file": "VI/standmps.gms",
+      "type": "AVI",
+      "file": "AVI/standmps.gms",
       "options": []
     },
     {
       "name": "stocfor1",
-      "type": "VI",
-      "file": "VI/stocfor1.gms",
+      "type": "AVI",
+      "file": "AVI/stocfor1.gms",
       "options": []
     },
     {
       "name": "stocfor2",
-      "type": "VI",
-      "file": "VI/stocfor2.gms",
+      "type": "AVI",
+      "file": "AVI/stocfor2.gms",
       "options": []
     },
     {
       "name": "stocfor3",
-      "type": "VI",
-      "file": "VI/stocfor3.gms",
+      "type": "AVI",
+      "file": "AVI/stocfor3.gms",
       "options": []
     },
     {
       "name": "stormg2-125",
-      "type": "VI",
-      "file": "VI/stormg2-125.gms",
+      "type": "AVI",
+      "file": "AVI/stormg2-125.gms",
       "options": []
     },
     {
       "name": "stormg2-27",
-      "type": "VI",
-      "file": "VI/stormg2-27.gms",
+      "type": "AVI",
+      "file": "AVI/stormg2-27.gms",
       "options": []
     },
     {
       "name": "stormg2-8",
-      "type": "VI",
-      "file": "VI/stormg2-8.gms",
+      "type": "AVI",
+      "file": "AVI/stormg2-8.gms",
       "options": []
     },
     {
       "name": "stormg2_1000",
-      "type": "VI",
-      "file": "VI/stormg2_1000.gms",
+      "type": "AVI",
+      "file": "AVI/stormg2_1000.gms",
       "options": []
     },
     {
       "name": "sws",
-      "type": "VI",
-      "file": "VI/sws.gms",
+      "type": "AVI",
+      "file": "AVI/sws.gms",
       "options": []
     },
     {
       "name": "t0331-4l",
-      "type": "VI",
-      "file": "VI/t0331-4l.gms",
+      "type": "AVI",
+      "file": "AVI/t0331-4l.gms",
       "options": []
     },
     {
       "name": "testbig",
-      "type": "VI",
-      "file": "VI/testbig.gms",
+      "type": "AVI",
+      "file": "AVI/testbig.gms",
       "options": []
     },
     {
       "name": "truss",
-      "type": "VI",
-      "file": "VI/truss.gms",
+      "type": "AVI",
+      "file": "AVI/truss.gms",
       "options": []
     },
     {
       "name": "tuff",
-      "type": "VI",
-      "file": "VI/tuff.gms",
+      "type": "AVI",
+      "file": "AVI/tuff.gms",
       "options": []
     },
     {
       "name": "ulevimin",
-      "type": "VI",
-      "file": "VI/ulevimin.gms",
+      "type": "AVI",
+      "file": "AVI/ulevimin.gms",
       "options": []
     },
     {
       "name": "us04",
-      "type": "VI",
-      "file": "VI/us04.gms",
+      "type": "AVI",
+      "file": "AVI/us04.gms",
       "options": []
     },
     {
       "name": "vol1",
-      "type": "VI",
-      "file": "VI/vol1.gms",
+      "type": "AVI",
+      "file": "AVI/vol1.gms",
       "options": []
     },
     {
       "name": "vtp-base",
-      "type": "VI",
-      "file": "VI/vtp-base.gms",
+      "type": "AVI",
+      "file": "AVI/vtp-base.gms",
       "options": []
     },
     {
       "name": "watson_1",
-      "type": "VI",
-      "file": "VI/watson_1.gms",
+      "type": "AVI",
+      "file": "AVI/watson_1.gms",
       "options": []
     },
     {
       "name": "wood1p",
-      "type": "VI",
-      "file": "VI/wood1p.gms",
+      "type": "AVI",
+      "file": "AVI/wood1p.gms",
       "options": []
     },
     {
       "name": "woodinfe",
-      "type": "VI",
-      "file": "VI/woodinfe.gms",
+      "type": "AVI",
+      "file": "AVI/woodinfe.gms",
       "options": []
     },
     {
       "name": "woodw",
-      "type": "VI",
-      "file": "VI/woodw.gms",
+      "type": "AVI",
+      "file": "AVI/woodw.gms",
       "options": []
     },
     {
       "name": "world",
-      "type": "VI",
-      "file": "VI/world.gms",
+      "type": "AVI",
+      "file": "AVI/world.gms",
       "options": []
     },
     {
       "name": "zed",
-      "type": "VI",
-      "file": "VI/zed.gms",
+      "type": "AVI",
+      "file": "AVI/zed.gms",
       "options": []
     },
     {
@@ -6317,122 +6317,122 @@
     },
     {
       "name": "25fv47_qh4",
-      "type": "VI",
-      "file": "VI/25fv47_qh4.gms",
+      "type": "AVI",
+      "file": "AVI/25fv47_qh4.gms",
       "options": []
     },
     {
       "name": "25fv47_qh8",
-      "type": "VI",
-      "file": "VI/25fv47_qh8.gms",
+      "type": "AVI",
+      "file": "AVI/25fv47_qh8.gms",
       "options": []
     },
     {
       "name": "adlittle_qh4",
-      "type": "VI",
-      "file": "VI/adlittle_qh4.gms",
+      "type": "AVI",
+      "file": "AVI/adlittle_qh4.gms",
       "options": []
     },
     {
       "name": "adlittle_qh8",
-      "type": "VI",
-      "file": "VI/adlittle_qh8.gms",
+      "type": "AVI",
+      "file": "AVI/adlittle_qh8.gms",
       "options": []
     },
     {
       "name": "afiro_qh4",
-      "type": "VI",
-      "file": "VI/afiro_qh4.gms",
+      "type": "AVI",
+      "file": "AVI/afiro_qh4.gms",
       "options": []
     },
     {
       "name": "afiro_qh8",
-      "type": "VI",
-      "file": "VI/afiro_qh8.gms",
+      "type": "AVI",
+      "file": "AVI/afiro_qh8.gms",
       "options": []
     },
     {
       "name": "agg_qh4",
-      "type": "VI",
-      "file": "VI/agg_qh4.gms",
+      "type": "AVI",
+      "file": "AVI/agg_qh4.gms",
       "options": []
     },
     {
       "name": "agg_qh8",
-      "type": "VI",
-      "file": "VI/agg_qh8.gms",
+      "type": "AVI",
+      "file": "AVI/agg_qh8.gms",
       "options": []
     },
     {
       "name": "bandm_qh4",
-      "type": "VI",
-      "file": "VI/bandm_qh4.gms",
+      "type": "AVI",
+      "file": "AVI/bandm_qh4.gms",
       "options": []
     },
     {
       "name": "bandm_qh8",
-      "type": "VI",
-      "file": "VI/bandm_qh8.gms",
+      "type": "AVI",
+      "file": "AVI/bandm_qh8.gms",
       "options": []
     },
     {
       "name": "blend_qh4",
-      "type": "VI",
-      "file": "VI/blend_qh4.gms",
+      "type": "AVI",
+      "file": "AVI/blend_qh4.gms",
       "options": []
     },
     {
       "name": "blend_qh8",
-      "type": "VI",
-      "file": "VI/blend_qh8.gms",
+      "type": "AVI",
+      "file": "AVI/blend_qh8.gms",
       "options": []
     },
     {
       "name": "israel_qh4",
-      "type": "VI",
-      "file": "VI/israel_qh4.gms",
+      "type": "AVI",
+      "file": "AVI/israel_qh4.gms",
       "options": []
     },
     {
       "name": "israel_qh8",
-      "type": "VI",
-      "file": "VI/israel_qh8.gms",
+      "type": "AVI",
+      "file": "AVI/israel_qh8.gms",
       "options": []
     },
     {
       "name": "sc50a_qh4",
-      "type": "VI",
-      "file": "VI/sc50a_qh4.gms",
+      "type": "AVI",
+      "file": "AVI/sc50a_qh4.gms",
       "options": []
     },
     {
       "name": "sc50a_qh8",
-      "type": "VI",
-      "file": "VI/sc50a_qh8.gms",
+      "type": "AVI",
+      "file": "AVI/sc50a_qh8.gms",
       "options": []
     },
     {
       "name": "scfxm1_qh4",
-      "type": "VI",
-      "file": "VI/scfxm1_qh4.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1_qh4.gms",
       "options": []
     },
     {
       "name": "scfxm1_qh8",
-      "type": "VI",
-      "file": "VI/scfxm1_qh8.gms",
+      "type": "AVI",
+      "file": "AVI/scfxm1_qh8.gms",
       "options": []
     },
     {
       "name": "share2b_qh4",
-      "type": "VI",
-      "file": "VI/share2b_qh4.gms",
+      "type": "AVI",
+      "file": "AVI/share2b_qh4.gms",
       "options": []
     },
     {
       "name": "share2b_qh8",
-      "type": "VI",
-      "file": "VI/share2b_qh8.gms",
+      "type": "AVI",
+      "file": "AVI/share2b_qh8.gms",
       "options": []
     },
     {

@@ -4,16 +4,16 @@ This is a large collection of linear and quadratic models. Some of the the insta
 
 ## Generate standalone MCP models
 
-From the repository root, export the continuous LP instances to `VI/<instance>.gms`:
+From the repository root, export the continuous LP instances to `AVI/<instance>.gms`:
 
 ```bash
 python3 VI/LINLib/generate_instances.py --verify
 ```
 
-For example, `instances/agg.gdx` produces `VI/agg.gms`. Each exported file contains the MCP formulation and GAMS code that recreates its matching `poly.txt` before the final solve. The exported model can be run without the original GDX file or the Python extraction helper:
+For example, `instances/agg.gdx` produces `AVI/agg.gms`. Each exported file contains the MCP formulation and GAMS code that recreates its matching `poly.txt` before the final solve. The exported model can be run without the original GDX file or the Python extraction helper:
 
 ```bash
-cd VI
+cd AVI
 gams agg.gms mcp=path
 ```
 
@@ -26,7 +26,7 @@ python3 VI/LINLib/generate_instances.py --select agg agg2 --verify
 python3 VI/LINLib/generate_instances.py --overwrite --verify
 ```
 
-The generator uses `instances/` as its input directory and `VI/` as its output directory by default. Existing output files are skipped unless `--overwrite` is supplied. Other directories can be selected with `--instances-dir` and `--output-dir`.
+The generator uses `instances/` as its input directory and `AVI/` as its output directory by default (`VI/` for the QCPs of `--qcp`, whose feasible sets are not polyhedral). Existing output files are skipped unless `--overwrite` is supplied. Other directories can be selected with `--instances-dir` and `--output-dir`.
 
 Only continuous LPs are exported by default, with `--quad=0` (continuous QCPs too with `--qcp`; see below). Instances with discrete variables, quadratic terms, or cones are skipped. The summary and per-instance results are recorded in `generation_report.json`; failed conversions have diagnostic logs in `generation_logs/`.
 
