@@ -1,5 +1,5 @@
 
-* This comes from a paper by bai and haung.
+* This comes from a paper by Bai and Huang.
 
 $if not set dimension $set dimension 200
 * $setglobal ntilde 200
