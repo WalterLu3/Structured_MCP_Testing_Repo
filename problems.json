@@ -6590,6 +6590,38 @@
       "type": "VI",
       "file": "VI/qt9a13l1.gms",
       "options": []
+    },
+    {
+      "name": "braess",
+      "type": "EMP",
+      "file": "EMP/braess.gms",
+      "options": [
+        "run"
+      ]
+    },
+    {
+      "name": "trafequil",
+      "type": "EMP",
+      "file": "EMP/trafequil.gms",
+      "options": []
+    },
+    {
+      "name": "trafequil2",
+      "type": "EMP",
+      "file": "EMP/trafequil2.gms",
+      "options": []
+    },
+    {
+      "name": "trafequilsf",
+      "type": "EMP",
+      "file": "EMP/trafequilsf.gms",
+      "options": []
+    },
+    {
+      "name": "trafequil2sf",
+      "type": "EMP",
+      "file": "EMP/trafequil2sf.gms",
+      "options": []
     }
   ]
 }
