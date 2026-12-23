@@ -551,6 +551,10 @@ git push -u origin add-new-problem
 
 On GitHub, open a pull request from this branch to the original repository's `main` branch. Describe the model and report the test commands and results. A maintainer reviews the contribution and merges it. See the [GitHub contribution guide](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project) for the fork and pull request steps.
 
+## Licence
+
+The repository is distributed under the MIT License; see [`LICENSE`](LICENSE). The `solver/` directory is not covered by it, and models taken from other collections keep the terms of their source, as recorded in each model's header and in `LICENSE`.
+
 ## Outputs and reproducibility
 
 GAMS normally writes a listing (`.lst`) alongside other generated files in the working directory. Inspect both the model status and solver status before comparing timings or iteration counts. Individual experiments may also display residuals, timing summaries, or generate additional data files.
