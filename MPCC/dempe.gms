@@ -1,3 +1,6 @@
+*! title: Bilevel example of Dempe (1992) with a slack in the lower-level constraint
+*! source: MPECLib (GAMS World), dempe
+*! reference: Luo, Z, Pang, J S, and Ralph, D, Mathematical Programs with Equilibrium Constraints. CUP, 1997
 * Testing repository version of MacMPEC/dempe.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: dempe.

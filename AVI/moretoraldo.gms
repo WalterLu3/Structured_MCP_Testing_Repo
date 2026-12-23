@@ -1,3 +1,7 @@
+*! title: Bound-constrained QP generator of More and Toraldo, as a complementarity problem
+*! source: written for the testing repository, after More and Toraldo's generator
+*! reference: More and Toraldo, Numerische Mathematik 55 (1989) 377-400
+*! tags: scalable
 $title Bound-constrained QP generator of More and Toraldo, as a complementarity problem
 $onText
 Generates a bound-constrained quadratic program, optionally with one linear equality

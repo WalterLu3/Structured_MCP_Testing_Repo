@@ -1,3 +1,8 @@
+*! title: Marginal cost pricing
+*! source: MCPLIB, keyzer/mge10a
+*! reference: Michiel A. Keyzer: AGE models of Ginsburgh and Keyzer (1997), The Structure of Applied General Equilibrium Models, in MPSGE form (comments below); Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: MCP
+*! tags: fixed-vars
 * Testing repository version of keyzer/mge10a.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Michiel A. Keyzer: AGE models of Ginsburgh and Keyzer (1997), The Structure of Applied General Equilibrium Models, in MPSGE form (comments below).
 * Solver limits and option files are commented out.

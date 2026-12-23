@@ -1,3 +1,6 @@
+*! title: USDA/ERS CGE Model of the US
+*! source: GAMS Model Library, ers82mcp (SEQ=138)
+*! tags: fixed-vars, nonlinear-equations
 $title USDA/ERS CGE Model of the US (ERS82MCP,SEQ=138)
 * Testing repository version of ERS82MCP from the GAMS Model Library (SEQ=138, GAMS 54.3).
 * The solver limit iterLim = 1000 is commented out.

@@ -1,3 +1,6 @@
+*! title: QCP nql30 from LINLib, written as a VI over its feasible set
+*! source: LINLib (GAMS World), nql30
+*! tags: poly.txt
 * LINLib nql30: a QCP (linear objective, convex quadratic constraints), written as
 * the KKT system of the VI F(x) = c over its feasible set. poly.txt lists only the
 * linear rows; the quadratic rows are not polyhedral.

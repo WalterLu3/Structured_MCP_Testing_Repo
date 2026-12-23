@@ -1,3 +1,6 @@
+*! title: LP pds-2 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), pds-2
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:20:35
 * for more information use JAMS option "Dict"

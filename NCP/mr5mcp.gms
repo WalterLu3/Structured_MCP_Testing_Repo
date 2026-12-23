@@ -1,3 +1,6 @@
+*! title: Multi-Region Growth Model Based on Global 2100
+*! source: GAMS Model Library, mr5mcp (SEQ=134)
+*! tags: fixed-vars
 $title Multi-Region Growth Model Based on Global 2100 (MR5MCP,SEQ=134)
 * Testing repository version of MR5MCP from the GAMS Model Library (SEQ=134, GAMS 54.3).
 * Unchanged apart from this header.

@@ -1,3 +1,8 @@
+*! title: AGE with tariffs, taxes, international trade in factors, regime switch
+*! source: MCPLIB, keyzer/mge5
+*! reference: Michiel A. Keyzer: AGE models of Ginsburgh and Keyzer (1997), The Structure of Applied General Equilibrium Models, in MPSGE form (comments below); Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of keyzer/mge5.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Michiel A. Keyzer: AGE models of Ginsburgh and Keyzer (1997), The Structure of Applied General Equilibrium Models, in MPSGE form (comments below).
 * Unchanged apart from this header.

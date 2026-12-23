@@ -1,3 +1,6 @@
+*! title: LP cre-c from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), cre-c
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:17:59
 * for more information use JAMS option "Dict"

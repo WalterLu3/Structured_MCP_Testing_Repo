@@ -1,3 +1,6 @@
+*! title: Gradient of exp of a sum of squares in 5 nonnegative variables (Kanzow)
+*! source: MCPLIB, public/kanzow
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of mcplib2/public/kanzow.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Christian Kanzow.
 * Named kanzow_mcplib2 in the repository: MCPLIB's top-level kanzow.gms (PR #15) bounds x

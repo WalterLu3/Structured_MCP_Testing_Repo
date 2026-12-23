@@ -1,3 +1,6 @@
+*! title: LP fxm3_16 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), fxm3_16
+*! tags: poly.txt
 * Standalone continuous LP MCP; direct export because JAMS could not export it.
 * Fixed bounds, constant constraints, and ranged rows are retained.
 

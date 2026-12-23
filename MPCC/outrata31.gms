@@ -1,3 +1,5 @@
+*! title: MPEC of Outrata with nonlinear complementarity constraints, objective in x1, x2
+*! source: MPECLib (GAMS World), outrata31
 * Testing repository version of MacMPEC/outrata31.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: outrata31.

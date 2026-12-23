@@ -1,3 +1,6 @@
+*! title: LP kent from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), kent
+*! tags: poly.txt
 * Standalone continuous LP MCP; direct export because JAMS could not export it.
 * Fixed bounds, constant constraints, and ranged rows are retained.
 

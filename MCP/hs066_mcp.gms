@@ -1,3 +1,6 @@
+*! title: Hock/Schittkowski #66
+*! source: MCPLIB, misc/hs66
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of mcplib2/misc/hs66.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * Named hs066_mcp in the repository (MCPLIB: hs66): the KKT conditions of Hock and Schittkowski's

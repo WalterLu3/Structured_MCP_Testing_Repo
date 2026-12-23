@@ -1,3 +1,7 @@
+*! title: Ideal Diode Example (Acary)
+*! source: MCPLIB, public/acaryB
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of mcplib2/public/acaryB.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Vincent Acary (Grenoble): example (b) of the book by Acary and Brogliato (comments below).
 * Unchanged apart from this header.

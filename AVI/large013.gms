@@ -1,3 +1,6 @@
+*! title: LP large013 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), large013
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:19:18
 * for more information use JAMS option "Dict"

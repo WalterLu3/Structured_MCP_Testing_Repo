@@ -1,3 +1,8 @@
+*! title: GTAP : The Static Multi-Regional Trade Model (MPSGE formulation)
+*! source: MCPLIB, mrt/mrtmge
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of mrt/mrtmge.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: a GTAP multi-regional trade model in MPSGE (the title).
 * The benchmark check (a solve with iterlim = 0) is commented out.

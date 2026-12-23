@@ -1,3 +1,6 @@
+*! title: Box-constrained affine problem with two identical rows (Munson)
+*! source: MCPLIB, munson5
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of munson5.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Todd Munson.
 * Unchanged apart from this header.

@@ -1,3 +1,6 @@
+*! title: Traffic Equilibrium Problem
+*! source: GAMS Model Library, traffic (SEQ=169)
+*! tags: fixed-vars
 $title Traffic Equilibrium Problem (TRAFFIC,SEQ=169)
 * Testing repository version of TRAFFIC from the GAMS Model Library (SEQ=169, GAMS 54.3).
 * The test problem is the MCP formulation mcp. Commented out: the solves of the

@@ -1,3 +1,7 @@
+*! title: An Optimal Control Problem from Bertsekas
+*! source: MCPLIB, bert_oc
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: poly.txt
 
 * ==> oc_bert.gms
 

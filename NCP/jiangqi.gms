@@ -1,3 +1,6 @@
+*! title: Four-variable NCP of Jiang and Qi with a continuum of solutions
+*! source: MCPLIB, jiangqi
+*! reference: Jiang and Qi, SIAM J. Control Optim. 35 (1997) 178-193 (comments below); Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of jiangqi.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Jiang and Qi, SIAM J. Control Optim. 35 (1997) 178-193 (comments below).
 * The solves are instances: the file runs as in MCPLIB up to the selected solve, skipping the solves before it, and stops after it.

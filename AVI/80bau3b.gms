@@ -1,3 +1,6 @@
+*! title: LP 80bau3b from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), 80bau3b
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:17:44
 * for more information use JAMS option "Dict"

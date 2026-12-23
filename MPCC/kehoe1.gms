@@ -1,3 +1,6 @@
+*! title: Multiple equilibria in a simple GE model
+*! source: MPECLib (GAMS World), kehoe1
+*! reference: Kehoe, T, A Numerical Investigation of the Multiplicity of Equilibria. Mathematical Programming Study 23 (1985), 240-258
 * Testing repository version of misc/kehoe1.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: kehoe1.

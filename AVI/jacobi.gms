@@ -1,3 +1,6 @@
+*! title: Asynchronous Jacobi Methods
+*! source: GAMS Model Library, jacobi (SEQ=329)
+*! tags: linear-equations, scalable
 $title Asynchronous Jacobi Methods (JACOBI,SEQ=329)
 * Testing repository version of JACOBI from the GAMS Model Library (SEQ=329, GAMS 54.3).
 * The test problem is the linear system lin, which the library file solves

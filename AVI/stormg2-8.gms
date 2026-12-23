@@ -1,3 +1,6 @@
+*! title: LP stormg2-8 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), stormg2-8
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:23:44
 * for more information use JAMS option "Dict"

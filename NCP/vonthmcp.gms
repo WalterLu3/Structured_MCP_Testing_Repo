@@ -1,3 +1,6 @@
+*! title: General Equilibrium Variant of the von Thunen Model
+*! source: GAMS Model Library, vonthmcp (SEQ=136)
+*! tags: fixed-vars
 $title General Equilibrium Variant of the von Thunen Model (VONTHMCP,SEQ=136)
 * Testing repository version of VONTHMCP from the GAMS Model Library (SEQ=136, GAMS 54.3).
 * Unchanged apart from this header.

@@ -1,3 +1,6 @@
+*! title: Sellami's NLP #0
+*! source: MCPLIB, misc/sellami0
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of mcplib2/misc/sellami0.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * The loop over the starting points now solves the one selected by --run.

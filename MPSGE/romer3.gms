@@ -1,3 +1,8 @@
+*! title: Regional trading arrangement and endogenous growth
+*! source: MCPLIB, romer3
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: MCP
+*! tags: fixed-vars
 * Testing repository version of romer3.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * A standalone version of endog (options set with $setglobal, other elasticities,

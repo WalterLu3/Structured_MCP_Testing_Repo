@@ -1,3 +1,7 @@
+*! title: Murty's LCP with an upper triangular matrix of ones and twos
+*! source: MCPLIB, explcp
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: scalable
 * Testing repository version of explcp.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * The two choices of q given in the file are instances.

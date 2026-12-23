@@ -1,3 +1,7 @@
+*! title: KKT system of a quadratic fit of 98 planar points, each within a disk (Kersey)
+*! source: MCPLIB, titan/titan
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of titan/titan.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: a model from Kersey, a student of Carl de Boor (the comments below).
 * The two solves are instances, each from the same starting point: run 1 as stated and run 2

@@ -1,3 +1,5 @@
+*! title: Oligopolistic Competition - Examples from MP
+*! source: GAMS Model Library, oligomcp (SEQ=133)
 $title Oligopolistic Competition - Examples from MP (OLIGOMCP,SEQ=133)
 * Testing repository version of OLIGOMCP from the GAMS Model Library (SEQ=133, GAMS 54.3).
 * Unchanged apart from this header.

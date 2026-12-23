@@ -1,3 +1,6 @@
+*! title: Two-variable NCP with two solutions and a singular Jacobian at (1, 0)
+*! source: MCPLIB, christina/quarquad
+*! reference: the Simple NCP test set of Oberlin and Wright, An Accelerated Newton Method for Equations with Semismooth Jacobians and NCPs (2006), documented in MCPLIB mcplib2/christina/ss2reg_testprobs.pdf; Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of mcplib2/christina/quarquad.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the Simple NCP test set of Oberlin and Wright, An Accelerated Newton Method for Equations with Semismooth Jacobians and NCPs (2006), documented in MCPLIB mcplib2/christina/ss2reg_testprobs.pdf.
 * The solves are instances: the file runs as in MCPLIB up to the selected solve, skipping the solves before it, and stops after it.

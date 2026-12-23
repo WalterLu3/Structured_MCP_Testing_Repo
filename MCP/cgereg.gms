@@ -1,3 +1,7 @@
+*! title: Spatial Network Cge Model
+*! source: MCPLIB, cgereg
+*! reference: Hans Lofgren, IFPRI, April 1998 (see the comments below); Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: multiple-solutions (run 4-21)
 * Testing repository version of cgereg.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Hans Lofgren, IFPRI, April 1998 (see the comments below).
 * The loop over the 20 simulations now solves the one selected by --run (run 1 is the base

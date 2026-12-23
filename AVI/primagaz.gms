@@ -1,3 +1,6 @@
+*! title: LP primagaz from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), primagaz
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:21:27
 * for more information use JAMS option "Dict"

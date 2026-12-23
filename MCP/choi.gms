@@ -1,3 +1,7 @@
+*! title: Nash price equilibrium among analgesic brands (Choi, DeSarbo and Harker)
+*! source: MCPLIB, choi
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of choi.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * The data file choi.dat is folded in.

@@ -1,3 +1,7 @@
+*! title: Cameroon general equilibrium model as mcp (cammcp,seq=129)
+*! source: MCPLIB, cammcf
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of cammcf.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: GAMS Model Library model cammcp (SEQ=129), as revised by Michael Ferris (the mcf suffix).
 * Named cammcp_mcplib in the repository: the equations of the GAMS Model Library model

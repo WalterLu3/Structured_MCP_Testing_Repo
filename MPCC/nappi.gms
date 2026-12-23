@@ -1,3 +1,6 @@
+*! title: Parameter identification for Nappi's 11-bar truss, four load cases
+*! source: MPECLib (GAMS World), nappi
+*! reference: Ferris and Tin-Loi (MPECLib changelog, 4 Jan 2002): identification for Nappi's 11-bar truss (Applied Mathematical Modelling 6 (1982), 441-448), as the file's comments say. MPECLib's references.md gives the MIPLIB 3.0 paper for nappi, which does not describe it
 * Testing repository version of misc/nappi.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instances: nappi_a, nappi_b, nappi_c, nappi_d.

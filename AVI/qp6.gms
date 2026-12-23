@@ -1,3 +1,5 @@
+*! title: Standard QP Model - QP4 expressed as MCP
+*! source: GAMS Model Library, qp6 (SEQ=184)
 $title Standard QP Model - QP4 expressed as MCP (QP6,SEQ=184)
 * Testing repository version of QP6 from the GAMS Model Library (SEQ=184, GAMS 54.3).
 * Folded in the include file qpdata.inc.

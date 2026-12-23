@@ -1,3 +1,7 @@
+*! title: GEMTAP: A general Equilibrium Model for Tax Policy
+*! source: GAMS Model Library, gemmge (SEQ=146)
+*! math-type: MCP
+*! tags: fixed-vars, scale-indeterminate (run 3-5)
 $title GEMTAP: A general Equilibrium Model for Tax Policy (GEMMGE,SEQ=146)
 * Testing repository version of GEMMGE from the GAMS Model Library (SEQ=146, GAMS 54.3).
 * The library file solves every scenario in a loop, the benchmark first with

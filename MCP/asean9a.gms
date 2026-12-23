@@ -1,3 +1,7 @@
+*! title: Asean9: Multi-Regional Cge Models Of Apec & Asean
+*! source: MCPLIB, asean9a/asean9a
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: nonlinear-equations
 * Testing repository version of asean9a/asean9a.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Jeff Lewis (World Bank): a multi-regional CGE model of APEC and ASEAN sent to Tom Rutherford (the readme in its MCPLIB folder).
 * Its include files are folded in: usa9r.dat, eec9r.dat, jap9r.dat, chn9r.dat, as29r.dat,

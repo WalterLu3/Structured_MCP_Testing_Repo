@@ -1,3 +1,6 @@
+*! title: Oligopolistic electricity market with tradable NOx permits (Chen and Hobbs)
+*! source: MCPLIB, yihsu/mcf
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of yihsu/mcf.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Yihsu Chen (Johns Hopkins University), the PJM electricity market model of Chen and Hobbs, An Oligopolistic Energy Market Model with Tradable NOx Permits (comments below).
 * Michael Ferris's revision (mcf.gms) of yihsu/orig.gms, which replaces it; named yihsu (the

@@ -1,3 +1,6 @@
+*! title: Discounted duopoly with free v and w, six starting points
+*! source: MCPLIB, duopoly-mcf
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of duopoly-mcf.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * The 6 solves from different starting points are instances.

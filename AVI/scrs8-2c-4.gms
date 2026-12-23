@@ -1,3 +1,6 @@
+*! title: LP scrs8-2c-4 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), scrs8-2c-4
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:23:08
 * for more information use JAMS option "Dict"

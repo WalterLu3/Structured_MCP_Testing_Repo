@@ -1,3 +1,6 @@
+*! title: Mathiesen's Walrasian equilibrium model
+*! source: MCPLIB, mathisum
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of mathisum.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * The loop over the starting points now solves the one selected by --run.

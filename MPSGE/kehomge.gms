@@ -1,3 +1,7 @@
+*! title: Multiple Equilibria in a simple GE Model
+*! source: GAMS Model Library, kehomge (SEQ=149)
+*! math-type: NCP
+*! tags: fixed-vars
 $title Multiple Equilibria in a simple GE Model (KEHOMGE,SEQ=149)
 * Testing repository version of KEHOMGE from the GAMS Model Library (SEQ=149, GAMS 54.3).
 * The library file solves from each of three starting points in a loop; here

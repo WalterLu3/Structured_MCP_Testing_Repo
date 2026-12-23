@@ -1,3 +1,7 @@
+*! title: Increasing Returns and average Cost Pricing
+*! source: GAMS Model Library, harmge (SEQ=148)
+*! math-type: MCP
+*! tags: fixed-vars
 $title Increasing Returns and average Cost Pricing (HARMGE,SEQ=148)
 * Testing repository version of HARMGE from the GAMS Model Library (SEQ=148, GAMS 54.3).
 * The library file solves six cases in sequence, each from the previous

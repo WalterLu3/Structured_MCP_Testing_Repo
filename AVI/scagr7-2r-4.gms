@@ -1,3 +1,6 @@
+*! title: LP scagr7-2r-4 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), scagr7-2r-4
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:22:59
 * for more information use JAMS option "Dict"

@@ -1,3 +1,6 @@
+*! title: Frictional block assembly with six data sets (Ferris and Tin-Loi)
+*! source: MPECLib (GAMS World), frictionalblock
+*! reference: Ferris and Tin-Loi (MPECLib changelog, 4 Jan 2002): a frictional block assembly. MPECLib's references.md gives a paper on military airlift (KORBX) for frictionalblock, which does not describe it
 * Testing repository version of misc/frictionalblock.gms, misc/fr_genct.gms, misc/fr_block1-6.dat
 *   from MPECLib (GAMS World, https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instances: frictionalblock_1, frictionalblock_2, frictionalblock_3, frictionalblock_4,

@@ -1,3 +1,5 @@
+*! title: BASE ANALYSIS AND IDENTIFICATION MODELS (findWXYZ.gms)
+*! source: MPECLib (GAMS World), findWXYZ
 * Testing repository version of misc/findWXYZ.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instances: finda10t, finda10s, finda10l, finda15t, finda15s, finda15l, finda30t,

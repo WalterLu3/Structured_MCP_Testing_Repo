@@ -1,3 +1,7 @@
+*! title: Box-constrained problem with quadratic neighbour terms and a triangular matrix
+*! source: MCPLIB, sun
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: scalable
 * Testing repository version of sun.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * The fixed size $setglobal n 400 is now the option --dimension.

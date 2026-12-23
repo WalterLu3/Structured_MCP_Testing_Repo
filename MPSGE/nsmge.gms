@@ -1,3 +1,7 @@
+*! title: North-South Trade and Capital Flows
+*! source: GAMS Model Library, nsmge (SEQ=150)
+*! math-type: NCP
+*! tags: fixed-vars
 $title North-South Trade and Capital Flows (NSMGE,SEQ=150)
 * Testing repository version of NSMGE from the GAMS Model Library (SEQ=150, GAMS 54.3).
 * Unchanged apart from this header.

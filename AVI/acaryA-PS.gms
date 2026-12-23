@@ -1,3 +1,7 @@
+*! title: Ideal Diode Example (Acary)
+*! source: MCPLIB, public/acaryA-PS
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of mcplib2/public/acaryA-PS.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Vincent Acary (Grenoble): example (a) of the book by Acary and Brogliato (comments below).
 * The two solves are instances: the theta-method discretization, and the implicit mid-point

@@ -1,3 +1,6 @@
+*! title: MPEC problems 1 to 4 of Facchinei, Jiang and Qi from two starting points
+*! source: MPECLib (GAMS World), fjq1
+*! reference: Facchinei, F, Jiang, H, and Qi, L, A Smoothing Method for Mathematical Programs with Equilibrium Constraints. Tech. rep., Universita di Roma La Sapienza, 1996
 * Testing repository version of misc2/fjq1.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: fjq1.

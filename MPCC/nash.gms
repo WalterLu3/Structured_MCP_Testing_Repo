@@ -1,3 +1,5 @@
+*! title: A non-cooperative Game: Nash and Stackelberg versions
+*! source: GAMS Model Library, nash (SEQ=269)
 $title A non-cooperative Game: Nash and Stackelberg versions (NASH,SEQ=269)
 * Testing repository version of NASH from the GAMS Model Library (SEQ=269, GAMS 54.3).
 * The test problem is the Stackelberg game nashmpec (an MPEC): one firm leads,

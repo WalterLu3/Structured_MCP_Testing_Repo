@@ -1,3 +1,6 @@
+*! title: Kojima/Shindo
+*! source: MPECLib (GAMS World), kojshin4
+*! reference: Kojima and Shindo's four-variable NCP (MCPLIB's kojshin; reference in the comments below) as the equilibrium constraint, minimizing x(4) (MPECLib changelog, 8 Mar 2002). MPECLib's references.md gives Kehoe's paper on multiple equilibria for kojshin3 and kojshin4, which does not describe them
 * Testing repository version of misc/kojshin4.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: kojshin4.

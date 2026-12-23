@@ -1,3 +1,6 @@
+*! title: Elastoplastic analysis of a 234-member double-layer truss (Tin-Loi)
+*! source: MCPLIB, tinloilp
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of tinloilp.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: F. Tin-Loi, 29 Sep 98 (comments below).
 * The four solves are instances; each runs the solves before it, as in MCPLIB, since each

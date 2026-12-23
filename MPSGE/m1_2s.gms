@@ -1,3 +1,8 @@
+*! title: Model M1_2S: Closed 2X2 Economy with Intermediate Inputs and Nesting
+*! source: MCPLIB, markusen/m1_2s
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of markusen/m1_2s.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: James R. Markusen's MPSGE teaching models (General-Equilibrium Modeling using GAMS and MPSGE: Some Basics), as in MCPLIB.
 * The benchmark check (a solve with iterlim = 0) is commented out.

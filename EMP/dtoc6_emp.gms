@@ -1,3 +1,8 @@
+*! title: Discrete-time control with two nonlinear states and a state bound, KKT by EMP
+*! source: MCPLIB, public/dtoc6_mcp
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: MCP
+*! tags: fixed-vars, scalable
 * Testing repository version of mcplib2/public/dtoc6_mcp.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * The NLP of dtoc6_mcp.gms (mcplib2/public), with its KKT conditions formed by EMP.

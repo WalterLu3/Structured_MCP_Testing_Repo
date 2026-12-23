@@ -1,3 +1,5 @@
+*! title: MPEC of Outrata as outrata31, with (x3 - 1)^2 added to the objective
+*! source: MPECLib (GAMS World), outrata32
 * Testing repository version of MacMPEC/outrata32.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: outrata32.

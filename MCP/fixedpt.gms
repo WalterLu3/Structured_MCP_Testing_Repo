@@ -1,3 +1,6 @@
+*! title: A Three-Sector Business Cycle Model Solved by Mixed Complementarity
+*! source: MCPLIB, fixedpt
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of fixedpt.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: a message to Michael Ferris from the model's author, quoted at the top of the file.
 * The two solves are instances; run 2 starts from run 1's solution.

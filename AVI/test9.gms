@@ -1,3 +1,7 @@
+*! title: Modele Gs : Dynamic Cge Model
+*! source: MCPLIB, public/test9
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: linear-equations
 * Testing repository version of mcplib2/public/test9.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * The MCPLIB file selects the NLP solver MINOS55, which GAMS 54.3 no longer has, so it

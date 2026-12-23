@@ -1,3 +1,7 @@
+*! title: Fuel Economy Standards and New Automobile Sales
+*! source: GAMS Model Library, cafemge (SEQ=139)
+*! math-type: NCP
+*! tags: fixed-vars
 $title Fuel Economy Standards and New Automobile Sales (CAFEMGE,SEQ=139)
 * Testing repository version of CAFEMGE from the GAMS Model Library (SEQ=139, GAMS 54.3).
 * The library file solves the benchmark and then the counterfactual from its

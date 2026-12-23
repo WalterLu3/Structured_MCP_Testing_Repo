@@ -1,3 +1,8 @@
+*! title: A Simple Intertemporal CGE Model for Nepal
+*! source: MCPLIB, nepal2
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of nepal2.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * Solver limits and option files are commented out.

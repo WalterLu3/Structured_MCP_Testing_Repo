@@ -1,3 +1,7 @@
+*! title: Globally Unstable Equilibria
+*! source: GAMS Model Library, unstmge (SEQ=155)
+*! math-type: NCP
+*! tags: fixed-vars
 $title Globally Unstable Equilibria (UNSTMGE,SEQ=155)
 * Testing repository version of UNSTMGE from the GAMS Model Library (SEQ=155, GAMS 54.3).
 * Unchanged apart from this header.

@@ -1,3 +1,6 @@
+*! title: Example 2 of Outrata and Zowe, from Henderson and Quandt
+*! source: MPECLib (GAMS World), hq1
+*! reference: Henderson, J M, and Quandt, R E, Microeconomic Theory. McGraw Hill, New York, 1980. 3rd edition
 * Testing repository version of misc2/hq1.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: hq1.

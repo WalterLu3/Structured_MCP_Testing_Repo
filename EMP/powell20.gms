@@ -1,3 +1,8 @@
+*! title: Powell's degenerate QP, generalized
+*! source: CUTE problem POWELL20, from PrincetonLib (GAMS World)
+*! reference: Bongartz, Conn, Gould and Toint, ACM TOMS 21 (1995) 123-160
+*! math-type: AVI
+*! tags: scalable
 * Testing repository version of powell20.gms from the CUTE models in PrincetonLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence), a GAMS translation of H.
 *   Y. Benson's AMPL version (https://vanderbei.princeton.edu/ampl/nlmodels/cute/) of a CUTE

@@ -1,3 +1,6 @@
+*! title: Simple Lcp
+*! source: MCPLIB, tinsmall
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of tinsmall.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: F. Tin-Loi (the data file's comments).
 * The data file lcp42.dat is folded in.

@@ -1,3 +1,7 @@
+*! title: Grid LCP with a five-point stencil from a paper by Bai and Huang
+*! source: MCPLIB, bai_haung
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: scalable
 
 * This comes from a paper by Bai and Huang.
 

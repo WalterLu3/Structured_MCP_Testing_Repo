@@ -1,3 +1,8 @@
+*! title: Arkansas River Basin economic model for 21 counties in southeastern Colorado
+*! source: MCPLIB, water
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of water.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Arkansas River Basin Economic Model (the title).
 * The solves are instances: the file runs as in MCPLIB up to the selected solve, earlier

@@ -1,3 +1,7 @@
+*! title: An Optimal Control ELQP
+*! source: MCPLIB, opt_cont
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: poly.txt
 
 * ==> opt_cont.gms
 

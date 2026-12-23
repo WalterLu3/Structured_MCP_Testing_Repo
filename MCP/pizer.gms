@@ -1,3 +1,7 @@
+*! title: Pollution abatement and innovation with a knowledge stock, 200 periods (Pizer)
+*! source: MCPLIB, pizer
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of pizer.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Pizer (the first comment below).
 * The loop over the three models stops at the one selected by --run; the models before it

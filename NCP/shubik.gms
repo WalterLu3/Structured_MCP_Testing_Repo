@@ -1,3 +1,7 @@
+*! title: Shubik-Quint General Equilibrium Model with Money (2 x 3)
+*! source: MCPLIB, shubik
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars, multiple-solutions (run 3 5 9-11 16-17 19-23)
 * Testing repository version of shubik.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Shubik and Quint's general equilibrium model with money (the title).
 * The loops over the 4 models and 6 values of delta now solve the pair selected by --run.

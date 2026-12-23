@@ -1,3 +1,6 @@
+*! title: LP share1b from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), share1b
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:23:33
 * for more information use JAMS option "Dict"

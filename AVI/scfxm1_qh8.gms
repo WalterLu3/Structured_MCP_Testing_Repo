@@ -1,3 +1,7 @@
+*! title: QP from the LINLib LP scfxm1, with a Householder quadratic term of condition number 10^8
+*! source: LINLib (GAMS World), scfxm1, with a generated quadratic term
+*! reference: More and Toraldo, Numerische Mathematik 55 (1989) 377-400
+*! tags: poly.txt
 * LINLib scfxm1 with a quadratic term: the KKT system of the QP
 *   min c'x + 1/2 qscale x'Qx  subject to the LP's constraints,
 * written as the VI F(x) = c + qscale*Q*x over the LP's feasible set.

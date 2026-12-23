@@ -1,3 +1,6 @@
+*! title: LP cycle from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), cycle
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:18:00
 * for more information use JAMS option "Dict"

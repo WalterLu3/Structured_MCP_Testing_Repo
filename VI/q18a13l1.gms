@@ -1,3 +1,6 @@
+*! title: QCP q18a13l1 from LINLib, written as a VI over its feasible set
+*! source: LINLib (GAMS World), q18a13l1
+*! tags: poly.txt
 * LINLib q18a13l1: a QCP (linear objective, convex quadratic constraints), written as
 * the KKT system of the VI F(x) = c over its feasible set. poly.txt lists only the
 * linear rows; the quadratic rows are not polyhedral.

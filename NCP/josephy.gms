@@ -1,3 +1,6 @@
+*! title: Josephy's 4-variable problem
+*! source: MCPLIB, josephy
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of josephy.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * The loop over the starting points now solves the one selected by --run.

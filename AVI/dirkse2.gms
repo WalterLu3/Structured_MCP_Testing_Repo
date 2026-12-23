@@ -1,3 +1,7 @@
+*! title: KKT system of a least-squares projection onto a bounded hyperplane
+*! source: MCPLIB, dirkse2
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: scalable
 $if not set dimension $set dimension 25
 
 sets

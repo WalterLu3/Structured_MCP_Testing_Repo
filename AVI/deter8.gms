@@ -1,3 +1,6 @@
+*! title: LP deter8 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), deter8
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:18:27
 * for more information use JAMS option "Dict"

@@ -1,3 +1,8 @@
+*! title: A 12-region model of trade and capital flows
+*! source: MCPLIB, trade12
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of trade12.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * The solves are instances: the file runs as in MCPLIB up to the selected solve, earlier

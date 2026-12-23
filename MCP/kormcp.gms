@@ -1,3 +1,6 @@
+*! title: General Equilibrium Model for Korea as MCP
+*! source: GAMS Model Library, kormcp (SEQ=130)
+*! tags: fixed-vars, nonlinear-equations
 $title General Equilibrium Model for Korea as MCP (KORMCP,SEQ=130)
 * Testing repository version of KORMCP from the GAMS Model Library (SEQ=130, GAMS 54.3).
 * Unchanged apart from this header.

@@ -1,3 +1,7 @@
+*! title: Hotelling Model of Optimal Resource Extraction over an Infinite Horizon
+*! source: MCPLIB, public/hotelling
+*! reference: Thomas Rutherford, a model sent to Michael Ferris and Steve Dirkse on 25 March 2010 (the message is quoted below); Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of mcplib2/public/hotelling.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Thomas Rutherford, a model sent to Michael Ferris and Steve Dirkse on 25 March 2010 (the message is quoted below).
 * The NLP solve gives the MCP its starting point (its solution and multipliers, perturbed)

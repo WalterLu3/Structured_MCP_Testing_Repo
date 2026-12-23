@@ -1,3 +1,7 @@
+*! title: Scarf's model with 6 commodities and 8 activities, numeraire price fixed
+*! source: MCPLIB, scarfanum
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of scarfanum.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * The data file scarfa.dat is folded in.

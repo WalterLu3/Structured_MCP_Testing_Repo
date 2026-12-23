@@ -1,3 +1,7 @@
+*! title: Electric Equilibrium - NLP and MCP Formulations
+*! source: MCPLIB, electric-new
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: poly.txt
 $TITLE  Electric Equilibrium - NLP and MCP Formulations
 
 $ontext

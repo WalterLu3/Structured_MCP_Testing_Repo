@@ -1,3 +1,6 @@
+*! title: KKT system of a two-variable LP whose solutions form a segment
+*! source: MCPLIB, multsol
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of multsol.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: MCPLIB hardmodels/multsol.gms.
 * The KKT conditions of the LP min x + y s.t. x + y >= 1, x, y >= 0, whose solutions form a segment.

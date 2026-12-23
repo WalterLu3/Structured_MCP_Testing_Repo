@@ -1,3 +1,6 @@
+*! title: LP deter6 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), deter6
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:18:26
 * for more information use JAMS option "Dict"

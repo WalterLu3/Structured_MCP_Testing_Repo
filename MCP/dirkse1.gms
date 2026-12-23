@@ -1,3 +1,6 @@
+*! title: Two-variable square-root MCP of Dirkse, with x free or x >= 0
+*! source: MCPLIB, dirkse1
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of dirkse1.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Steve Dirkse (GAMS).
 * The two solves are instances.

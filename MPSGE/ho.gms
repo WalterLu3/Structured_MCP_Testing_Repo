@@ -1,3 +1,8 @@
+*! title: Simple 2x2 Heckscher-Ohlin Model With Autarchic Equilibria
+*! source: MCPLIB, ho
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of ho.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * The solves are instances: the file runs as in MCPLIB up to the selected solve, earlier

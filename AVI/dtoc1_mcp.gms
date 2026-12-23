@@ -1,3 +1,7 @@
+*! title: KKT system of discrete-time control with two linear states and a control cost
+*! source: MCPLIB, public/dtoc1_mcp
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars, scalable
 * Testing repository version of mcplib2/public/dtoc1_mcp.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * A discrete-time optimal control problem (an NLP) and its KKT conditions written out as an

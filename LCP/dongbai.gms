@@ -1,3 +1,7 @@
+*! title: LCP on a square grid with two five-point operators coupled by linear constraints
+*! source: MCPLIB, public/dongbai
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: scalable
 * Testing repository version of mcplib2/public/dongbai.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * The size option m is renamed --dimension. MCPLIB mcplib2/testSemi.gms is this model from a

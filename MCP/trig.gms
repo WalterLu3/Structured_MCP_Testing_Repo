@@ -1,3 +1,7 @@
+*! title: System of 10 trigonometric equations in free variables, four starting points
+*! source: MCPLIB, trig
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: nonlinear-equations
 * Testing repository version of trig.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * MCPLIB temp.gms (this model from x = 1) is run=4.

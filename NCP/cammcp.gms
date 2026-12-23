@@ -1,3 +1,6 @@
+*! title: Cameroon General Equilibrium Model as MCP
+*! source: GAMS Model Library, cammcp (SEQ=129)
+*! tags: fixed-vars
 $title Cameroon General Equilibrium Model as MCP (CAMMCP,SEQ=129)
 * Testing repository version of CAMMCP from the GAMS Model Library (SEQ=129, GAMS 54.3).
 * Unchanged apart from this header.

@@ -1,3 +1,6 @@
+*! title: Two-variable quadratic NCP with crossed rows (Munson)
+*! source: MCPLIB, munson3
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of munson3.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Todd Munson.
 * Unchanged apart from this header.

@@ -1,3 +1,7 @@
+*! title: Three nonlinear equations in three free variables with sine and power terms
+*! source: MCPLIB, ne-hard
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: nonlinear-equations
 * Testing repository version of ne-hard.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * Unchanged apart from this header.

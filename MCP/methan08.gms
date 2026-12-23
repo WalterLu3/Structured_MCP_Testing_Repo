@@ -1,3 +1,6 @@
+*! title: A Distillation Problem (methanol-8 data)
+*! source: MCPLIB, methan08
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of methan08.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * Solver limits commented out.

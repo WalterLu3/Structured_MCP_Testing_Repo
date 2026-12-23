@@ -1,3 +1,6 @@
+*! title: Cross Entropy SAM Estimation
+*! source: GAMS Model Library, cesam (SEQ=228)
+*! tags: fixed-vars
 $title Cross Entropy SAM Estimation (CESAM,SEQ=228)
 * Testing repository version of CESAM from the GAMS Model Library (SEQ=228, GAMS 54.3).
 * The test problem is the MCP m_SAMENTROP, the first-order conditions of the

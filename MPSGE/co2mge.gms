@@ -1,3 +1,7 @@
+*! title: Carbon-Related Trade Model (static)
+*! source: GAMS Model Library, co2mge (SEQ=142)
+*! math-type: NCP
+*! tags: fixed-vars
 $title Carbon-Related Trade Model (static) (CO2MGE,SEQ=142)
 * Testing repository version of CO2MGE from the GAMS Model Library (SEQ=142, GAMS 54.3).
 * The library file checks the benchmark (iterLim = 0) and then solves the

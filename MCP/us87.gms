@@ -1,3 +1,7 @@
+*! title: Us87.Gms 1987 Benchmark Model Ers/Usda February 1995
+*! source: MCPLIB, hanson/srtest1
+*! reference: Kenneth Hanson, Sherman Robinson and Maureen Kilkenny (ERS/USDA), US87.GMS, February 1995; Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: nonlinear-equations
 * Testing repository version of hanson/srtest1.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Kenneth Hanson, Sherman Robinson and Maureen Kilkenny (ERS/USDA), US87.GMS, February 1995.
 * Named us87 (its title) in the repository. The two solves are instances: the 1987 benchmark

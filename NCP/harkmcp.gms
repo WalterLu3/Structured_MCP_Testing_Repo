@@ -1,3 +1,6 @@
+*! title: Models of Spatial Competition in MCP Form
+*! source: GAMS Model Library, harkmcp (SEQ=128)
+*! tags: multiple-solutions (run 4)
 $title Models of Spatial Competition in MCP Form (HARKMCP,SEQ=128)
 * Testing repository version of HARKMCP from the GAMS Model Library (SEQ=128, GAMS 54.3).
 * The library file solves four models in sequence, each from the previous

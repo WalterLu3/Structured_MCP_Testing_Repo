@@ -1,3 +1,7 @@
+*! title: Hansen's activity analysis example with other price bounds and starting point
+*! source: MCPLIB, hansmcf
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of hansmcf.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: GAMS Model Library model hansmcp (SEQ=135), as revised by Michael Ferris (the mcf suffix).
 * Named hansmcp_mcplib in the repository: the model of the GAMS Model Library's hansmcp

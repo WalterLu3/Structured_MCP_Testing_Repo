@@ -1,3 +1,6 @@
+*! title: Kojima/Shindo
+*! source: MCPLIB, kojshin
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 $if not set run $set run 1
 $ifthen set listOpts
 $log option: run = %run%

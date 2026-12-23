@@ -1,3 +1,6 @@
+*! title: LP standata from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), standata
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:23:38
 * for more information use JAMS option "Dict"

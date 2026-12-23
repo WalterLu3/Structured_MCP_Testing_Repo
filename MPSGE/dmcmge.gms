@@ -1,3 +1,7 @@
+*! title: Accounting for Economic Growth with New Inputs
+*! source: GAMS Model Library, dmcmge (SEQ=143)
+*! math-type: NCP
+*! tags: fixed-vars
 $title Accounting for Economic Growth with New Inputs (DMCMGE,SEQ=143)
 * Testing repository version of DMCMGE from the GAMS Model Library (SEQ=143, GAMS 54.3).
 * The library file solves the model without increasing returns (EXPAN and SUB

@@ -1,3 +1,6 @@
+*! title: Example 3 of Outrata and Zowe, with a linear objective and two state variables
+*! source: MPECLib (GAMS World), oz3
+*! reference: Outrata, J V, and Zowe, J, A Numerical Approach to Optimization Problems with Variational Inequality Constraints. Mathematical Programming 68 (1995), 105-130
 * Testing repository version of misc2/oz3.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: oz3.

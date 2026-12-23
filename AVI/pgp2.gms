@@ -1,3 +1,6 @@
+*! title: LP pgp2 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), pgp2
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:21:20
 * for more information use JAMS option "Dict"

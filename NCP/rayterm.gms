@@ -1,3 +1,6 @@
+*! title: Backtrace / rayterm testing model
+*! source: MCPLIB, misc/rayterm
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of mcplib2/misc/rayterm.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * Solver limits and solver selections commented out.

@@ -1,3 +1,7 @@
+*! title: Joint Maximization under Uncertainty
+*! source: MCPLIB, jmu/jmu
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of jmu/jmu.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * The MCP of a joint maximization under uncertainty model (the NLP in nlp.gms,

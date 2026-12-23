@@ -1,3 +1,7 @@
+*! title: KKT system of a small semidefinite program with the matrix written as L'L
+*! source: MCPLIB, sdp_mcp
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars, nonlinear-equations
 * Testing repository version of sdp_mcp.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * Unchanged apart from this header.

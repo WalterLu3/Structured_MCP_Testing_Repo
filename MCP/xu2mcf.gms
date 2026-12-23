@@ -1,3 +1,6 @@
+*! title: Nonsmooth box-constrained VI of Xu with y = max(arctan(x1 - 2), arctan(x1 + x2 - 4))
+*! source: MCPLIB, xu2mcf
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of xu2mcf.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Michael Ferris's revision of xu2.gms (the mcf suffix): the row matched to the free y is written w + v =e= 1. See the comments below for the Xu models.
 * The solves are instances: the file runs as in MCPLIB up to the selected solve, skipping the solves before it, and stops after it.

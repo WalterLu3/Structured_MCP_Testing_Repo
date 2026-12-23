@@ -1,3 +1,6 @@
+*! title: LP mod2 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), mod2
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:19:32
 * for more information use JAMS option "Dict"

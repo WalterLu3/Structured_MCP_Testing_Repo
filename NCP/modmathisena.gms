@@ -1,3 +1,6 @@
+*! title: Modeified Mathiesen's 4-variable problem
+*! source: MCPLIB, public/modmathisena
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of mcplib2/public/modmathisena.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: a modification of Mathiesen's 4-variable problem (the title).
 * The loop over the starting points now solves the one selected by --run.

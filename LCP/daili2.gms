@@ -1,3 +1,7 @@
+*! title: LCP on a square grid from Dai and Li with off-diagonal coefficients 1.5 and 0.5
+*! source: MCPLIB, public/daili2
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: scalable
 * Testing repository version of mcplib2/public/daili2.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * The size option nbar is renamed --dimension, the repository's name for a size.

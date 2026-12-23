@@ -1,3 +1,6 @@
+*! title: Optimal Taxation Example -- An Activity Analysis Example
+*! source: MPECLib (GAMS World), aampec
+*! reference: Thomas Rutherford (MPECLib changelog, 4 Jan 2002): an optimal taxation model with six households. MPECLib's references.md gives Nemhauser and Trick's basketball scheduling paper for aampec, which does not describe it
 * Testing repository version of misc/aampec.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instances: aampec_1, aampec_2, aampec_3, aampec_4, aampec_5, aampec_6.

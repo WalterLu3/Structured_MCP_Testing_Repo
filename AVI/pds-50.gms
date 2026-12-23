@@ -1,3 +1,6 @@
+*! title: LP pds-50 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), pds-50
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:20:44
 * for more information use JAMS option "Dict"

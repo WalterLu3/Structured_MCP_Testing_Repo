@@ -1,3 +1,7 @@
+*! title: Two squared equations in free variables under three model statements (Munson)
+*! source: MCPLIB, munson4
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: nonlinear-equations
 * Testing repository version of munson4.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Todd Munson.
 * The three model statements, for the same two equations, are the instances.

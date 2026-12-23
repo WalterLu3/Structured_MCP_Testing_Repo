@@ -1,3 +1,6 @@
+*! title: Two-variable LCP with the identity matrix, q = (-1, -2) (Ralph)
+*! source: MCPLIB, ralph/danny9
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of ralph/danny9.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Danny Ralph (Cambridge): the MCPLIB folder ralph/.
 * Unchanged apart from this header.

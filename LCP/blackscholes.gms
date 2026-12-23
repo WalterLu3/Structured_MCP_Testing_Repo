@@ -1,3 +1,7 @@
+*! title: Black-Scholes American put option, Crank-Nicolson steps as a sequence of LCPs
+*! source: MCPLIB, public/blackscholes
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of mcplib2/public/blackscholes.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * Each time step's LCP takes its data from the step before; the last step is the instance.

@@ -1,3 +1,6 @@
+*! title: Simple Tiebout Model of Household Location with Public Provision
+*! source: MCPLIB, tiebout1
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of tiebout1.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Thomas Rutherford, in a message to Randall Walsh and Michael Ferris quoted below.
 * The two solves are instances: the benchmark equilibrium, and the equilibrium after a

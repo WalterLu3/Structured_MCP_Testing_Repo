@@ -1,3 +1,7 @@
+*! title: Cameroon General Equilibrium Model - MPSGE Syntax
+*! source: GAMS Model Library, cammge (SEQ=140)
+*! math-type: NCP
+*! tags: fixed-vars
 $title Cameroon General Equilibrium Model - MPSGE Syntax (CAMMGE,SEQ=140)
 * Testing repository version of CAMMGE from the GAMS Model Library (SEQ=140, GAMS 54.3).
 * The library file solves the benchmark with iterLim = 0 to check its calibration,

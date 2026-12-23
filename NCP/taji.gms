@@ -1,3 +1,6 @@
+*! title: Five-variable MCP with arctan terms and a sum constraint, rho = 10 or 20
+*! source: MCPLIB, taji
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of taji.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * The two loops over the 6 starting points (rho = 10, then rho = 20) now solve the one

@@ -1,3 +1,7 @@
+*! title: Miller-Spencer - Economic Effects of UK Membership
+*! source: GAMS Model Library, shovmge (SEQ=153)
+*! math-type: NCP
+*! tags: fixed-vars
 $title Miller-Spencer - Economic Effects of UK Membership (SHOVMGE,SEQ=153)
 * Testing repository version of SHOVMGE from the GAMS Model Library (SEQ=153, GAMS 54.3).
 * The library file solves every scenario in a loop, each from the previous

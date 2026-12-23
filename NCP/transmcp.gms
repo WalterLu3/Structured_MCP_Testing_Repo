@@ -1,3 +1,5 @@
+*! title: Transportation Model as Equilibrium Problem
+*! source: GAMS Model Library, transmcp (SEQ=126)
 $title Transportation Model as Equilibrium Problem (TRANSMCP,SEQ=126)
 * Testing repository version of TRANSMCP from the GAMS Model Library (SEQ=126, GAMS 54.3).
 * The library file solves four equilibria in sequence, each from the previous

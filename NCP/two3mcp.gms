@@ -1,3 +1,6 @@
+*! title: Simple 2 x 2 x 2 General Equilibrium Model
+*! source: GAMS Model Library, two3mcp (SEQ=131)
+*! tags: fixed-vars
 $title Simple 2 x 2 x 2 General Equilibrium Model (TWO3MCP,SEQ=131)
 * Testing repository version of TWO3MCP from the GAMS Model Library (SEQ=131, GAMS 54.3).
 * The library file solves the reference case and then the tax case from its

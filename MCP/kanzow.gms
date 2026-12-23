@@ -1,3 +1,6 @@
+*! title: Gradient of exp of a sum of squares in 5 box-constrained variables (Kanzow)
+*! source: MCPLIB, kanzow
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of kanzow.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Christian Kanzow.
 * The solves are instances: the file runs as in MCPLIB up to the selected solve, skipping the solves before it, and stops after it.

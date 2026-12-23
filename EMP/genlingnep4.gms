@@ -1,3 +1,7 @@
+*! title: An equilibrium of two variational inequalities, written for EMP
+*! source: testing repository (Cheng-Wei Lu); origin not recorded
+*! math-type: AVI
+*! tags: emp-vi, poly.txt
 * genlingnep4: an equilibrium of two variational inequalities, written for EMP
 * in ReSHOP syntax.
 *   players: F = gradf, affine in x(i,j) >= 0, over the polyhedron cons(i,c);

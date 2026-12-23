@@ -1,3 +1,6 @@
+*! title: The 1983 GEMTAB Model as MCP
+*! source: GAMS Model Library, gemmcp (SEQ=137)
+*! tags: fixed-vars, nonlinear-equations
 $title The 1983 GEMTAB Model as MCP (GEMMCP,SEQ=137)
 * Testing repository version of GEMMCP from the GAMS Model Library (SEQ=137, GAMS 54.3).
 * The library file solves the benchmark and then each scenario in a loop, each

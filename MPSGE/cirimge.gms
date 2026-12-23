@@ -1,3 +1,7 @@
+*! title: Increasing Returns in intermediate Inputs
+*! source: GAMS Model Library, cirimge (SEQ=141)
+*! math-type: NCP
+*! tags: fixed-vars
 $title Increasing Returns in intermediate Inputs (CIRIMGE,SEQ=141)
 * Testing repository version of CIRIMGE from the GAMS Model Library (SEQ=141, GAMS 54.3).
 * The test problem is the MPSGE model CARS. The calibration MCP CALIB, solved
