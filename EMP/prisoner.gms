@@ -1,3 +1,6 @@
+*! title: Prisoners Dilemma as EMP and MCP
+*! source: GAMS Model Library, prisoner (SEQ=392)
+*! math-type: AVI
 $title Prisoners Dilemma as EMP and MCP (prisoner,SEQ=392)
 * Testing repository version of PRISONER from the GAMS Model Library (SEQ=392, GAMS 54.3).
 * The test problem is the EMP equilibrium of the two players' problems, written

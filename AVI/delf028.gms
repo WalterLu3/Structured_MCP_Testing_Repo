@@ -1,3 +1,6 @@
+*! title: LP delf028 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), delf028
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:18:21
 * for more information use JAMS option "Dict"

@@ -1,3 +1,8 @@
+*! title: The same with a nonconvex term
+*! source: CUTE problem QPNBOEI1, from PrincetonLib (GAMS World)
+*! reference: Bongartz, Conn, Gould and Toint, ACM TOMS 21 (1995) 123-160
+*! math-type: AVI
+*! tags: multiple-solutions, nonconvex
 * Testing repository version of qpnboei1.gms from the CUTE models in PrincetonLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence), a GAMS translation of H.
 *   Y. Benson's AMPL version (https://vanderbei.princeton.edu/ampl/nlmodels/cute/) of a CUTE

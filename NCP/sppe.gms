@@ -1,3 +1,6 @@
+*! title: Spatial oligopoly equilibrium of Harker (1986), Example 1
+*! source: MCPLIB, sppe
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of sppe.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * The loop over the starting points now solves the one selected by --run.

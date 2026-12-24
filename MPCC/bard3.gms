@@ -1,3 +1,6 @@
+*! title: Bilevel problem of Bard (1988) with a nonlinear lower-level constraint
+*! source: MPECLib (GAMS World), bard3
+*! reference: Bard, J F, Convex Two-Level Optimization. Mathematical Programming 40 (1988), 15-27
 * Testing repository version of misc2/bard3.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: bard3.

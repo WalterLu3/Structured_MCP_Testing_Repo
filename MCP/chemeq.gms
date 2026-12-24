@@ -1,3 +1,6 @@
+*! title: Scalar equation sum((K - 1) x) = 0 in alpha in [0, 1], x = z/(K alpha + 1 - alpha)
+*! source: MCPLIB, public/chemeq
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of mcplib2/public/chemeq.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * Unchanged apart from this header.

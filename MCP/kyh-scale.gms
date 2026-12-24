@@ -1,3 +1,6 @@
+*! title: Contact problem with friction as in kyh, with row scaling
+*! source: MCPLIB, kyh-scale
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of kyh-scale.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * The scaling of rows (contact.scaleopt) is part of the model and kept.

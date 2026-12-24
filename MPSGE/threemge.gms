@@ -1,3 +1,7 @@
+*! title: Three Approaches to Differential Tax Policy Analysis
+*! source: GAMS Model Library, threemge (SEQ=154)
+*! math-type: NCP
+*! tags: fixed-vars, scale-indeterminate (run 4 8 12)
 $title Three Approaches to Differential Tax Policy Analysis (THREEMGE,SEQ=154)
 * Testing repository version of THREEMGE from the GAMS Model Library (SEQ=154, GAMS 54.3).
 * The library file solves three MPSGE models in sequence (HARBERGER, SHOVEN,

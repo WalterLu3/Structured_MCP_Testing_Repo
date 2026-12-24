@@ -1,3 +1,7 @@
+*! title: An Obstacle Problem
+*! source: MCPLIB, obstacle
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars, scalable
 * Testing repository version of obstacle.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Dembo and Tulowitzki's obstacle problems (see the comments below).
 * Named obstacle_mcplib in the repository: the GAMS Model Library model obstacle is a

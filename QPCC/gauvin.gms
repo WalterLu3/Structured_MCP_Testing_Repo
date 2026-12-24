@@ -1,3 +1,6 @@
+*! title: Bilevel example of Gauvin and Savard with a quadratic upper level
+*! source: MPECLib (GAMS World), gauvin
+*! reference: Savard, G, and Gauvin, J, The Steepest Descent for the Nonlinear Bilevel Programming Problem. Operation Research Letters 15 (1994), 265-272
 * Testing repository version of misc2/gauvin.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: gauvin.

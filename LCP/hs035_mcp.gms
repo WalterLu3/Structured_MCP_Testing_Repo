@@ -1,3 +1,6 @@
+*! title: Hock/Schittkowski #35
+*! source: MCPLIB, misc/hs35
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of mcplib2/misc/hs35.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * Named hs035_mcp in the repository (MCPLIB: hs35): the KKT conditions of Hock and Schittkowski's

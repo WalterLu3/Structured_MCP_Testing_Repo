@@ -1,3 +1,5 @@
+*! title: MPEC of Outrata as outrata31, with terms in x3, x4 and y added to the objective
+*! source: MPECLib (GAMS World), outrata34
 * Testing repository version of MacMPEC/outrata34.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: outrata34.

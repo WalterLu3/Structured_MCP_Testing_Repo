@@ -1,3 +1,6 @@
+*! title: Two-variable NCP with two solutions, Jacobian rank 0 at one (Daryina et al. Ex. 6.1)
+*! source: MCPLIB, christina/DIS61
+*! reference: Example 6.1 of Daryina, Izmailov and Solodov, A Class of Active-set Newton Methods for MCPs (2004); in the Simple NCP test set of Oberlin and Wright (2006), documented in MCPLIB mcplib2/christina/ss2reg_testprobs.pdf; Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of mcplib2/christina/DIS61.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Example 6.1 of Daryina, Izmailov and Solodov, A Class of Active-set Newton Methods for MCPs (2004); in the Simple NCP test set of Oberlin and Wright (2006), documented in MCPLIB mcplib2/christina/ss2reg_testprobs.pdf.
 * The solves are instances: the file runs as in MCPLIB up to the selected solve, skipping the solves before it, and stops after it.

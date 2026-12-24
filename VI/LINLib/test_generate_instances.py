@@ -9,8 +9,8 @@ import unittest
 
 from argparse import Namespace
 
-from generate_instances import (embed_poly_writer, exported_poly_text, nonlinear_rows, qp_header,
-                                 qp_options, qp_suffix)
+from generate_instances import (embed_poly_writer, exported_poly_text, metadata_block, nonlinear_rows,
+                                 qp_header, qp_options, qp_suffix)
 
 RUN_GAMS_TESTS = "--gams-tests" in sys.argv
 if RUN_GAMS_TESTS:
@@ -103,6 +103,18 @@ class QuadraticTermTests(unittest.TestCase):
         self.assertTrue(all(line.startswith("* ") for line in header.splitlines() if line))
         self.assertIn("qtype=householder qcond=6", header)
         self.assertIn("--select agg --qtype householder --qcond 6", header)
+
+    def test_metadata_block_for_each_kind_of_export(self):
+        lp = metadata_block("agg", "LP", qp_args(qtype="none"))
+        self.assertEqual(lp, "*! title: LP agg from LINLib, written as an affine VI\n"
+                             "*! source: LINLib (GAMS World), agg\n*! tags: poly.txt\n")
+        qp = metadata_block("agg", "LP", qp_args(qtype="diag", qcond=6.0))
+        self.assertIn("*! title: QP from the LINLib LP agg, with a diagonal quadratic term of "
+                      "condition number 10^6\n", qp)
+        self.assertIn("*! reference: More and Toraldo", qp)
+        self.assertIn("*! tags: poly.txt, nonconvex\n", metadata_block("agg", "LP", qp_args(qneg=0.1)))
+        qcp = metadata_block("qsc", "QCP", qp_args(qtype="none"))
+        self.assertTrue(qcp.startswith("*! title: QCP qsc from LINLib, written as a VI over its feasible set\n"))
 
 
 QCP_SOURCE = """Variables x1, x2, u3, u4;

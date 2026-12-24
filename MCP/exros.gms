@@ -1,3 +1,7 @@
+*! title: Rosenbrock gradient in 1000 independent copies from five starting points
+*! source: MCPLIB, exros
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: nonlinear-equations
 * Testing repository version of exros.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the gradient of the Rosenbrock function, 1000 independent copies.
 * The five solves from scaled starting points are instances.

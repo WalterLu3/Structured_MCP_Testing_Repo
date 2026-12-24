@@ -1,3 +1,6 @@
+*! title: LP kl02 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), kl02
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:19:12
 * for more information use JAMS option "Dict"

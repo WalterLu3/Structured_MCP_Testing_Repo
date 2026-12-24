@@ -1,3 +1,6 @@
+*! title: Stackelberg version of the Murphy, Sherali and Soyster oligopoly, one leader
+*! source: MPECLib (GAMS World), mss
+*! reference: Murphy, F H, Sherali, H D, and Soyster, A L, A Mathematical Programming Approach for Determining Oligopolistic Market Equilibrium. Mathematical Programming 24 (1982), 92-106
 * Testing repository version of misc2/mss.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: mss.

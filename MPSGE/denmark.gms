@@ -1,3 +1,8 @@
+*! title: Ramsey Model of Optimal Economic Growth
+*! source: MCPLIB, denmark/model
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of denmark/model.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the MCPLIB folder denmark/: a Ramsey growth model for Denmark (the title).
 * MCPLIB runs this model (model.gms, MPSGE model HAYASHI) for 20 scenarios, each set by a file

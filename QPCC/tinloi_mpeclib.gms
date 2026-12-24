@@ -1,3 +1,5 @@
+*! title: Yield limit identification in elastoplasticity, 4 design and 100 state variables
+*! source: MPECLib (GAMS World), tinloi
 * Testing repository version of misc2/tinloi.gms, misc2/tinloi.dat from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: tinloi.

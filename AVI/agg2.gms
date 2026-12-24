@@ -1,3 +1,6 @@
+*! title: LP agg2 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), agg2
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:17:46
 * for more information use JAMS option "Dict"

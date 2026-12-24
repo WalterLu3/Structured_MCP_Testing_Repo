@@ -1,3 +1,6 @@
+*! title: LP qap08 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), qap08
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:21:28
 * for more information use JAMS option "Dict"

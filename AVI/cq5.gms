@@ -1,3 +1,6 @@
+*! title: LP cq5 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), cq5
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:17:56
 * for more information use JAMS option "Dict"

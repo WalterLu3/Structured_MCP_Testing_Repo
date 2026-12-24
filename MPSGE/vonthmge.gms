@@ -1,3 +1,7 @@
+*! title: A General Equilibrium Version of the von Thunen Model
+*! source: GAMS Model Library, vonthmge (SEQ=156)
+*! math-type: NCP
+*! tags: fixed-vars
 $title A General Equilibrium Version of the von Thunen Model (VONTHMGE,SEQ=156)
 * Testing repository version of VONTHMGE from the GAMS Model Library (SEQ=156, GAMS 54.3).
 * Unchanged apart from this header.

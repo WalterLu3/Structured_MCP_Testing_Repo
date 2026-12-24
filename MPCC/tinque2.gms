@@ -1,3 +1,6 @@
+*! title: Tinloi/Que Quasibrittle paper - 2 branching
+*! source: MPECLib (GAMS World), tinque2
+*! reference: Tin-Loi and Que's quasibrittle fracture identification (title of the file: "Tinloi/Que Quasibrittle paper"); MPECLib changelog, 8 Mar 2002: from Tin-Loi and Que, via Ferris. MPECLib's references.md gives Kehoe's paper on multiple equilibria for tinque, which does not describe it
 * Testing repository version of misc/tinque2.gms, misc/tinquedat_*2.gms, their .dat files from
 *   MPECLib (GAMS World, https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instances: tinque_dhs2, tinque_dns2, tinque_mis2, tinque_pss2, tinque_sws2.

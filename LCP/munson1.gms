@@ -1,3 +1,6 @@
+*! title: Three-variable LCP (Munson)
+*! source: MCPLIB, munson1
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of munson1.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Todd Munson.
 * Unchanged apart from this header.

@@ -1,3 +1,6 @@
+*! title: LP pang from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), pang
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:20:24
 * for more information use JAMS option "Dict"

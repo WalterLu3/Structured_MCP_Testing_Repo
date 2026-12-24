@@ -1,3 +1,6 @@
+*! title: Chemical Equilibrium Problem as MCP
+*! source: GAMS Model Library, wallmcp (SEQ=127)
+*! tags: nonlinear-equations
 $title Chemical Equilibrium Problem as MCP (WALLMCP,SEQ=127)
 * Testing repository version of WALLMCP from the GAMS Model Library (SEQ=127, GAMS 54.3),
 * unchanged apart from this header.

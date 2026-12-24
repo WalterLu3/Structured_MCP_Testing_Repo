@@ -1,3 +1,6 @@
+*! title: Bertsekas problem as a 15-variable MCP
+*! source: MCPLIB, freebert
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of freebert.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * The data file bert_gaf.dat is folded in.

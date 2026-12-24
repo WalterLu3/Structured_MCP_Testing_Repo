@@ -1,3 +1,6 @@
+*! title: Braess's paradox
+*! source: Traffic equilibrium models in PrincetonLib (GAMS World), braess
+*! math-type: AVI
 * Testing repository version of braess.gms from the Traffic Equilibrium models in PrincetonLib
 *   (GAMS World, https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence), a GAMS
 *   translation of Vanderbei's AMPL models

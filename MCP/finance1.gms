@@ -1,3 +1,7 @@
+*! title: American put option with Cox, Leland and market transaction cost models
+*! source: MCPLIB, finance1
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of finance1.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * The 3 models are instances. Each is solved by backward time stepping: every

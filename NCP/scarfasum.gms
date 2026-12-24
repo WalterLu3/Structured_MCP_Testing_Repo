@@ -1,3 +1,6 @@
+*! title: Scarf's model with 6 commodities and 8 activities, fixed sum of prices
+*! source: MCPLIB, scarfasum
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of scarfasum.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * The data file scarfa.dat is folded in.

@@ -1,3 +1,5 @@
+*! title: Spatial Equilibrium
+*! source: GAMS Model Library, spatequ (SEQ=354)
 $title Spatial Equilibrium (SPATEQU,SEQ=354)
 * Testing repository version of SPATEQU from the GAMS Model Library (SEQ=354, GAMS 54.3).
 * The test problem is the MCP P2R3_MCP. The solves of the alternative LP and NLP

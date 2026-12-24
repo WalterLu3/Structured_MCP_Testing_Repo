@@ -1,3 +1,7 @@
+*! title: Carbon Taxes with Exemptions for Heavy Industry
+*! source: GAMS Model Library, sammge (SEQ=151)
+*! math-type: NCP
+*! tags: fixed-vars, multiple-solutions (run 4-8)
 $title Carbon Taxes with Exemptions for Heavy Industry (SAMMGE,SEQ=151)
 * Testing repository version of SAMMGE from the GAMS Model Library (SEQ=151, GAMS 54.3).
 * The library file solves an algebraic MCP version (ENERGY) and the MPSGE version

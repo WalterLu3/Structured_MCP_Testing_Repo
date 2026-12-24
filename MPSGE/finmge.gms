@@ -1,3 +1,7 @@
+*! title: A General Equilibrium Model for Finland
+*! source: GAMS Model Library, finmge (SEQ=145)
+*! math-type: NCP
+*! tags: fixed-vars, multiple-solutions (run 4)
 $title A General Equilibrium Model for Finland (FINMGE,SEQ=145)
 * Testing repository version of FINMGE from the GAMS Model Library (SEQ=145, GAMS 54.3).
 * The library file solves every scenario in a loop, the benchmark first with

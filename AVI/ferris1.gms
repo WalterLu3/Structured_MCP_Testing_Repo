@@ -1,3 +1,7 @@
+*! title: Four-variable affine MCP with a free and a fixed variable
+*! source: MCPLIB, ferris1
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of ferris1.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * Unchanged apart from this header.

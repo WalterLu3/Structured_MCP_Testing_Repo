@@ -1,3 +1,7 @@
+*! title: A Successive Recalibration Algorithm for GE Models with Many Households
+*! source: GAMS Model Library, decomphh (SEQ=304)
+*! math-type: NCP
+*! tags: fixed-vars, scalable
 $title A Successive Recalibration Algorithm for GE Models with Many Households (DECOMPHH,SEQ=304)
 * Testing repository version of DECOMPHH from the GAMS Model Library (SEQ=304, GAMS 54.3).
 * The test problem is the MPSGE model bottomup, with every household. The

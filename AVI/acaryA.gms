@@ -1,3 +1,6 @@
+*! title: Ideal Diode Example (Acary)
+*! source: MCPLIB, public/acaryA
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of mcplib2/public/acaryA.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Vincent Acary (Grenoble): example (a) of the book by Acary and Brogliato (comments below).
 * Unchanged apart from this header.

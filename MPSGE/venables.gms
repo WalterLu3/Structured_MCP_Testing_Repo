@@ -1,3 +1,8 @@
+*! title: Von Thunen - Heckscher-Ohlin Model of International Specialisation
+*! source: MCPLIB, venables
+*! reference: Tony Venables, working paper, October 1999 (comments below); Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of venables.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Tony Venables, working paper, October 1999 (comments below).
 * The solves are instances: the file runs as in MCPLIB up to the selected solve, earlier

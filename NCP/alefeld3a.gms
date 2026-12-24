@@ -1,3 +1,7 @@
+*! title: Almost linear complementarity problem of Alefeld and Wang, Example 3a
+*! source: MCPLIB, public/alefeld3a
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: scalable
 * Testing repository version of mcplib2/public/alefeld3a.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * The size option n is renamed --dimension, the repository's name for a size.

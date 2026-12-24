@@ -1,3 +1,6 @@
+*! title: Scarf's model with 14 commodities and 26 activities, price sum as its own row
+*! source: MCPLIB, scarfbmcf
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of scarfbmcf.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Michael Ferris's revision of scarfbsum.gms (the mcf suffix); see the comments below.
 * The data file scarfb.dat is folded in.

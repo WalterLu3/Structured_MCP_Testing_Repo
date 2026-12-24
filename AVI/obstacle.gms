@@ -1,3 +1,6 @@
+*! title: An Obstacle Problem
+*! source: GAMS Model Library, obstacle (SEQ=424)
+*! tags: fixed-vars
 $title An Obstacle Problem
 * Testing repository version of OBSTACLE from the GAMS Model Library (SEQ=424, GAMS 54.3).
 * The library file solves the MCP for five force constants c, with GUSS

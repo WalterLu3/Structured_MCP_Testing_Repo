@@ -1,3 +1,6 @@
+*! title: Milk processing LP recast as an MCP limiting the number of fluid plants (Bishop)
+*! source: MCPLIB, bishop
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of bishop.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: a message to Michael Ferris from the model's author, quoted at the top of the file.
 * An option statement setting solver limits (with listing options) commented out.

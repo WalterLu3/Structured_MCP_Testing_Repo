@@ -1,3 +1,8 @@
+*! title: Basic Model for project ET3 (saving option part)
+*! source: MCPLIB, renger/fiody
+*! reference: Renger van Nieuwkoop (the MCPLIB folder renger/): model FIO of project ET3, March 1998 (comments below); Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of renger/fiody.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Renger van Nieuwkoop (the MCPLIB folder renger/): model FIO of project ET3, March 1998 (comments below).
 * MCPLIB runs three files in sequence, each restarting from the one before (set6.gms,

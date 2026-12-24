@@ -1,3 +1,6 @@
+*! title: Hansen's Activity Analysis Example
+*! source: GAMS Model Library, hansmcp (SEQ=135)
+*! tags: fixed-vars
 $title Hansen's Activity Analysis Example (HANSMCP,SEQ=135)
 * Testing repository version of HANSMCP from the GAMS Model Library (SEQ=135, GAMS 54.3).
 * Unchanged apart from this header.

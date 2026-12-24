@@ -1,3 +1,6 @@
+*! title: Small LCP with free var difficulties
+*! source: MCPLIB, badfree
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of badfree.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * Unchanged apart from this header.

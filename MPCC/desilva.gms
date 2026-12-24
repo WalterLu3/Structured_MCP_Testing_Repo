@@ -1,3 +1,6 @@
+*! title: Example 1 of Outrata and Zowe, from DeSilva's thesis, with box-constrained design
+*! source: MPECLib (GAMS World), desilva
+*! reference: DeSilva, A H, Sensitivity Formulas for Nonlinear Factorable Programming and their Application to the Solution of an Implicitly Defined Optimization Model of US Crude Oil Production. PhD thesis, George Washington University, 1978
 * Testing repository version of misc2/desilva.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: desilva.

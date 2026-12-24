@@ -1,3 +1,7 @@
+*! title: Tax Distortions in a small Activity Analysis Model
+*! source: GAMS Model Library, scarfmge (SEQ=152)
+*! math-type: NCP
+*! tags: fixed-vars
 $title Tax Distortions in a small Activity Analysis Model (SCARFMGE,SEQ=152)
 * Testing repository version of SCARFMGE from the GAMS Model Library (SEQ=152, GAMS 54.3).
 * The library file solves every tax scenario in a loop, each from the previous

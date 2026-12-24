@@ -1,3 +1,7 @@
+*! title: Beckmann program of a path-based traffic equilibrium (BPR costs, 929 paths)
+*! source: Traffic equilibrium models in PrincetonLib (GAMS World), trafequil2
+*! math-type: MCP
+*! tags: multiple-solutions
 * Testing repository version of trafequil2.gms from the Traffic Equilibrium models in PrincetonLib
 *   (GAMS World, https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence), a GAMS
 *   translation of Vanderbei's AMPL models

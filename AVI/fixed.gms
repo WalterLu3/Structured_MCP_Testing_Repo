@@ -1,3 +1,7 @@
+*! title: Holdfixed example with zero row and col
+*! source: MCPLIB, fixed
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars, linear-equations
 * Testing repository version of fixed.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * Unchanged apart from this header.

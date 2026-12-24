@@ -1,3 +1,7 @@
+*! title: Three-equation nonlinear system with cubic terms in 99 independent copies
+*! source: MCPLIB, fried7
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: nonlinear-equations
 * Testing repository version of fried7.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * The solves are instances: the file runs as in MCPLIB up to the selected solve, skipping the solves before it, and stops after it.

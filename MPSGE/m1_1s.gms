@@ -1,3 +1,8 @@
+*! title: Model M1_1S: Closed 2x2 Economy -- A Quick Introduction to the Basics
+*! source: MCPLIB, markusen/m1_1s
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of markusen/m1_1s.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: James R. Markusen's MPSGE teaching models (General-Equilibrium Modeling using GAMS and MPSGE: Some Basics), as in MCPLIB.
 * The solves are instances: the file runs as in MCPLIB up to the selected solve, earlier

@@ -1,3 +1,7 @@
+*! title: Multi-Region Growth Model Based on Global 2100
+*! source: MCPLIB, mr5mcf
+*! reference: Manne A and R Richels, Buying Greenhouse Insurance - the Economic Cost of Dioxide Emission Limits, MIT Press Cambridge, 1992; Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of mr5mcf.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: GAMS Model Library model mr5mcp (SEQ=134), as revised by Michael Ferris (the mcf suffix).
 * Named mr5mcp_mcplib in the repository: the model of the GAMS Model Library's mr5mcp

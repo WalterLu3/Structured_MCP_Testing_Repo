@@ -1,3 +1,7 @@
+*! title: Consumption Model with Spillover Effects
+*! source: MCPLIB, henning
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of henning.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * Solver limits commented out.

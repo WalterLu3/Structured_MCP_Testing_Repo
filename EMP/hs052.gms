@@ -1,3 +1,8 @@
+*! title: Hock and Schittkowski problem 52
+*! source: Hock and Schittkowski suite in PrincetonLib (GAMS World), hs052
+*! reference: Hock and Schittkowski, Test Examples for Nonlinear Programming Codes, Lecture Notes in Economics and Mathematical Systems 187, Springer (1981)
+*! math-type: AVI
+*! tags: linear-equations
 * Testing repository version of hs052.gms from the Hock and Schittkowski Suite in PrincetonLib
 *   (GAMS World, https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence), a GAMS
 *   translation of Vanderbei's AMPL models (https://vanderbei.princeton.edu/ampl/nlmodels/hs/).

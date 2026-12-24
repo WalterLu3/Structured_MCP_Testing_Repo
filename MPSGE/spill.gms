@@ -1,3 +1,8 @@
+*! title: Dynamic electricity model with knowledge spillovers in wind power (Rasmussen)
+*! source: MCPLIB, spill1
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of spill1.gms to spill5.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Tobias N. Rasmussen, MobiDK Project (the message quoted below).
 * MCPLIB's spill1 to spill5 differ only in ASCALE (1 to 5), the scaling factor in knowledge

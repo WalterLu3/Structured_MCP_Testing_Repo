@@ -1,3 +1,8 @@
+*! title: ETA-MACRO Energy Model for the USA - MPSGE Format
+*! source: MCPLIB, eta2100
+*! reference: Manne, ETA-MACRO (1977), the reference in the comments below; Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of eta2100.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Manne, ETA-MACRO (1977), the reference in the comments below.
 * An older version of the GAMS Model Library model etamge (SEQ=144), with 23 periods to 2100;

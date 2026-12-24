@@ -1,3 +1,5 @@
+*! title: Linear bilevel program of Clark and Westerberg (1990), Floudas et al. 9.1.1
+*! source: MPECLib (GAMS World), ex9_1_1m
 * Testing repository version of cfloudas/ex9_1_1m.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: ex9_1_1m.

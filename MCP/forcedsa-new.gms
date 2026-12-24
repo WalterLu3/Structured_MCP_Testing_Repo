@@ -1,3 +1,6 @@
+*! title: Blue-Red force structure game under uncertainty, dynamic scenario analysis
+*! source: MCPLIB, forcedsa-new
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of forcedsa-new.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Michael Ferris's revision of forcedsa.gms, written so that the skew-symmetric structure is right (see the comments below for the game).
 * Solver limits commented out.

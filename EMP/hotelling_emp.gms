@@ -1,3 +1,8 @@
+*! title: Hotelling Model of Optimal Resource Extraction over an Infinite Horizon
+*! source: MCPLIB, hotelling/hotellingEMP
+*! reference: Thomas Rutherford, a model sent to Michael Ferris and Steve Dirkse on 25 March 2010 (the message is quoted below); Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: AVI
+*! tags: fixed-vars
 * Testing repository version of mcplib2/hotelling/hotellingEMP.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Thomas Rutherford, a model sent to Michael Ferris and Steve Dirkse on 25 March 2010 (the message is quoted below).
 * The NLP of hotelling.gms (mcplib2/public), with its KKT conditions formed by EMP.

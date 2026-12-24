@@ -1,3 +1,7 @@
+*! title: Markov Perfect Equilibrium (Facchinei/Pang pg. 35)
+*! source: MCPLIB, public/markov-pe
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: scalable
 * Testing repository version of mcplib2/public/markov-pe.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Facchinei and Pang, p. 35 (the title).
 * The option d (discount factor, default 0.1) of the MCPLIB file is kept.

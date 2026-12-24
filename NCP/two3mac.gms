@@ -1,3 +1,6 @@
+*! title: Simple 2 x 2 x 2 General Equilibrium Model Using Macros
+*! source: GAMS Model Library, two3mac (SEQ=341)
+*! tags: fixed-vars
 $title Simple 2 x 2 x 2 General Equilibrium Model Using Macros (TWO3MAC,SEQ=341)
 * Testing repository version of TWO3MAC from the GAMS Model Library (SEQ=341, GAMS 54.3).
 * The library file solves the reference case and then the tax case from its

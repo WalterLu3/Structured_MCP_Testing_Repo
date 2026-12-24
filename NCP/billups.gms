@@ -1,3 +1,6 @@
+*! title: One-variable quadratic NCP of Billups from three starting points
+*! source: MCPLIB, billups
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of billups.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Steve Billups (Colorado).
 * The three solves from different starting points are instances.

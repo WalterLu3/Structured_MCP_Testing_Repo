@@ -1,3 +1,8 @@
+*! title: A simple overlapping generations model in which agents live two periods
+*! source: MCPLIB, olg
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of olg.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Thomas Rutherford ("-- Tom" in the message quoted below).
 * Solver limits and option files are commented out.

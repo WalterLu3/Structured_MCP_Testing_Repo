@@ -1,3 +1,5 @@
+*! title: Traffic Equilibrium - Mpec Formulation
+*! source: MPECLib (GAMS World), tollmpec
 * Testing repository version of misc2/tollmpec.gms, misc2/siouxfls.dat from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: tollmpec.

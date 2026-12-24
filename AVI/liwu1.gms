@@ -1,3 +1,6 @@
+*! title: Vertical LCP on a grid of Li and Wu, Example 1
+*! source: MCPLIB, public/liwu1
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of mcplib2/public/liwu1.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * Writing a PATH option file (not used by the solve) is commented out.

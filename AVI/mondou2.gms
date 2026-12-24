@@ -1,3 +1,6 @@
+*! title: LP mondou2 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), mondou2
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:19:38
 * for more information use JAMS option "Dict"

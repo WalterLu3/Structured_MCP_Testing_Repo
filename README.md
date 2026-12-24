@@ -60,6 +60,14 @@ python3 extractProblem.py list --type MCP
 python3 extractProblem.py list --type VI
 ```
 
+`list` also selects by the type of problem a model poses, in any folder, and by metadata tag (see [Model metadata](#model-metadata)):
+
+```bash
+python3 extractProblem.py list --math-type LCP
+python3 extractProblem.py list --type EMP --math-type AVI
+python3 extractProblem.py list --tag multiple-solutions
+```
+
 Extract an MCP model and run a small instance with PATH:
 
 ```bash
@@ -72,7 +80,7 @@ gams bai_huang.gms mcp=path --dimension=10
 cd ..
 ```
 
-The source is copied unchanged to `tempMCPs/bai_huang.gms`, retaining its default dimension of 200. The GAMS call above overrides that value for this run. The `tempMCPs/` folder is created automatically and ignored by Git. Extracted models with different names can coexist; extracting the same name again replaces that file after a successful copy. Names are shared across types, so models with the same `--select` value use the same output path. An existing root-level `tempMCP.gms` is left untouched.
+The source is copied unchanged to `tempMCPs/bai_huang.gms`, retaining its default dimension of 200. The GAMS call above overrides that value for this run. The `tempMCPs/` folder is created automatically and ignored by Git. Extracted models with different names can coexist; extracting the same name again replaces that file after a successful copy. Names are shared across types, so models with the same `--select` value would use the same output path; `addProblem` therefore keeps names unique across types. An existing root-level `tempMCP.gms` is left untouched.
 
 To extract several registered models, put one name per line in a text file, such as the included [`problems.txt`](problems.txt):
 
@@ -165,7 +173,7 @@ python3 VI/LINLib/generate_instances.py --verify
 
 Each generated file includes GAMS code that writes its own `poly.txt` before the final solve. For example, `AVI/agg.gms` contains the MCP formulation for `agg` and the matching polyhedral row information. The original GDX file is not required to run that exported model.
 
-The batch generator skips non-LP instances and existing output files. Use `--select agg` to select an instance or `--overwrite` to rebuild exports. With `--verify`, it checks each model's poly writer in a temporary directory with the final solve disabled. Results are recorded in `VI/LINLib/generation_report.json`. See the [LINLib instructions](VI/LINLib/README.md) for filtering, fallback exports, and additional options.
+The batch generator skips non-LP instances and existing output files. Use `--select agg` to select an instance or `--overwrite` to rebuild exports. With `--verify`, it checks each model's poly writer in a temporary directory with the final solve disabled. Each export begins with its [metadata block](#model-metadata). Results are recorded in `VI/LINLib/generation_report.json`. See the [LINLib instructions](VI/LINLib/README.md) for filtering, fallback exports, and additional options.
 
 Generate any missing LINLib model before selecting it for extraction. For example:
 
@@ -429,9 +437,9 @@ A file already in the intended type folder can be registered in place:
 python3 extractProblem.py addProblem --type MCP --file MCP/myMCP.gms
 ```
 
-Duplicate registrations within a type, including case variants, are rejected. Existing destination files are not overwritten; to register an existing unregistered model, pass that file's own path. If copying or saving the registry fails, the new copy is removed and existing files are preserved. The command imports only the specified file, so use standalone models or make their include/data dependencies available separately. Registration copies and records the source without compiling or solving it.
+A name already registered under any type, including case variants, is rejected, because extracted models share `tempMCPs/`. Existing destination files are not overwritten; to register an existing unregistered model, pass that file's own path. If copying or saving the registry fails, the new copy is removed and existing files are preserved. The command imports only the specified file, so use standalone models or make their include/data dependencies available separately. Registration copies and records the source without compiling or solving it.
 
-Each problem record contains its name without the `.gms` extension, its registered type, its repository-relative source path, and detected runtime option names. For example:
+Each problem record contains its name without the `.gms` extension, its registered type, its repository-relative source path, detected runtime option names, and the fields of the model's metadata block, if it has one (see [Model metadata](#model-metadata)). For example:
 
 ```json
 {
@@ -442,7 +450,7 @@ Each problem record contains its name without the `.gms` extension, its register
 }
 ```
 
-Each `(type, name)` pair must be unique, and `file` must match `<type>/<name>.gms`. A name can be registered separately under different types. Keep parameter defaults in the GAMS source. Removing an entry removes that problem from the listing without deleting its source file.
+Each `(type, name)` pair must be unique, and `file` must match `<type>/<name>.gms`. `addProblem` also rejects a name registered under another type. Keep parameter defaults in the GAMS source. Removing an entry removes that problem from the listing without deleting its source file.
 
 Define defaults for all configurable inputs in the GAMS source before registering a model. This lets each example run independently. The registry describes available options; parameter values are supplied directly to GAMS.
 
@@ -464,7 +472,7 @@ After editing a model's configurable inputs, refresh its metadata with:
 python3 extractProblem.py updateProblem --type LCP --select bai_huang
 ```
 
-`updateProblem` rescans the registered source and replaces only that record's `options` array. It preserves the source and other records; a scanning, validation, or saving failure leaves the registry unchanged. `addProblem` performs the same detection automatically for new models. Models without configurable inputs have `"options": []`.
+`updateProblem` rescans the registered source and replaces that record's `options` array and its metadata fields (see [Model metadata](#model-metadata)). It preserves the source, the record's other fields, and other records; a scanning, validation, or saving failure leaves the registry unchanged. `addProblem` performs the same detection automatically for new models. Models without configurable inputs have `"options": []`.
 
 Detection follows this repository convention, with matching names and a nonempty default:
 
@@ -476,6 +484,67 @@ set i /1*%dimension%/;
 Declarations and references are matched case-insensitively, and duplicate names are listed once. A `$setglobal` assignment is also supported with the same `$if not set` guard. Every declared option must have a `%name%` reference in the source. An unused declaration or a guard that sets a different name is reported as an error. Ordinary internal variables such as `%console%` are not exposed just because they are referenced.
 
 This is a source convention, not a full GAMS parser: detection skips `*` comment lines, `$ontext`/`$offtext` blocks, `/* ... */` comments, and `$onecho`/`$onechoV` blocks, and stops at an unconditional `$exit`. It does not expand include files, evaluate conditional branches, or interpret custom comment delimiters. Keep public option defaults and references in the registered source using the pattern above. Registration and metadata checks do not compile or solve GAMS models.
+
+### Model metadata
+
+A model file may begin with a metadata block: lines starting with `*!`, one field per line. GAMS reads them as comments, so the model runs as before. For example:
+
+```gams
+*! title: Convex QP with N/4 linear constraints
+*! source: CUTE problem CVXQP2, from PrincetonLib (GAMS World)
+*! reference: Bongartz, Conn, Gould and Toint, ACM TOMS 21 (1995) 123-160
+*! math-type: AVI
+*! tags: scalable
+```
+
+The block is the run of `*!` lines at the start of the file; later `*!` lines are ordinary comments. Every field is optional, and each may appear once:
+
+| Field | Meaning |
+| --- | --- |
+| `title` | One line saying what the model is. |
+| `source` | The collection and the original name (GAMS Model Library, MCPLIB, MPECLib, PrincetonLib, LINLib), or who contributed the model. |
+| `reference` | The publication, where there is one. |
+| `math-type` | The type of problem the model poses, one of the registered types other than `EMP` and `MPSGE`. Models in `EMP/` and `MPSGE/` state it, since their folder does not say (for example, `hs035` in `EMP/` poses an LCP). In other folders the folder is the math-type, and the field is given only where they differ. |
+| `tags` | Words from the list below, separated by commas. A tag may be followed by a qualifier in parentheses, such as the instances it applies to: `multiple-solutions (run 4-8)`. |
+
+Tags describe the model, never a solver's performance:
+
+| Tag | Meaning |
+| --- | --- |
+| `fixed-vars` | Some variables are fixed (equal bounds) in the generated model. |
+| `linear-equations` | Every variable that is not fixed is free, and F is affine: a square system of linear equations. |
+| `nonlinear-equations` | Every variable that is not fixed is free, and F is nonlinear: a square system of nonlinear equations. |
+| `poly.txt` | The model declares VI structure by writing `poly.txt` (see [Models with VI structure](#models-with-vi-structure)). |
+| `emp-vi` | The model declares VI structure in its EMP information. |
+| `multiple-solutions` | The problem has more than one solution, for the instances given in parentheses. Recorded only where a second solution was found; its absence does not show uniqueness. |
+| `scale-indeterminate` | The solutions form a ray (for example, an MPSGE model with no price fixed as numeraire), for the instances given. |
+| `nonconvex` | The source states that the problem is nonconvex. |
+| `scalable` | The model's size is set by a `dimension` option. |
+
+`addProblem` and `updateProblem` read the block and store its fields in the model's record, next to `options`; `tags` becomes an array:
+
+```json
+{
+  "name": "cvxqp2",
+  "type": "EMP",
+  "file": "EMP/cvxqp2.gms",
+  "options": ["dimension"],
+  "title": "Convex QP with N/4 linear constraints",
+  "source": "CUTE problem CVXQP2, from PrincetonLib (GAMS World)",
+  "reference": "Bongartz, Conn, Gould and Toint, ACM TOMS 21 (1995) 123-160",
+  "math-type": "AVI",
+  "tags": ["scalable"]
+}
+```
+
+The block in the file is the authority. To correct a model's metadata or add something learned later, edit its block and run `updateProblem`, which replaces the record's metadata fields with those in the file (removing any the file no longer has). An unknown field or tag, a repeated field, or an empty value is reported as an error and leaves the registry unchanged. Records without metadata remain valid. The tests check that `problems.json` agrees with the blocks of all model files in the checkout, so a forgotten `updateProblem` makes them fail.
+
+`list` filters on the metadata. `--math-type T` selects the models that pose a problem of type `T`, whichever folder they are in: an `EMP` or `MPSGE` model by its `math-type`, any other model by its `math-type` if given, else by its folder. `--tag` selects models with that tag, whatever its qualifier, and may be repeated to require several tags. The filters combine with each other and with `--type`; with no filter, `list` prints every registered model. Names are printed alone, one per line, so the output can be saved and passed to `extractList`:
+
+```bash
+python3 extractProblem.py list --math-type LCP --tag multiple-solutions > lcp-multi.txt
+python3 extractProblem.py extractList --file lcp-multi.txt
+```
 
 ### MCP models
 
@@ -539,7 +608,7 @@ Submit new problems through a pull request. If you do not have write access, for
 git switch -c add-new-problem
 ```
 
-Include the `.gms` source with parameter defaults, its entry in `problems.json` (updated automatically by `addProblem`), and any required supporting inputs. Document the model's source or reference, parameters, and how to run it. Place the model in the most specific folder described in [Problem types](#problem-types). For VI and AVI models, include the code that writes the matching `poly.txt`. Generated copies in `tempMCPs/`, listings, and logs should be excluded; updating the example batch list `problems.txt` is optional.
+Include the `.gms` source with parameter defaults, its entry in `problems.json` (updated automatically by `addProblem`), and any required supporting inputs. Document the model's source or reference, parameters, and how to run it, and start the file with its [metadata block](#model-metadata). Place the model in the most specific folder described in [Problem types](#problem-types). For VI and AVI models, include the code that writes the matching `poly.txt`. Generated copies in `tempMCPs/`, listings, and logs should be excluded; updating the example batch list `problems.txt` is optional.
 
 After registering and testing the model as described above, stage the source, registry, and any added documentation or supporting inputs, then commit and push the contribution. For example:
 
@@ -575,4 +644,4 @@ To include integration checks with an installed, licensed GAMS executable:
 python3 -B tests/test_extract_problem.py --gams-tests
 ```
 
-The unit tests verify unchanged copies, copying failure handling, batch extraction, and registration without GAMS. The integration checks run copied models in temporary repositories to verify GAMS defaults, command-line overrides, and an exported LP's polyhedral row writer.
+The unit tests verify unchanged copies, copying failure handling, batch extraction, registration and metadata without GAMS, and that `problems.json` agrees with the metadata blocks of the model files in the checkout. The integration checks run copied models in temporary repositories to verify GAMS defaults, command-line overrides, and an exported LP's polyhedral row writer.

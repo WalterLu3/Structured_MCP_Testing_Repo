@@ -1,3 +1,6 @@
+*! title: Two-variable LCP, M = (2, 1; 1, 2), q = (-4, -6) (Ralph)
+*! source: MCPLIB, ralph/danny3
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of ralph/danny3.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Danny Ralph (Cambridge): the MCPLIB folder ralph/.
 * Unchanged apart from this header.

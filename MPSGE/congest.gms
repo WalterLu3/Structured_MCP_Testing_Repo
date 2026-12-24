@@ -1,3 +1,8 @@
+*! title: MPSGE Model with a Simple Externality in Consumption
+*! source: MCPLIB, congest
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: MCP
+*! tags: fixed-vars
 * Testing repository version of congest.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * Unchanged apart from this header.

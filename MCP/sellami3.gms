@@ -1,3 +1,7 @@
+*! title: Sellami's NLP #3
+*! source: MCPLIB, misc/sellami3
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: nonlinear-equations
 * Testing repository version of mcplib2/misc/sellami3.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * The loop over the starting points now solves the one selected by --run.

@@ -1,3 +1,6 @@
+*! title: Cycling example
+*! source: MCPLIB, cycle
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of cycle.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * Named cycle_mcplib in the repository, which has the LINLib LP cycle as AVI/cycle.

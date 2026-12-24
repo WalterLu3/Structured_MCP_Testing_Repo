@@ -1,3 +1,6 @@
+*! title: Obstacle problem with lower bounds on 1021 unknowns (Leyffer)
+*! source: MCPLIB, leyffer/leyffer
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of leyffer/leyffer.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Sven Leyffer (the MCPLIB folder leyffer/).
 * An obstacle problem as an MCP with lower bounds.

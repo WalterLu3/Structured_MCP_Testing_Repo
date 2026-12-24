@@ -1,3 +1,6 @@
+*! title: Static maquette of integrated TD/BU hybrid model
+*! source: MCPLIB, public/td-bu
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of mcplib2/public/td-bu.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Boehringer and Rutherford, Integrating Bottom-Up into Top-Down: A Mixed Complementarity Approach, ZEW Discussion Paper 05-28 (comments below).
 * The 20 policy scenarios solved in loops are instances: the file runs as in MCPLIB, each

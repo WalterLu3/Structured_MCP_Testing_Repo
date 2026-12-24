@@ -1,3 +1,6 @@
+*! title: Brick design
+*! source: GAMS Model Library, brick (SEQ=437)
+*! tags: fixed-vars
 $title Brick design  (BRICK,SEQ=437)
 * Testing repository version of BRICK from the GAMS Model Library (SEQ=437, GAMS 54.3).
 * The library file solves twice in one run; here each solve is an instance.

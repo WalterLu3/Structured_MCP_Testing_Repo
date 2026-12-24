@@ -1,3 +1,6 @@
+*! title: Discounted duopoly with free v and w and sign-changed rows, started at -1
+*! source: MCPLIB, duopoly-tsm3
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of duopoly-tsm3.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * Solver limits commented out.

@@ -1,3 +1,6 @@
+*! title: Two-variable MCP with an exponential and a bilinear row (Munson)
+*! source: MCPLIB, munson2
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of munson2.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Todd Munson.
 * Unchanged apart from this header.

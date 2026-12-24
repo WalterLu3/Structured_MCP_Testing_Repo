@@ -1,3 +1,6 @@
+*! title: Contact problem with friction, two complementarity and nine equation blocks
+*! source: MCPLIB, kyh
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of kyh.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * The solves are instances: the file runs as in MCPLIB up to the selected solve, skipping the solves before it, and stops after it.

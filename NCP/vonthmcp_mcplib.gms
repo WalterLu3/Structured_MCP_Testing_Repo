@@ -1,3 +1,7 @@
+*! title: General Equilibrium Variant of the Vonthunen Model
+*! source: MCPLIB, vonthmcf
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of vonthmcf.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: GAMS Model Library model vonthmcp (SEQ=137), as revised by Michael Ferris (the mcf suffix).
 * Named vonthmcp_mcplib in the repository: the model of the GAMS Model Library's vonthmcp

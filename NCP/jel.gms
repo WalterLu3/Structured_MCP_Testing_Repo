@@ -1,3 +1,7 @@
+*! title: Shoven and Whalley's 2x2x2 general equilibrium example with a capital tax
+*! source: MCPLIB, jel
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of jel.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: the reference in the comments below.
 * The two solves are instances: the reference case, and the tax case started from it.

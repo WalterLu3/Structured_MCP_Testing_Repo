@@ -1,3 +1,7 @@
+*! title: Replicate Benchmark and Compute Some Counterfactual Simulations
+*! source: MCPLIB, public/aktfr1
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars
 * Testing repository version of mcplib2/public/aktfr1.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: a series of models from AK and TFR (comments below).
 * The data loaded from network.gdx and calib.gdx is written into the file as GAMS data statements.

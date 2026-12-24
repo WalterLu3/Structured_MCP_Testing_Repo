@@ -1,3 +1,8 @@
+*! title: Two-country model of multinational firms with three trade scenarios
+*! source: MCPLIB, multi-v1
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of multi-v1.gms, multi-v2.gms and multi-v3.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * Named multi_mcplib in the repository (multi is a LINLib model).

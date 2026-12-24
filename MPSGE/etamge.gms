@@ -1,3 +1,7 @@
+*! title: Eta-Macro Energy Model for the USA - MPSGE Format
+*! source: GAMS Model Library, etamge (SEQ=144)
+*! math-type: NCP
+*! tags: fixed-vars
 $title Eta-Macro Energy Model for the USA - MPSGE Format (ETAMGE,SEQ=144)
 * Testing repository version of ETAMGE from the GAMS Model Library (SEQ=144, GAMS 54.3).
 * Unchanged apart from this header.

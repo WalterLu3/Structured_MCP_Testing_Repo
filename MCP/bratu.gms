@@ -1,3 +1,7 @@
+*! title: The Obstacle Bratu Problem
+*! source: MCPLIB, bratu
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! tags: fixed-vars, scalable
 
 *==>bratu.gms
 

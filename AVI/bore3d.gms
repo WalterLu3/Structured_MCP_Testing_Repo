@@ -1,3 +1,6 @@
+*! title: LP bore3d from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), bore3d
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:17:51
 * for more information use JAMS option "Dict"

@@ -1,3 +1,6 @@
+*! title: LP small002 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), small002
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:23:35
 * for more information use JAMS option "Dict"

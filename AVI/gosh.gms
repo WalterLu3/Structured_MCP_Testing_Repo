@@ -1,3 +1,6 @@
+*! title: LP gosh from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), gosh
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:19:00
 * for more information use JAMS option "Dict"

@@ -1,3 +1,6 @@
+*! title: Minimum weight 3-bar truss, parameter-defining rows in the equilibrium constraints
+*! source: MPECLib (GAMS World), bartruss3_0
+*! reference: Ferris, M C, and Tin-Loi, F, On the Solution of a Minimum Weight Elastoplastic Problem Involving Displacement and Complementarity Constraints. Comp. Meth. in Appl. Mech. and Engng 174 (1999), 107-120
 * Testing repository version of MacMPEC/bartruss3_0.gms, MacMPEC/truss.gms from MPECLib (GAMS
 *   World, https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: bartruss3_0.

@@ -1,3 +1,6 @@
+*! title: LP t0331-4l from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), t0331-4l
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:24:12
 * for more information use JAMS option "Dict"

@@ -1,3 +1,6 @@
+*! title: General Equilibrium Model for the world economy
+*! source: MCPLIB, blagref/Blagrefb1
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of blagref/Blagrefb1.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: a world general equilibrium model with a Markowitz investment module (comments below).
 * A recursive world model: each year an MCP (id3, module 1) and a Markowitz investment NLP

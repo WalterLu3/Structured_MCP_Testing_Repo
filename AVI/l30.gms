@@ -1,3 +1,6 @@
+*! title: LP l30 from LINLib, written as an affine VI
+*! source: LINLib (GAMS World), l30
+*! tags: poly.txt
 ***********************************************
 * written by GAMS/JAMS at 11/08/26 17:19:14
 * for more information use JAMS option "Dict"

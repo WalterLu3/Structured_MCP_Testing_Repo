@@ -1,3 +1,8 @@
+*! title: A Model of the Environmental Kuznets Curve
+*! source: MCPLIB, kuznets
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: MCP
+*! tags: fixed-vars
 * Testing repository version of kuznets.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * The benchmark check (a solve with iterlim = 0) is commented out.

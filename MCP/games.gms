@@ -1,3 +1,6 @@
+*! title: An Mcp Formulation For Computing N Player Nash Equilibria
+*! source: MCPLIB, games
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of games.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: GAME3 from van der Laan, Talman and van der Heyden (the first comment below).
 * The loop over 25 random starting points (seed 1001) solves only the one selected by

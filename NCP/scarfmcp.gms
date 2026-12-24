@@ -1,3 +1,6 @@
+*! title: Scarf's Activity Analysis Example
+*! source: GAMS Model Library, scarfmcp (SEQ=132)
+*! tags: fixed-vars
 $title Scarf's Activity Analysis Example (SCARFMCP,SEQ=132)
 * Testing repository version of SCARFMCP from the GAMS Model Library (SEQ=132, GAMS 54.3).
 * Folded in the include file scarfdata.inc.

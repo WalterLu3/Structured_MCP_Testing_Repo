@@ -1,3 +1,8 @@
+*! title: Simple Model Illustrating Welfare Effects of Liberalizing Shopping Hours
+*! source: MCPLIB, opening
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: NCP
+*! tags: fixed-vars
 * Testing repository version of opening.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Thomas F. Rutherford (named in the comments below).
 * The solves are instances: the file runs as in MCPLIB up to the selected solve, earlier

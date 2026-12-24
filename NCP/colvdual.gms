@@ -1,3 +1,6 @@
+*! title: Dual Of Colville Problem Number 2
+*! source: MCPLIB, colvdual
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of colvdual.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Colville's problem number 2 (its dual).
 * The data file colville.dat is folded in.

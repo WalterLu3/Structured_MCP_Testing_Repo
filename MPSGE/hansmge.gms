@@ -1,3 +1,7 @@
+*! title: Hansen's Activity Analysis Example - MPSGE
+*! source: GAMS Model Library, hansmge (SEQ=147)
+*! math-type: NCP
+*! tags: fixed-vars
 $title Hansen's Activity Analysis Example - MPSGE (HANSMGE,SEQ=147)
 * Testing repository version of HANSMGE from the GAMS Model Library (SEQ=147, GAMS 54.3).
 * Unchanged apart from this header.

@@ -1,3 +1,5 @@
+*! title: Linear bilevel program of Candler and Townsley (1982), Floudas et al. 9.1.3
+*! source: MPECLib (GAMS World), ex9_1_3m
 * Testing repository version of cfloudas/ex9_1_3m.gms from MPECLib (GAMS World,
 *   https://github.com/GAMS-dev/gamsworld, commit 3d680c4; MIT licence).
 * MPECLib instance: ex9_1_3m.

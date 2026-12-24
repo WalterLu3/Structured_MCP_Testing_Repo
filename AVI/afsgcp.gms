@@ -1,3 +1,6 @@
+*! title: Generator of mixed LCPs with a known solution and random data
+*! source: MCPLIB, afsgcp/afsgcp
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
 * Testing repository version of afsgcp/afsgcp.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: not recorded in the MCPLIB file.
 * A generator of mixed LCPs with a known solution xstar (random data, seed 101). MCPLIB

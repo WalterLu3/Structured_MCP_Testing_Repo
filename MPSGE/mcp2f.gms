@@ -1,3 +1,8 @@
+*! title: Version 2f of the MRN CAFE Model -- Separate CAFE standards for cars and trucks
+*! source: MCPLIB, bernstein/mcp2f
+*! reference: Dirkse and Ferris, Optimization Methods and Software 5 (1995) 319-345
+*! math-type: MCP
+*! tags: fixed-vars
 * Testing repository version of bernstein/mcp2f.gms from MCPLIB (Dirkse and Ferris 1995; Michael Ferris's master copy, December 2026).
 * Source: Paul Bernstein (Charles River Associates), the MRN CAFE model, sent by Steve Dirkse (the README in its MCPLIB folder).
 * The calibration NLP (calib) is part of the model and kept. The benchmark check (a solve with
