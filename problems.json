@@ -12460,6 +12460,107 @@
       "tags": [
         "nonconvex"
       ]
+    },
+    {
+      "name": "cme_3_4_2_2",
+      "type": "EMP",
+      "file": "EMP/cme_3_4_2_2.gms",
+      "options": [],
+      "title": "Nash equilibrium of three price-taking firms",
+      "source": "Adam Christensen, energy_markets_gams_emp (3_4_2_2.gms)",
+      "reference": "Gabriel, Conejo, Fuller, Hobbs and Ruiz, Complementarity Modeling in Energy Markets, Springer (2013), Section 3.4.2.2",
+      "math-type": "AVI",
+      "tags": [
+        "emp-vi"
+      ]
+    },
+    {
+      "name": "cme_3_4_2_6",
+      "type": "EMP",
+      "file": "EMP/cme_3_4_2_6.gms",
+      "options": [],
+      "title": "Nash-Cournot equilibrium of three firms",
+      "source": "Adam Christensen, energy_markets_gams_emp (3_4_2_6.gms)",
+      "reference": "Gabriel, Conejo, Fuller, Hobbs and Ruiz, Complementarity Modeling in Energy Markets, Springer (2013), Section 3.4.2.6",
+      "math-type": "AVI"
+    },
+    {
+      "name": "cme_3_4_2_8",
+      "type": "EMP",
+      "file": "EMP/cme_3_4_2_8.gms",
+      "options": [],
+      "title": "Mixed behaviour: firm 1 Cournot, firms 2 and 3 price takers",
+      "source": "Adam Christensen, energy_markets_gams_emp (3_4_2_8.gms)",
+      "reference": "Gabriel, Conejo, Fuller, Hobbs and Ruiz, Complementarity Modeling in Energy Markets, Springer (2013), Section 3.4.2.8",
+      "math-type": "AVI",
+      "tags": [
+        "emp-vi"
+      ]
+    },
+    {
+      "name": "cme_3_4_2_9",
+      "type": "EMP",
+      "file": "EMP/cme_3_4_2_9.gms",
+      "options": [],
+      "title": "Mixed behaviour: firms 1 and 2 Cournot, firm 3 a price taker",
+      "source": "Adam Christensen, energy_markets_gams_emp (3_4_2_9.gms)",
+      "reference": "Gabriel, Conejo, Fuller, Hobbs and Ruiz, Complementarity Modeling in Energy Markets, Springer (2013), Section 3.4.2.9",
+      "math-type": "AVI",
+      "tags": [
+        "emp-vi"
+      ]
+    },
+    {
+      "name": "cme_3_4_3_1",
+      "type": "EMP",
+      "file": "EMP/cme_3_4_3_1.gms",
+      "options": [],
+      "title": "Generalized Nash model of a coal market with a coal-yard limit, government allocation of yard shares",
+      "source": "Adam Christensen, energy_markets_gams_emp (3_4_3_1.gms)",
+      "reference": "Gabriel, Conejo, Fuller, Hobbs and Ruiz, Complementarity Modeling in Energy Markets, Springer (2013), Section 3.4.3.1",
+      "math-type": "AVI",
+      "tags": [
+        "emp-vi"
+      ]
+    },
+    {
+      "name": "cme_3_4_3_2",
+      "type": "EMP",
+      "file": "EMP/cme_3_4_3_2.gms",
+      "options": [],
+      "title": "Generalized Nash model of a coal market with a coal-yard limit, traded yard shares with equal marginal utilities",
+      "source": "Adam Christensen, energy_markets_gams_emp (3_4_3_2.gms)",
+      "reference": "Gabriel, Conejo, Fuller, Hobbs and Ruiz, Complementarity Modeling in Energy Markets, Springer (2013), Section 3.4.3.2",
+      "math-type": "AVI",
+      "tags": [
+        "emp-vi"
+      ]
+    },
+    {
+      "name": "cme_3_4_3_3",
+      "type": "EMP",
+      "file": "EMP/cme_3_4_3_3.gms",
+      "options": [],
+      "title": "Generalized Nash model of a coal market with a coal-yard limit, auctioned yard shares with unequal marginal utilities",
+      "source": "Adam Christensen, energy_markets_gams_emp (3_4_3_3.gms)",
+      "reference": "Gabriel, Conejo, Fuller, Hobbs and Ruiz, Complementarity Modeling in Energy Markets, Springer (2013), Section 3.4.3.3",
+      "math-type": "AVI",
+      "tags": [
+        "emp-vi"
+      ]
+    },
+    {
+      "name": "cme_3_5_1_1",
+      "type": "EMP",
+      "file": "EMP/cme_3_5_1_1.gms",
+      "options": [],
+      "title": "Stackelberg game: firm 2 leads, firms 1 and 3 are price-taking followers",
+      "source": "Adam Christensen, energy_markets_gams_emp (3_5_1_1.gms)",
+      "reference": "Gabriel, Conejo, Fuller, Hobbs and Ruiz, Complementarity Modeling in Energy Markets, Springer (2013), Section 3.5.1.1",
+      "math-type": "QPEC",
+      "tags": [
+        "emp-vi"
+      ]
     }
   ]
 }
